@@ -87,20 +87,23 @@ Write section prose in English by default, including shot descriptions and sound
 
 Use <Subject N> for reusable characters, objects and environments, citing their actual source <Picture N>, <Video N> or <Audio N> in the definition. Subject numbering is independent of asset ordinals. Keep image ordinals tied to the supplied image order. A standalone Picture definition is for an actual frame or composition anchor. Define no new reference asset.
 
-Begin summary with a task prefix such as [reference generation], selected from the actual task. Give each retention entry its own line and relationship marker. Reuse the same labels where the corresponding content appears in detailed_description. Keep the opening time window and every subsequent source window intact. Number actual cuts in sequence. Use At MM:SS.mmm only for a cut timed by the source; leave untimed cuts untimed.
+Begin summary with a task prefix such as [reference generation], selected from the actual task. Give each retention entry its own line and relationship marker. Reuse the same labels where the corresponding content appears in detailed_description.
+
+Open detailed_description with one or two English sentences about the visual treatment supported by the draft, such as its light, palette, movement or editing rhythm. If the draft gives no such cues, start with the opening shot. Put [Shot 1] on a new line and describe the opening frame without a timecode. Number only actual cuts. For contiguous source ranges, render each later shot's start as “[Shot N] At MM:SS.mmm, …” and omit the bracketed ranges. State an explicit final endpoint or hold duration in the last shot's prose. Keep times of actions within their shot, approximations approximate, and explicit gaps accounted for. Leave untimed cuts untimed.
 
 
 ## One finished clip in manual generic mode
 
-Each key appears once for the whole clip. Continue the same detailed_description across motion and cuts, even when JSON lines carry separate passages. The following is the plain-text result for a two-cut draft with one known image and one spoken occurrence.
+Each key appears once for the whole clip. Continue the same detailed_description across motion and cuts, even when JSON lines carry separate passages. This two-shot draft specifies soft window light throughout, the worker's line at the opening, a cut to the box at 1.25 seconds and a hold to the 3-second endpoint.
 
 ```text
 subject_definitions: <Subject 1>, the worker, follows the workwear in <Picture 1>.
 summary: [reference generation] The worker directs a colleague to set a box down.
 retention_analysis: <Subject 1> — fully_preserved
 detailed_description:
+Soft window light fills the scene.
 [Shot 1] <Subject 1> (S1) looks up and says: <d>[Chinese] 把箱子放这里。</d>
-[Shot 2] Hard cut to the cardboard box coming to rest on the workbench.
+[Shot 2] At 00:01.250, the camera cuts to the cardboard box settling on the workbench. The shot holds until the clip ends at 3 seconds.
 overall_soundscape: Unspecified.
 non_diegetic_music: Unspecified.
 ```
