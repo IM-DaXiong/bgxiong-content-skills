@@ -36,7 +36,9 @@
 
 ## 安装与启用
 
-在比格熊中使用目录或 ZIP 导入 `skills/action-fight-prompt`，预览后确认替换。单文件导入会丢掉 references 等附件，带布局的包不要只用单文件。
+在比格熊的技能库中检查在线更新。安装原版 1.1.0 或 1.6.0 的用户可升级至 1.7.0，也可下载 ZIP 后导入。
+
+[下载 1.7.0 安装包](https://r.bgxiong.com/client/ai-story/bgxiong-content-skills/action-fight-prompt-1.7.0.zip) · [查看签名索引](https://r.bgxiong.com/client/ai-story/bgxiong-content-skills/latest.json)
 
 ## 示例
 
@@ -54,4 +56,3 @@
 
 - 宿主只执行当前合同里存在的用途和 `clips-v1`。
 - 本页不保证跨模型质量、身份完全一致或固定帧数。
-- 没有公开安装包下载地址。源码页不是单包安装包。
