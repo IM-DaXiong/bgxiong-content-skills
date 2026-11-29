@@ -3,7 +3,7 @@ name: qwen-image-2-1-prompt-writing
 description: "为 Qwen Image 2.1 优化文生图与参考图编辑提示词。文生图整理为英文画面描述，图片编辑明确修改与保留内容，多图编号严格沿用输入顺序；画面文字保留用户指定语言。用于生图工作台点击优化提示词后审阅结果，不负责提交生图或改变画幅。"
 metadata:
   bgx-workflow: clips-v1
-  version: "1.1.1"
+  version: "1.1.2"
   bgx-categories: "visual-style"
   bgx-hosts: "optimize-image-prompt clip-environment-prompt"
   bgx-display-name: "Qwen Image 2.1 图像提示词"
@@ -52,7 +52,7 @@ metadata:
 
 ## 提交前检查
 
-- 本次只优化提示词，输出不触发生图；应用将优化结果保存为新版本，原稿保留。不要要求覆盖或删除原稿。
+- 本方法只整理提示词。原稿保留，是否保存优化结果由宿主和本次用户选择决定。
 - 输出字段符合本次调用的应用合同；正文没有再包裹另一层官方增强器 JSON。
 - 用户固定事实和画内文字完整，引用的图片编号都来自输入，顺序一致；没有私自修改画幅或参考图集合。
 - 若应用提供结构化问题或限制字段，按它的枚举和引用填写，不能自造字段或用自由文本代替要求的结构。

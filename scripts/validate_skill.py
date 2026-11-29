@@ -36,6 +36,56 @@ class Report:
         return any(level == "error" for _, _, _ in self.findings)
 
 
+def check_prompt_format(raw: bytes, name: str) -> None:
+    def text(value: object) -> bool:
+        return isinstance(value, str) and bool(value.strip())
+
+    def texts(value: object) -> bool:
+        return isinstance(value, list) and bool(value) and all(text(item) for item in value)
+
+    value = json.loads(raw)
+    if set(value) != {"schemaVersion", "skillId", "profileId", "targets", "modes", "fixtures"}:
+        raise ValueError("invalid profile fields")
+    if value["schemaVersion"] != 1 or value["skillId"] != name or not text(value["profileId"]):
+        raise ValueError("invalid profile identity")
+    if not isinstance(value["targets"], list) or not value["targets"]:
+        raise ValueError("targets must be a nonempty list")
+    for row in value["targets"]:
+        if not text(row.get("canonicalTargetId")):
+            raise ValueError("canonical target identity is required")
+        adapter = text(row.get("adapterId")) and text(row.get("operationId"))
+        workflow = text(row.get("workflowId")) and texts(row.get("workflowVersions"))
+        provider = text(row.get("providerKind")) and texts(row.get("modelIds"))
+        if not (adapter or workflow or provider):
+            raise ValueError("target requires a complete stable identity")
+    if not isinstance(value["modes"], list) or not value["modes"]:
+        raise ValueError("modes must be a nonempty list")
+    modes = set()
+    for row in value["modes"]:
+        declared = row.get("modes")
+        if not texts(declared) or len(set(declared)) != len(declared) or modes.intersection(declared):
+            raise ValueError("modes must be unique nonempty strings")
+        if row.get("mediaSyntax") not in {"none", "h3", "qwen"}:
+            raise ValueError("unknown media syntax")
+        if row.get("descriptionLanguages") not in {"english", "followInput"}:
+            raise ValueError("unknown description language rule")
+        if row.get("timeNotation") not in {"secondsLabels", "unrestricted"}:
+            raise ValueError("unknown time notation")
+        if "sections" in row and not texts(row["sections"]):
+            raise ValueError("sections must be nonempty strings")
+        modes.update(declared)
+    statuses = set()
+    for row in value["fixtures"]:
+        if row.get("mode") not in modes or not isinstance(row.get("prompt"), str) or not text(row.get("source")):
+            raise ValueError("fixture needs a supported mode, prompt and source")
+        media = row.get("media", {})
+        if set(media) != {"images", "videos", "audio"} or any(type(n) is not int or n < 0 for n in media.values()):
+            raise ValueError("fixture media counts must be nonnegative integers")
+        statuses.add(row.get("expected"))
+    if statuses != {"match", "suggest", "unknown"}:
+        raise ValueError("fixtures must cover match, suggest and unknown")
+
+
 def check_package(package: Path, profile: str) -> Report:
     report = Report()
     skill_path = package / "SKILL.md"
@@ -78,6 +128,12 @@ def check_package(package: Path, profile: str) -> Report:
                             "FORMAT_LAYOUT",
                             f"{package}: {mode} must list identityAnchor first",
                         )
+    prompt_format_rel = "references/prompt-format-rules.v1.json"
+    if prompt_format_rel in files:
+        try:
+            check_prompt_format(files[prompt_format_rel], name)
+        except (ValueError, AttributeError, TypeError) as exc:
+            report.add("error", "FORMAT_PROMPT_RULES", f"{package}: {exc}")
     if profile == "format":
         return report
     current, historical = load_hosts()

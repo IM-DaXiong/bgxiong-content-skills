@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "profileId": "qwen-image-2-1-prompt-writing:v1",
+  "skillId": "qwen-image-2-1-prompt-writing",
+  "targets": [
+    {
+      "canonicalTargetId": "image.qwen-2-1-edit",
+      "adapterId": "local.example.comfy-qwen-i2i",
+      "operationId": "local.example.comfy-qwen-i2i/qwen-i2i",
+      "modelIds": [
+        "qwen-image-2.1-single-edit"
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "modes": [
+        "i2i"
+      ],
+      "mediaSyntax": "qwen",
+      "descriptionLanguages": "followInput",
+      "timeNotation": "unrestricted"
+    }
+  ],
+  "fixtures": [
+    {
+      "mode": "i2i",
+      "prompt": "把原图的蓝色外套改成暗红色，保留原有姿态和背景。",
+      "media": {
+        "images": 1,
+        "videos": 0,
+        "audio": 0
+      },
+      "expected": "match",
+      "source": "图片编辑，明确改什么、保留什么"
+    },
+    {
+      "mode": "i2i",
+      "prompt": "Change the coat in <image2> to dark red.",
+      "media": {
+        "images": 1,
+        "videos": 0,
+        "audio": 0
+      },
+      "expected": "suggest",
+      "source": "图片编辑，素材编号"
+    },
+    {
+      "mode": "i2i",
+      "prompt": "改红",
+      "media": {
+        "images": 1,
+        "videos": 0,
+        "audio": 0
+      },
+      "expected": "unknown",
+      "source": "图片编辑，明确改什么、保留什么"
+    }
+  ]
+}

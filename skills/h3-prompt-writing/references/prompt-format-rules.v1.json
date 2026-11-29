@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "profileId": "h3-prompt-writing:v1",
+  "skillId": "h3-prompt-writing",
+  "targets": [
+    {
+      "canonicalTargetId": "video.minimax-h3",
+      "providerKind": "video_minimax_h3",
+      "modelIds": [
+        "MiniMax-H3"
+      ]
+    },
+    {
+      "canonicalTargetId": "video.runninghub-h3.slot2",
+      "adapterId": "local.thirdparty.runninghub-h3-all",
+      "operationId": "local.thirdparty.runninghub-h3-all/slot2"
+    },
+    {
+      "canonicalTargetId": "video.runninghub-h3.slot3",
+      "adapterId": "local.thirdparty.runninghub-h3-all",
+      "operationId": "local.thirdparty.runninghub-h3-all/slot3"
+    },
+    {
+      "canonicalTargetId": "video.runninghub-h3.slot4",
+      "adapterId": "local.thirdparty.runninghub-h3-all",
+      "operationId": "local.thirdparty.runninghub-h3-all/slot4"
+    },
+    {
+      "canonicalTargetId": "video.runninghub-h3.i2v",
+      "adapterId": "local.thirdparty.runninghub-h3-all",
+      "operationId": "local.thirdparty.runninghub-h3-all/i2v"
+    },
+    {
+      "canonicalTargetId": "video.runninghub-h3.fl2va",
+      "adapterId": "local.thirdparty.runninghub-h3-all",
+      "operationId": "local.thirdparty.runninghub-h3-all/fl2va"
+    }
+  ],
+  "modes": [
+    {
+      "modes": [
+        "text_to_video",
+        "image_to_video",
+        "first_frame",
+        "first_last_frame",
+        "last_frame"
+      ],
+      "mediaSyntax": "h3",
+      "descriptionLanguages": "english",
+      "timeNotation": "secondsLabels",
+      "sections": [
+        "integrated_multimodal_description",
+        "overall_soundscape",
+        "non_diegetic_music"
+      ]
+    },
+    {
+      "modes": [
+        "multi_image_to_video",
+        "reference_images",
+        "reference_video",
+        "mixed_reference"
+      ],
+      "mediaSyntax": "h3",
+      "descriptionLanguages": "english",
+      "timeNotation": "secondsLabels",
+      "sections": [
+        "subject_definitions",
+        "summary",
+        "retention_analysis",
+        "detailed_description",
+        "overall_soundscape",
+        "non_diegetic_music"
+      ]
+    }
+  ],
+  "fixtures": [
+    {
+      "mode": "text_to_video",
+      "prompt": "<integrated_multimodal_description>\nThe dancer turns three seconds later and says: “再见”.\n</integrated_multimodal_description>\n<overall_soundscape>\nRain falls against the windows.\n</overall_soundscape>\n<non_diegetic_music>\nN/A\n</non_diegetic_music>",
+      "media": {
+        "images": 0,
+        "videos": 0,
+        "audio": 0
+      },
+      "expected": "match",
+      "source": "官方结构对照、交付给用户的提示词"
+    },
+    {
+      "mode": "text_to_video",
+      "prompt": "<integrated_multimodal_description>\n[00:03] The dancer turns three seconds later and says: “再见”.\n</integrated_multimodal_description>\n<overall_soundscape>\nRain falls against the windows.\n</overall_soundscape>\n<non_diegetic_music>\nN/A\n</non_diegetic_music>",
+      "media": {
+        "images": 0,
+        "videos": 0,
+        "audio": 0
+      },
+      "expected": "suggest",
+      "source": "references/base-en.txt 的时间写法"
+    },
+    {
+      "mode": "text_to_video",
+      "prompt": "“再见。”",
+      "media": {
+        "images": 0,
+        "videos": 0,
+        "audio": 0
+      },
+      "expected": "unknown",
+      "source": "交付给用户的提示词保留原话"
+    }
+  ]
+}
