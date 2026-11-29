@@ -1,6 +1,6 @@
 # 动作打斗提示词
 
-状态：`source-approved`。版本：`1.7.0`。工作流：`clips-v1`。包目录：`skills/action-fight-prompt`。
+状态：`source-approved`。版本：`1.8.0`。工作流：`clips-v1`。包目录：`skills/action-fight-prompt`。
 
 ## 用途
 
@@ -30,13 +30,13 @@
 
 ## 可预期效果
 
-1.7.0 增加动势、空间关系、剪辑连续性和动作可见性的成稿检查。新版本的模型生成对照待验。
+1.8.0 增加短时间窗的动作取舍，以及转向、停步时的声画动机。模型改写与生成视频效果待验。
 
 1.6.0 经 MiniMax-M3 实测。四动作短稿保住了人物归属及空中结尾，但只返回一句动作概述。14 秒英文稿仍沿用旧切点，并重复第 3 镜，整场重排未通过。仅验证提示词文本。
 
 ## 安装与启用
 
-在比格熊的技能库中检查在线更新。安装原版 1.1.0 或 1.6.0 的用户可升级至 1.7.0，也可下载 ZIP 后导入。
+1.8.0 可从本批 ZIP 导入。下方链接为此前已发布的 1.7.0。
 
 [下载 1.7.0 安装包](https://r.bgxiong.com/client/ai-story/bgxiong-content-skills/action-fight-prompt-1.7.0.zip) · [查看签名索引](https://r.bgxiong.com/client/ai-story/bgxiong-content-skills/latest.json)
 

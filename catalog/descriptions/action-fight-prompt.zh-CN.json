@@ -2,7 +2,7 @@
   "name": "action-fight-prompt",
   "displayName": "动作打斗提示词",
   "packagePath": "skills/action-fight-prompt",
-  "version": "1.7.0",
+  "version": "1.8.0",
   "workflow": "clips-v1",
   "hosts": [
     "optimize-segment",
@@ -23,7 +23,7 @@
   ],
   "observedEvidence": {
     "status": "not-run",
-    "statement": "1.7.0 增加动势、空间关系、剪辑连续性和动作可见性的成稿检查。新版本的模型生成对照待验。"
+    "statement": "1.8.0 增加短时间窗的动作取舍，以及转向、停步时的声画动机。模型改写与生成视频效果待验。"
   },
   "exampleStatus": "pending",
   "limits": [
