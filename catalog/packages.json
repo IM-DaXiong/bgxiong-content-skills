@@ -261,6 +261,19 @@
       "workflow": "clips-v1",
       "distribution": "source-approved",
       "rights": "project-license"
+    },
+    {
+      "name": "optimize-clip-fight",
+      "version": "1.1.0",
+      "path": "skills/optimize-clip-fight",
+      "packageDigest": "sha256:cc2b0340a429a2a297b323c13dc46df1d161da7d61b183760b0ce740c3442ad7",
+      "hosts": [
+        "optimize-segment",
+        "clip-video-draft"
+      ],
+      "workflow": "clips-v1",
+      "distribution": "source-approved",
+      "rights": "project-license"
     }
   ]
 }

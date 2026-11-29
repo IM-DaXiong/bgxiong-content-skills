@@ -421,9 +421,9 @@
       "sourcePath": "fixtures/agent-skills/optimize-clip-fight",
       "sourceDigest": "sha256:67bbc3d714fd130f15e50843dbed5240964c88b391acad5ad8708b531f9504b4",
       "blocked": false,
-      "disposition": "teaching-or-fixture",
-      "copiedTo": "examples/teaching/optimize-clip-fight",
-      "copiedDigest": "sha256:67bbc3d714fd130f15e50843dbed5240964c88b391acad5ad8708b531f9504b4"
+      "disposition": "promoted-to-source",
+      "copiedTo": "skills/optimize-clip-fight",
+      "copiedDigest": "sha256:cc2b0340a429a2a297b323c13dc46df1d161da7d61b183760b0ce740c3442ad7"
     },
     {
       "name": "optimize-clip-micro-expression",

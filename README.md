@@ -48,6 +48,7 @@
 
 ### 当前可按 clips-v1 阅读的正式素材
 
+- **写实搏击提示词**（`optimize-clip-fight`，1.1.0）：润色写实搏击片段的视频提示词，写清人物距离、接触反应与前后镜头的位置关系，保留原稿事实、对白及风格。 详见 [说明](docs/skills/optimize-clip-fight.zh-CN.md)。效果：设计用途来自该包正文。本仓库没有为这个方法附上模型实测前后对照。
 - **电商短视频创作**（`product-short-video`，1.2.0）：根据单件商品的参考图与可选演员、场景、简要说明，规划 15 秒或 30 秒电商短视频（含人物出镜试吃、推荐与对戏的剧情带货小段），按演示底板与投放包装两层拆三条投放变体，并展开为连续分镜。 详见 [说明](docs/skills/product-short-video.zh-CN.md)。效果：设计用途来自该包正文。本仓库没有为这个方法附上模型实测前后对照。
 
 - **武侠打斗提示词**（`action-fight-prompt`，1.9.0）：将已有武打描述或视频提示词润色成潇洒飘逸的港式武侠交手。适合双人过招、连贯快切、轻功腾跃与威亚感身段，保留原稿结局和参考图。 详见 [说明](docs/skills/action-fight-prompt.zh-CN.md)。效果：1.9.0 更名为「武侠打斗提示词」，用同一场过招示范快切接势与威亚感腾跃。模型改写与视频效果待验。
@@ -98,7 +99,6 @@
 - **IMAX大画幅胶片·人像·视频**（`large-format-film-portrait-video`，2.0.1）：为人像视频提供简短的大画幅胶片摄影质感；保留用户已定镜头、画幅与内容。 详见 [说明](docs/skills/large-format-film-portrait-video.zh-CN.md)。效果：设计用途来自该包正文。本仓库没有为这个方法附上模型实测前后对照。
 - **BGX 动态包装设计**（`motion-design`，0.2.0）：动态包装设计方法。根据当前片段的字幕/口播与已安装动态模板的 props schema，给出每张动态卡片用哪个模板、何时出现、填什么内容；只产出符合 design.schema 的 JSON 方案，不渲染、不安装、不改文件。 详见 [说明](docs/skills/motion-design.zh-CN.md)。效果：设计用途来自该包正文。本仓库没有为这个方法附上模型实测前后对照。
 - **标准多视角定妆**（`native-image-policy`，1.0.1）：内置多视图槽位。提示词正文仍在应用的官方生成策略合同里，本包只列出演员与角色共用的转面顺序。 详见 [说明](docs/skills/native-image-policy.zh-CN.md)。效果：设计用途来自该包正文。本仓库没有为这个方法附上模型实测前后对照。
-- **写实搏击提示词**（`optimize-clip-fight`，1.1.0）：润色写实搏击片段的视频提示词，写清人物距离、接触反应与前后镜头的位置关系，保留原稿事实、对白及风格。 详见 [说明](docs/skills/optimize-clip-fight.zh-CN.md)。效果：设计用途来自该包正文。本仓库没有为这个方法附上模型实测前后对照。
 - **微表情片段优化**（`optimize-clip-micro-expression`，1.0.2）：优化人物局部表演与情绪因果，让细微反应清楚而自然，保持对白和镜头意图。 详见 [说明](docs/skills/optimize-clip-micro-expression.zh-CN.md)。效果：设计用途来自该包正文。本仓库没有为这个方法附上模型实测前后对照。
 - **片段连续性优化**（`optimize-segment-continuity`，1.0.2）：连接当前片段与前后状态，保留对白、画面文字、关键事实及用户否定要求。 详见 [说明](docs/skills/optimize-segment-continuity.zh-CN.md)。效果：设计用途来自该包正文。本仓库没有为这个方法附上模型实测前后对照。
 - **短视频创意片段**（`short-video-creative`，1.0.2）：围绕观看理由、核心视觉机制和信息推进组织短视频片段，声音锚点以真实素材为准。 详见 [说明](docs/skills/short-video-creative.zh-CN.md)。效果：设计用途来自该包正文。本仓库没有为这个方法附上模型实测前后对照。

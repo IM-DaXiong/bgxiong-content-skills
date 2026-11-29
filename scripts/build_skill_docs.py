@@ -39,16 +39,16 @@ def headings(body: str) -> list[str]:
     return found[:8]
 
 
-def classify(meta: dict[str, str], kind: str, name: str) -> str:
+def classify(meta: dict[str, str], package: Path) -> str:
     if publication_blocked(meta):
         return "blocked"
     current, _historical = load_hosts()
     tokens = host_tokens(meta)
     workflow_ok = meta.get("bgx-workflow") == CURRENT_WORKFLOW
     hosts_ok = bool(tokens) and all(token in current for token in tokens)
-    if kind == "builtin" and workflow_ok and hosts_ok:
+    if package.parent == ROOT / "skills" and workflow_ok and hosts_ok:
         return "source-approved"
-    if kind == "builtin":
+    if package.parent == ROOT / "skills":
         return "source-retained-not-current"
     if workflow_ok and hosts_ok:
         return "teaching"
@@ -178,7 +178,7 @@ def main() -> int:
                 continue
             package = ROOT / item["copiedTo"]
             meta, body, files = load_skill(package)
-            distribution = classify(meta, "builtin" if item["kind"] == "builtin" else "fixture", name)
+            distribution = classify(meta, package)
             variants.append((item, meta, body, files, distribution, item["copiedTo"]))
         if not variants:
             continue

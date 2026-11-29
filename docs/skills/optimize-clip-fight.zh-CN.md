@@ -1,6 +1,6 @@
 # 写实搏击提示词
 
-状态：`teaching`。版本：`1.1.0`。工作流：`clips-v1`。包目录：`examples/teaching/optimize-clip-fight`。
+状态：`source-approved`。版本：`1.1.0`。工作流：`clips-v1`。包目录：`skills/optimize-clip-fight`。
 
 ## 用途
 
@@ -32,7 +32,7 @@
 
 ## 安装与启用
 
-在比格熊中使用目录或 ZIP 导入 `examples/teaching/optimize-clip-fight`，预览后确认替换。单文件导入会丢掉 references 等附件，带布局的包不要只用单文件。
+在比格熊中使用目录或 ZIP 导入 `skills/optimize-clip-fight`，预览后确认替换。单文件导入会丢掉 references 等附件，带布局的包不要只用单文件。
 
 ## 示例
 

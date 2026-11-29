@@ -1,14 +1,14 @@
 {
   "name": "optimize-clip-fight",
   "displayName": "写实搏击提示词",
-  "packagePath": "examples/teaching/optimize-clip-fight",
+  "packagePath": "skills/optimize-clip-fight",
   "version": "1.1.0",
   "workflow": "clips-v1",
   "hosts": [
     "optimize-segment",
     "clip-video-draft"
   ],
-  "distribution": "teaching",
+  "distribution": "source-approved",
   "scenario": "润色写实搏击片段的视频提示词，写清人物距离、接触反应与前后镜头的位置关系，保留原稿事实、对白及风格。",
   "audience": "正在使用比格熊创作工作台、并选择了上述用途的作者。",
   "painPoints": [
