@@ -2,9 +2,9 @@
   "packages": [
     {
       "name": "action-fight-prompt",
-      "version": "1.6.0",
+      "version": "1.7.0",
       "path": "skills/action-fight-prompt",
-      "packageDigest": "sha256:c820017debb11706a67f39f68152f0fc4583426a2c74206f645e7127565988cb",
+      "packageDigest": "sha256:e67e9cc7ae83ccdf4a9a53bddbf6e551ca5a4cdb30c7753083c9eff858cad0a2",
       "hosts": [
         "optimize-segment",
         "clip-video-draft"
