@@ -33,7 +33,7 @@ class Report:
             return any(level == "error" and code.startswith("FORMAT_") for level, code, _ in self.findings)
         if profile == "author-current":
             return any(level == "error" for level, code, _ in self.findings if not code.startswith("PUBLISH_"))
-        return any(level == "error" for _, _, _ in self.findings)
+        return any(level == "error" for level, _, _ in self.findings)
 
 
 def check_prompt_format(raw: bytes, name: str) -> None:
@@ -151,6 +151,20 @@ def check_package(package: Path, profile: str) -> Report:
         return report
     current, historical = load_hosts()
     tokens = host_tokens(meta)
+    optimization_hosts = {
+        "optimize-image-prompt", "image-photography-style", "multi-view",
+        "clip-environment-prompt", "chapter-scene-design", "clip-frame-plan",
+        "clip-frame-prompt", "optimize-segment", "video-prompt-projection",
+        "video-photography-style", "clip-video-draft", "optimize-storyboard-shot",
+        "scene-storyboard",
+    }
+    request_limit = meta.get("bgx-max-model-requests")
+    if request_limit is not None or optimization_hosts.intersection(tokens):
+        if not isinstance(request_limit, str) or not request_limit.isascii() or not request_limit.isdecimal() or not request_limit.lstrip("0"):
+            report.add(
+                "error", "AUTHOR_OPTIMIZE_REQUEST_LIMIT",
+                f"{package}: bgx-max-model-requests must be a quoted positive integer",
+            )
     if not tokens:
         report.add("error", "AUTHOR_HOSTS_EMPTY", f"{package}: bgx-hosts is empty")
     unknown = [token for token in tokens if token not in historical]

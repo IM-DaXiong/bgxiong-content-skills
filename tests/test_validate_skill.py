@@ -52,7 +52,7 @@ class ValidateTests(unittest.TestCase):
             package = Path(tmp) / "h3-prompt-writing"
             self.write_package(
                 package,
-                "---\nname: h3-prompt-writing\ndescription: blocked\nmetadata:\n  version: \"1.0.0\"\n  bgx-workflow: clips-v1\n  bgx-hosts: video-prompt-projection\n---\n\n# T\n",
+                "---\nname: h3-prompt-writing\ndescription: blocked\nmetadata:\n  version: \"1.0.0\"\n  bgx-workflow: clips-v1\n  bgx-hosts: video-prompt-projection\n  bgx-max-model-requests: \"3\"\n---\n\n# T\n",
             )
             report = check_package(package, "publish")
             self.assertFalse(report.failed("publish"), report.findings)

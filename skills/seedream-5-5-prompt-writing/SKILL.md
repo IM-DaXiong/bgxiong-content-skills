@@ -2,8 +2,9 @@
 name: seedream-5-5-prompt-writing
 description: "为豆包 Seedream 5.5 优化文生图、单图编辑和多参考图合成提示词。沿用用户语言和素材顺序，明确改动范围、保留项、画内文字与透明区域。供图片工作台的优化助手使用。"
 metadata:
+  bgx-max-model-requests: "3"
   bgx-workflow: clips-v1
-  version: "1.0.0"
+  version: "1.0.1"
   bgx-categories: "visual-style"
   bgx-hosts: "optimize-image-prompt"
   bgx-display-name: "Seedream 5.5 图片提示词"
@@ -49,3 +50,7 @@ metadata:
 - [火山方舟 Seedream 5.5 教程](https://docs.volcengine.com/docs/ark/seedream-5-5?lang=zh)
 - [火山方舟图片生成 API](https://docs.volcengine.com/docs/ark/image-generation-api?lang=zh)
 - [字节跳动 Seedream 5.5 模型页](https://seed.bytedance.com/en/seedream5_5)
+
+## 成稿自评
+
+为减少成稿中的细节偏差，对照原稿、用户要求和实际绑定检查。构图、主体与所有参考编号一致，编辑内容限于用户选定范围。有具体可修正的偏差时请求下一轮，并写明需修正之处。满足要求或没有可修正项时结束。每轮交付完整正文。

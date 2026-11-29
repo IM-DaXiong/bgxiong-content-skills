@@ -2,8 +2,9 @@
 name: h3-image-prompt-writing
 description: "为 MiniMax H3-Image 整理文生图与参考图编辑提示词，使用有序 Picture 引用、稳定 Subject 定义和明确的保留关系，保留用户事实与画内文字。供图片工作台优化提示词使用。"
 metadata:
+  bgx-max-model-requests: "3"
   bgx-workflow: clips-v1
-  version: "1.0.2"
+  version: "1.0.3"
   bgx-categories: "visual-style"
   bgx-hosts: "optimize-image-prompt"
   bgx-display-name: "H3-Image 图片提示词"
@@ -50,3 +51,7 @@ metadata:
 - [官方编辑指南](https://github.com/MiniMax-AI/MiniMax-H3-Image/blob/6ea7b9e55523a2177e4f759db372065ba6089510/skills/h3-image-prompt-writing/references/edit-en.txt)
 
 本包尚未完成应用内文本模型优化和同参数图片前后对照。SDK 生成通路的通过记录另见适配器交接。
+
+## 成稿自评
+
+为减少成稿中的细节偏差，对照原稿、用户要求和实际绑定检查。主体与参考图的绑定正确，保留原画面文字、用户指定的构图和修改范围。有具体可修正的偏差时请求下一轮，并写明需修正之处。满足要求或没有可修正项时结束。每轮交付完整正文。

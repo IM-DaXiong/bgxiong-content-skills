@@ -2,8 +2,9 @@
 name: h3-multi-reference-content
 description: "整理 MiniMax H3 多参视频的片段原稿，明确参考图、视频、音频的用途与归属，保留动作顺序、说话人和逐字对白。"
 metadata:
+  bgx-max-model-requests: "3"
   bgx-workflow: clips-v1
-  version: "1.0.2"
+  version: "1.0.3"
   bgx-categories: "visual-style"
   bgx-display-name: "H3 多参内容整理"
   bgx-hosts: "optimize-segment"
@@ -32,3 +33,7 @@ metadata:
 ## 交付给格式适配
 
 按宿主本次的结构返回事实、来源、引用及原文引句，使用已有的主体与素材标识。内容阶段保留可核对的对应关系，H3 的章节、标签、时间码写法和输出语言由所选格式方法处理。模型、输入模式和可用通道沿用工作台冻结的配置。发现矛盾或缺口时保留可确认的部分并具体指出，不补写人物、对白、素材、时序或设备能力。
+
+## 成稿自评
+
+为减少成稿中的细节偏差，对照原稿、用户要求和实际绑定检查。每份参考素材的用途与编号一致，动作和事件时序完整。有具体可修正的偏差时请求下一轮，并写明需修正之处。满足要求或没有可修正项时结束。每轮交付完整正文。

@@ -2,8 +2,9 @@
 name: h3-prompt-writing
 description: "把应用提供的视频母版整理成项目内 h3@1 兼容提示词。适用于 T2VA、I2VA、FL2VA、L2VA 和 Ref2VA；保留母版事实、台词、时间与参考素材绑定，不负责新增剧情或猜测模型能力。"
 metadata:
+  bgx-max-model-requests: "3"
   bgx-workflow: clips-v1
-  version: "1.2.12"
+  version: "1.2.13"
   bgx-categories: "visual-style"
   bgx-hosts: video-prompt-projection
   bgx-display-name: "H3 视频提示词"
@@ -124,3 +125,7 @@ Soft window light fills the scene.
 ```
 
 普通稿的发声直接写在 text，开口时写清人物和原话，例如 `The worker looks up (S1) and says: <d>[Chinese] 把箱子放这里。</d>`。quoteIds 保持空数组。说话人标记用于成稿阅读和生成，无需单独提取引文。原话原语种逐字保留。无画外音不补画外音，无跨镜或截断不补对应标签。仅专用 h3@1 重用含结构化引文的已有母稿时，通过真实 quoteId 由程序插入，避免双写。
+
+## 成稿自评
+
+为减少成稿中的细节偏差，对照原稿、用户要求和实际绑定检查。参考图、音频和视频的用途与编号一致，保留对白、时间边界和动作终态。有具体可修正的偏差时请求下一轮，并写明需修正之处。满足要求或没有可修正项时结束。每轮交付完整正文。

@@ -2,8 +2,9 @@
 name: literary-clip-storyboard-planning
 description: "为生成片段稿约束文戏片段中的分镜提示词写法。不负责把剧集拆成多个片段，也不覆盖武戏分镜规划。"
 metadata:
+  bgx-max-model-requests: "3"
   bgx-workflow: clips-v1
-  version: "1.1.0"
+  version: "1.1.1"
   bgx-hosts: "clip-video-draft"
   bgx-display-name: "文戏片段分镜规划"
 ---
@@ -143,3 +144,7 @@ metadata:
 ## 运镜
 
 对戏镜头默认少运镜，机位基本稳定。只有为了跟随轻微位移、靠近表情或保持过肩关系时，才使用很小的移动。禁止为了好看而连续推、拉、摇、移或绕拍。
+
+## 成稿自评
+
+为减少成稿中的细节偏差，对照原稿、用户要求和实际绑定检查。保留叙事因果、对白及原有事件次序，镜头能表达用户指定的重点。有具体可修正的偏差时请求下一轮，并写明需修正之处。满足要求或没有可修正项时结束。每轮交付完整正文。

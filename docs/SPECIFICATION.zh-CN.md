@@ -10,6 +10,7 @@
 - `metadata.bgx-workflow`：当前执行写 `clips-v1`。这不是开放技能格式的必填项；缺少它时应用仍可导入，但当前执行不可用。
 - `metadata.version`：自有发行包使用 `MAJOR.MINOR.PATCH`。
 - `metadata.bgx-display-name`：可选的展示名。
+- 提示词改写或优化用途在 `metadata.bgx-max-model-requests` 中声明正整数字符串，如 `"3"`。数量含首轮，宿主最多执行 10 次。正文提供自评目的、标准和继续条件，并要求每轮给出完整成稿。
 
 正文写创作方法和素材表达规则。机器读取的布局使用 `references/layout.json` 中宿主已支持的字段。适配器模型的时长、画幅、分辨率、素材槽和其他操作参数以当前包声明为准。需要给外部智能体配置已安装操作时，使用应用的公开工作台合同，见[宿主能力边界](HOST-CAPABILITIES.zh-CN.md)。
 
