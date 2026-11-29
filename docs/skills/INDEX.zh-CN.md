@@ -40,7 +40,7 @@
 - [IMAX大画幅胶片·人像·视频](large-format-film-portrait-video.zh-CN.md)：teaching。为人像视频提供简短的大画幅胶片摄影质感；保留用户已定镜头、画幅与内容。
 - [BGX 动态包装设计](motion-design.zh-CN.md)：teaching。动态包装设计方法。根据当前片段的字幕/口播与已安装动态模板的 props schema，给出每张动态卡片用哪个模板、何时出现、填什么内容；只产出符合 design.schema 的 JSON 方案，不渲染、不安装、不改文件。
 - [标准多视角定妆](native-image-policy.zh-CN.md)：teaching。内置多视图槽位。提示词正文仍在应用的官方生成策略合同里，本包只列出演员与角色共用的转面顺序。
-- [武打片段优化](optimize-clip-fight.zh-CN.md)：teaching。优化动作片段的空间与接触结果，保护原稿事实、对白及用户风格。
+- [写实搏击提示词](optimize-clip-fight.zh-CN.md)：teaching。润色写实搏击片段的视频提示词，写清人物距离、接触反应与前后镜头的位置关系，保留原稿事实、对白及风格。
 - [微表情片段优化](optimize-clip-micro-expression.zh-CN.md)：teaching。优化人物局部表演与情绪因果，让细微反应清楚而自然，保持对白和镜头意图。
 - [片段连续性优化](optimize-segment-continuity.zh-CN.md)：teaching。连接当前片段与前后状态，保留对白、画面文字、关键事实及用户否定要求。
 - [短视频创意片段](short-video-creative.zh-CN.md)：teaching。围绕观看理由、核心视觉机制和信息推进组织短视频片段，声音锚点以真实素材为准。

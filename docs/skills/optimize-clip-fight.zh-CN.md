@@ -1,10 +1,10 @@
-# 武打片段优化
+# 写实搏击提示词
 
-状态：`teaching`。版本：`1.0.2`。工作流：`clips-v1`。包目录：`examples/teaching/optimize-clip-fight`。
+状态：`teaching`。版本：`1.0.3`。工作流：`clips-v1`。包目录：`examples/teaching/optimize-clip-fight`。
 
 ## 用途
 
-优化动作片段的空间与接触结果，保护原稿事实、对白及用户风格。
+润色写实搏击片段的视频提示词，写清人物距离、接触反应与前后镜头的位置关系，保留原稿事实、对白及风格。
 
 ## 适用场景
 

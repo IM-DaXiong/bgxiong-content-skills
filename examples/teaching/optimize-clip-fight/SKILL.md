@@ -1,15 +1,15 @@
 ---
 name: optimize-clip-fight
-description: "优化动作片段的空间与接触结果，保护原稿事实、对白及用户风格。"
+description: "润色写实搏击片段的视频提示词，写清人物距离、接触反应与前后镜头的位置关系，保留原稿事实、对白及风格。"
 metadata:
   bgx-workflow: clips-v1
-  version: "1.0.2"
+  version: "1.0.3"
   bgx-categories: "story-writing storyboard review-rewrite"
   bgx-hosts: "optimize-segment clip-video-draft"
-  bgx-display-name: "武打片段优化"
+  bgx-display-name: "写实搏击提示词"
 ---
 
-# 武打片段优化
+# 写实搏击提示词
 
 ## 方法
 
