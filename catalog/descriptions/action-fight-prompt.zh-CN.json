@@ -1,18 +1,19 @@
 {
   "name": "action-fight-prompt",
-  "displayName": "动作打斗提示词",
+  "displayName": "武侠打斗提示词",
   "packagePath": "skills/action-fight-prompt",
-  "version": "1.8.0",
+  "version": "1.9.0",
   "workflow": "clips-v1",
   "hosts": [
     "optimize-segment",
     "clip-video-draft"
   ],
   "distribution": "source-approved",
-  "scenario": "从用户的关键动作或旧稿编排连续表演，按观众需要看清的变化重写分镜、节奏和机位，保留事件结果、参考图与明确锁定项。",
+  "scenario": "将已有武打描述或视频提示词润色成潇洒飘逸的港式武侠交手。适合双人过招、连贯快切、轻功腾跃与威亚感身段，保留原稿结局和参考图。",
   "audience": "正在使用比格熊创作工作台、并选择了上述用途的作者。",
   "painPoints": [
     "从原稿取出必须拍到的事",
+    "把交手的节拍接起来",
     "先校动作，再选机位",
     "把打击感写成画面",
     "写成可直接使用的分镜"
@@ -23,7 +24,7 @@
   ],
   "observedEvidence": {
     "status": "not-run",
-    "statement": "1.8.0 增加短时间窗的动作取舍，以及转向、停步时的声画动机。模型改写与生成视频效果待验。"
+    "statement": "1.9.0 更名为「武侠打斗提示词」，用同一场过招示范快切接势与威亚感腾跃。模型改写与视频效果待验。"
   },
   "exampleStatus": "pending",
   "limits": [
