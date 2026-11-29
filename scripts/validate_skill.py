@@ -51,12 +51,23 @@ def check_prompt_format(raw: bytes, name: str) -> None:
     if not isinstance(value["targets"], list) or not value["targets"]:
         raise ValueError("targets must be a nonempty list")
     for row in value["targets"]:
+        if set(row) - {"canonicalTargetId", "providerKind", "modelIds", "adapterId", "operationId",
+                       "workflowId", "workflowVersions", "workflowDigests", "modes", "ruleMode"}:
+            raise ValueError("unknown target field")
         if not text(row.get("canonicalTargetId")):
             raise ValueError("canonical target identity is required")
         adapter = text(row.get("adapterId")) and text(row.get("operationId"))
         workflow = text(row.get("workflowId")) and texts(row.get("workflowVersions"))
         provider = text(row.get("providerKind")) and texts(row.get("modelIds"))
-        if not (adapter or workflow or provider):
+        digests = row.get("workflowDigests")
+        if digests is not None and (not texts(digests) or any(
+            len(digest) != 64 or any(c not in "0123456789abcdef" for c in digest)
+            for digest in digests
+        )):
+            raise ValueError("workflowDigests must contain verified SHA-256 values")
+        if "modes" in row and not texts(row["modes"]):
+            raise ValueError("target modes must be nonempty strings")
+        if not (adapter or workflow or provider or digests):
             raise ValueError("target requires a complete stable identity")
     if not isinstance(value["modes"], list) or not value["modes"]:
         raise ValueError("modes must be a nonempty list")
@@ -74,6 +85,8 @@ def check_prompt_format(raw: bytes, name: str) -> None:
         if "sections" in row and not texts(row["sections"]):
             raise ValueError("sections must be nonempty strings")
         modes.update(declared)
+    if any("ruleMode" in row and row["ruleMode"] not in modes for row in value["targets"]):
+        raise ValueError("target ruleMode must name declared rules")
     statuses = set()
     for row in value["fixtures"]:
         if row.get("mode") not in modes or not isinstance(row.get("prompt"), str) or not text(row.get("source")):

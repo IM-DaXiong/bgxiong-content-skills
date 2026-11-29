@@ -63,9 +63,9 @@
     },
     {
       "name": "h3-prompt-writing",
-      "version": "1.2.11",
+      "version": "1.2.12",
       "path": "skills/h3-prompt-writing",
-      "packageDigest": "sha256:3cefdd4d1ea83be924a8de7f0bff35c2788c9ca330e87df2cc1a01932f4ed0ff",
+      "packageDigest": "sha256:04c9e495f88b1363975d48285c53153fa7d246bff7c37c2e485db6d8ffbc9d17",
       "hosts": [
         "video-prompt-projection"
       ],
@@ -101,9 +101,9 @@
     },
     {
       "name": "qwen-image-2-1-prompt-writing",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "path": "skills/qwen-image-2-1-prompt-writing",
-      "packageDigest": "sha256:5c38c2e3112c5cf97cd2f44f35f2efb4662c198c1acdcdbc134751b8d766c9c9",
+      "packageDigest": "sha256:1eb0d5f960cc18c9dd2e80775d8e361b6ea2b2d3946266461c13311c36325ad2",
       "hosts": [
         "optimize-image-prompt",
         "clip-environment-prompt"
@@ -165,9 +165,9 @@
     },
     {
       "name": "h3-image-prompt-writing",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "path": "skills/h3-image-prompt-writing",
-      "packageDigest": "sha256:9c0dfce1966f0fe590c6205bb512801048bcc6efaa7c562da8c2343bc2898a19",
+      "packageDigest": "sha256:07cc64d0e2507a9377ed03bc3fa6e8214a8322363378cd2b53c45a2b4b86934c",
       "hosts": [
         "optimize-image-prompt"
       ],

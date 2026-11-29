@@ -8,32 +8,323 @@
       "providerKind": "video_minimax_h3",
       "modelIds": [
         "MiniMax-H3"
+      ],
+      "modes": [
+        "text_to_video",
+        "image_to_video",
+        "first_last_frame",
+        "last_frame_only",
+        "multi_image_to_video",
+        "reference_to_video"
+      ]
+    },
+    {
+      "canonicalTargetId": "video.minimax-h3",
+      "adapterId": "local.bgx.minimax-media",
+      "operationId": "local.bgx.minimax-media/h3-text",
+      "modelIds": [
+        "MiniMax-H3"
+      ],
+      "modes": [
+        "text_to_video"
+      ]
+    },
+    {
+      "canonicalTargetId": "video.runninghub-h3.ref1",
+      "adapterId": "local.thirdparty.runninghub-h3-all",
+      "operationId": "local.thirdparty.runninghub-h3-all/ref1",
+      "modelIds": [
+        "h3.r2v.1slot"
+      ],
+      "modes": [
+        "multi_image_to_video"
       ]
     },
     {
       "canonicalTargetId": "video.runninghub-h3.slot2",
       "adapterId": "local.thirdparty.runninghub-h3-all",
-      "operationId": "local.thirdparty.runninghub-h3-all/slot2"
+      "operationId": "local.thirdparty.runninghub-h3-all/slot2",
+      "modelIds": [
+        "h3.r2v.2slot"
+      ],
+      "modes": [
+        "multi_image_to_video"
+      ]
     },
     {
       "canonicalTargetId": "video.runninghub-h3.slot3",
       "adapterId": "local.thirdparty.runninghub-h3-all",
-      "operationId": "local.thirdparty.runninghub-h3-all/slot3"
+      "operationId": "local.thirdparty.runninghub-h3-all/slot3",
+      "modelIds": [
+        "h3.r2v.3slot"
+      ],
+      "modes": [
+        "multi_image_to_video"
+      ]
     },
     {
       "canonicalTargetId": "video.runninghub-h3.slot4",
       "adapterId": "local.thirdparty.runninghub-h3-all",
-      "operationId": "local.thirdparty.runninghub-h3-all/slot4"
+      "operationId": "local.thirdparty.runninghub-h3-all/slot4",
+      "modelIds": [
+        "h3.r2v.4slot"
+      ],
+      "modes": [
+        "multi_image_to_video"
+      ]
     },
     {
       "canonicalTargetId": "video.runninghub-h3.i2v",
       "adapterId": "local.thirdparty.runninghub-h3-all",
-      "operationId": "local.thirdparty.runninghub-h3-all/i2v"
+      "operationId": "local.thirdparty.runninghub-h3-all/i2v",
+      "modelIds": [
+        "h3.i2v.turbo"
+      ],
+      "modes": [
+        "multi_image_to_video"
+      ],
+      "ruleMode": "image_to_video"
     },
     {
       "canonicalTargetId": "video.runninghub-h3.fl2va",
       "adapterId": "local.thirdparty.runninghub-h3-all",
-      "operationId": "local.thirdparty.runninghub-h3-all/fl2va"
+      "operationId": "local.thirdparty.runninghub-h3-all/fl2va",
+      "modelIds": [
+        "h3.fl2va.s20"
+      ],
+      "modes": [
+        "multi_image_to_video"
+      ],
+      "ruleMode": "image_to_video"
+    },
+    {
+      "canonicalTargetId": "video.runninghub-h3.r2v-turbo",
+      "adapterId": "local.thirdparty.runninghub-h3-all",
+      "operationId": "local.thirdparty.runninghub-h3-all/r2v-turbo",
+      "modelIds": [
+        "runninghub-h3-r2v-turbo-dynamic"
+      ],
+      "modes": [
+        "multi_image_to_video"
+      ]
+    },
+    {
+      "canonicalTargetId": "video.runninghub-h3.r2v-native",
+      "adapterId": "local.thirdparty.runninghub-h3-all",
+      "operationId": "local.thirdparty.runninghub-h3-all/r2v-native",
+      "modelIds": [
+        "runninghub-h3-r2v-dynamic"
+      ],
+      "modes": [
+        "multi_image_to_video"
+      ]
+    },
+    {
+      "canonicalTargetId": "video.runninghub-h3.r2v-soundtrack",
+      "adapterId": "local.thirdparty.runninghub-h3-all",
+      "operationId": "local.thirdparty.runninghub-h3-all/r2v-soundtrack",
+      "modelIds": [
+        "runninghub-h3-r2v-soundtrack"
+      ],
+      "modes": [
+        "multi_image_to_video"
+      ]
+    },
+    {
+      "canonicalTargetId": "video.comfy.h3-t2v",
+      "adapterId": "local.example.comfy-h3-t2v",
+      "operationId": "local.example.comfy-h3-t2v/h3-t2v",
+      "modelIds": [
+        "minimax-h3-t2v"
+      ],
+      "modes": [
+        "text_to_video"
+      ]
+    },
+    {
+      "canonicalTargetId": "video.comfy.h3-r2v",
+      "adapterId": "local.example.comfy-h3-r2v",
+      "operationId": "local.example.comfy-h3-r2v/h3-r2v",
+      "modelIds": [
+        "minimax-h3-r2v"
+      ],
+      "modes": [
+        "multi_image_to_video"
+      ]
+    },
+    {
+      "canonicalTargetId": "video.comfy.h3-r2v-audio",
+      "adapterId": "local.example.comfy-h3-r2v-audio",
+      "operationId": "local.example.comfy-h3-r2v-audio/h3-r2v-audio",
+      "modelIds": [
+        "minimax-h3-r2v-audio"
+      ],
+      "modes": [
+        "multi_image_to_video"
+      ]
+    },
+    {
+      "canonicalTargetId": "video.comfy.h3-continuum",
+      "adapterId": "local.independent.comfy-h3-continuum",
+      "operationId": "local.independent.comfy-h3-continuum/continuum-driving-audio",
+      "modelIds": [
+        "h3-continuum-driving-audio"
+      ],
+      "modes": [
+        "image_to_video"
+      ]
+    },
+    {
+      "canonicalTargetId": "video_comfyui.video_minimax_h3_i2v",
+      "providerKind": "video_comfyui",
+      "workflowDigests": [
+        "6b48ed92d0539cce66fadffccd934baa36eccde92d80c7320d34cfbceb2fa952",
+        "99c1b0aee39209c6418a8ec36fcce83baa5a92a675198041158b06ad094de55e",
+        "e8d9990abd05ec604b17ae4213977e2d4e1ed0f22a7ef728c650e5d78e1c95bf",
+        "f75c73517b17506a9af64c09cde31022f756e814c6df12bfde8a397e9c7e325e"
+      ],
+      "modes": [
+        "image_to_video"
+      ]
+    },
+    {
+      "canonicalTargetId": "video_comfyui.video_minimax_h3_i2v_turbo",
+      "providerKind": "video_comfyui",
+      "workflowDigests": [
+        "05234b4dc63bbd0f1145d695296aa2c121fc78100db868fa8a985a8ae7c2be5d",
+        "681a591667f3c3bd92c6745f32dc6b0b1f56044cc8ccee035812bad4dbd3f399",
+        "7efdfa4de238888b6e5126b63e00129f458d9d0230aff309ae0f32e7886d5c22",
+        "cd87b23bc04757b693f80114e13bed8ca307ae303f42dbe114f392079ebbbefe"
+      ],
+      "modes": [
+        "image_to_video"
+      ]
+    },
+    {
+      "canonicalTargetId": "video_comfyui.video_minimax_h3_l2va",
+      "providerKind": "video_comfyui",
+      "workflowDigests": [
+        "39dabf11c54435cb8eec6681f4ca7752e757d0ce8e84f5c9e66ae22d8047c9f6",
+        "ce923e3ebfbbd7bdc715dadcbce77baaea5184413fab93b22a7e9305200f8abd"
+      ],
+      "modes": [
+        "last_frame_only"
+      ]
+    },
+    {
+      "canonicalTargetId": "video_comfyui.video_minimax_h3_l2va_turbo",
+      "providerKind": "video_comfyui",
+      "workflowDigests": [
+        "0bc308f2eac8797b035e2d41d4bd018ecd0ad8161da30c52f9c41530f14ab3c1",
+        "d2a0588afceac42e90ee5d28dacbc4c533fa9601fc5f7cd7da45ab22d98ab02f"
+      ],
+      "modes": [
+        "last_frame_only"
+      ]
+    },
+    {
+      "canonicalTargetId": "video_comfyui.video_minimax_h3_r2v",
+      "providerKind": "video_comfyui",
+      "workflowDigests": [
+        "099d24eda6263854818975c7209db6f29ebfd0339936c928f12293d5ab029ffb",
+        "3bd2d683b44c8eba2271cac3c81cd80e8e7ec98b6b4cf57bc5bbec8c37431997",
+        "678a159dfa745d4df31d32b9ae056c4f94ccd7fb95da628cebe4fcfa8726641d",
+        "d8e622d774e59198a1372343c22f4974b772b57ba1cef9699dbf69d0e0c9f31d"
+      ],
+      "modes": [
+        "multi_image_to_video",
+        "reference_to_video"
+      ]
+    },
+    {
+      "canonicalTargetId": "video_comfyui.video_minimax_h3_r2v_soundtrack",
+      "providerKind": "video_comfyui",
+      "workflowDigests": [
+        "0d8d9d76fc1bfee79e0d3a3a46b9e18c50d797bfea831e47df9496e677dbc2f8",
+        "1c9d6d0e74e178ec356d40545f2a2ac528dcfabb60bd5dbf652180ddc96d467f",
+        "3ff4f448093bef5c010b11f8bbfff48d670c91f5477a4d9bcc07a182037c8346",
+        "48396e1f864b179d4752c7da2b1ca66140c6a01f514ad0e6d4042d7b8ffdc718"
+      ],
+      "modes": [
+        "multi_image_to_video",
+        "reference_to_video"
+      ]
+    },
+    {
+      "canonicalTargetId": "video_comfyui.video_minimax_h3_r2v_turbo",
+      "providerKind": "video_comfyui",
+      "workflowDigests": [
+        "135b038b59dfcce51891bc7fa6b579b8211321c62a4c102398b3318106efdcb8",
+        "3ad49d31cb7f8b61fcb7cf42df9ec205caac07d22c24e6923b3eb30c3f482b51",
+        "5db1fe7fe5d44d62f2d1609d897ee91c5f0638f6d75203350691d9447afbc8fd",
+        "b4ddbc7e28d740743c512edab00638520e69aa7e3b0ba2b6fbe18da5d94f9936"
+      ],
+      "modes": [
+        "multi_image_to_video",
+        "reference_to_video"
+      ]
+    },
+    {
+      "canonicalTargetId": "video_comfyui.video_minimax_h3_r2v_turbo_soundtrack",
+      "providerKind": "video_comfyui",
+      "workflowDigests": [
+        "330c7c13f1f65e4a592feb01eb03ebd3e29fdae85179b4061106621d6f4a3e5a",
+        "8a7ed14a3bbb6487ac92ebfe64bc21e33f7ceef25239999e2ecedc0864a703d6",
+        "91b02e366189aa833c198153efcb2d33ff66c0694f6565b370fc1e416c25a49d",
+        "92e765700634abbb527f79c827551c39c132893c8baf369de7040c1d7d668403"
+      ],
+      "modes": [
+        "multi_image_to_video",
+        "reference_to_video"
+      ]
+    },
+    {
+      "canonicalTargetId": "video_comfyui.video_minimax_h3_t2v",
+      "providerKind": "video_comfyui",
+      "workflowDigests": [
+        "31ab33fdb053a7834cc866bd7aa08b887518fc656e4a796c89779c6b5e1786e6",
+        "3a7afbcbcec7550e1ad626bbfeb476a7f3485ab4c03941abc71a935729be5fd4",
+        "3cb6b10cae20db8d4ab49b08c910111c830e03410b668986fa786ee7af971aca",
+        "448d166f41792780491ac3d0cac3744d32ff311d395a4a412077d16035ab9d44"
+      ],
+      "modes": [
+        "text_to_video"
+      ]
+    },
+    {
+      "canonicalTargetId": "video_comfyui.video_minimax_h3_t2v_turbo",
+      "providerKind": "video_comfyui",
+      "workflowDigests": [
+        "10080040d757ef7639c3c332d4f628de947633e40a8131d04203443bb5d9279c",
+        "78fe29b2f657fa6edf8123712392e5436fb0cd3c1f7df56857162d724b5ec119",
+        "866e9a5dc8f94ce7d56a8c4bcb03d66c8ecd3ae67073680c8f5306fdf82aefd6",
+        "e43b86e97fde12935a0fd0a536f00e6a7e202bed8ff771c2784b1c34fec44c1e"
+      ],
+      "modes": [
+        "text_to_video"
+      ]
+    },
+    {
+      "canonicalTargetId": "video_comfyui.video_minimax_h3_ia2v_continuum_turbo",
+      "providerKind": "video_comfyui",
+      "workflowDigests": [
+        "79013e52c63efd4cd11e497615f751e54ecb25572d431203ed6e4c1843438b12",
+        "c332e4b44d722e3ebd7ad150b5a7ab41198a463d9be0d07a9b066f2c4c18a623"
+      ],
+      "modes": [
+        "image_to_video"
+      ]
+    },
+    {
+      "canonicalTargetId": "video_comfyui.video_fastvideo_fasth3_i2v",
+      "providerKind": "video_comfyui",
+      "workflowDigests": [
+        "89032809dc91e9ff40ae93831461f062ef570067d0a8cc40d06b6d5bc59ac166",
+        "d3eb8d17d839788218795472c2117621ce74038d176d31c5597670cd4741d0c8"
+      ],
+      "modes": [
+        "image_to_video"
+      ]
     }
   ],
   "modes": [
@@ -41,9 +332,8 @@
       "modes": [
         "text_to_video",
         "image_to_video",
-        "first_frame",
         "first_last_frame",
-        "last_frame"
+        "last_frame_only"
       ],
       "mediaSyntax": "h3",
       "descriptionLanguages": "english",
@@ -57,9 +347,7 @@
     {
       "modes": [
         "multi_image_to_video",
-        "reference_images",
-        "reference_video",
-        "mixed_reference"
+        "reference_to_video"
       ],
       "mediaSyntax": "h3",
       "descriptionLanguages": "english",

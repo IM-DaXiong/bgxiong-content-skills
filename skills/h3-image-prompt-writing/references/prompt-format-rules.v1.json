@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "profileId": "h3-image-prompt-writing:v1",
+  "skillId": "h3-image-prompt-writing",
+  "targets": [
+    {
+      "canonicalTargetId": "image.comfy.h3-image.text-to-image",
+      "adapterId": "local.bgx.minimax-h3-image-comfy",
+      "operationId": "local.bgx.minimax-h3-image-comfy/text-to-image",
+      "modelIds": [
+        "minimax-h3-image-text-to-image"
+      ],
+      "modes": [
+        "t2i"
+      ]
+    },
+    {
+      "canonicalTargetId": "image_comfyui.minimax_h3_image_t2i",
+      "providerKind": "image_comfyui",
+      "workflowDigests": [
+        "14a080b28ee539e215d110991a5f6bed023e8d6e7c45daaf3510cc0f2e435bf2",
+        "c5055e3accf2cecae2b758787ea0da53ae98d6041cc3a522ddf21abd586a2f3f"
+      ],
+      "modes": [
+        "t2i"
+      ]
+    },
+    {
+      "canonicalTargetId": "image.comfy.h3-image.reference-edit",
+      "adapterId": "local.bgx.minimax-h3-image-comfy",
+      "operationId": "local.bgx.minimax-h3-image-comfy/reference-edit",
+      "modelIds": [
+        "minimax-h3-image-reference-edit"
+      ],
+      "modes": [
+        "i2i"
+      ]
+    },
+    {
+      "canonicalTargetId": "image_comfyui.minimax_h3_image_edit",
+      "providerKind": "image_comfyui",
+      "workflowDigests": [
+        "6ca2e80747aae19f0061826e587d4b576433c0893ea315643cc91e38b96babf1",
+        "8e75e3287123d9b49d2e3d937147b239b9698aeda1191531923dbc08e293dc2c"
+      ],
+      "modes": [
+        "i2i"
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "modes": [
+        "t2i"
+      ],
+      "mediaSyntax": "none",
+      "descriptionLanguages": "english",
+      "timeNotation": "unrestricted"
+    },
+    {
+      "modes": [
+        "i2i"
+      ],
+      "mediaSyntax": "h3",
+      "descriptionLanguages": "english",
+      "timeNotation": "unrestricted"
+    }
+  ],
+  "fixtures": [
+    {
+      "mode": "t2i",
+      "prompt": "A small white sailboat rests by the pier.",
+      "expected": "match",
+      "source": "文生图，英文画面描述",
+      "media": {
+        "images": 0,
+        "videos": 0,
+        "audio": 0
+      }
+    },
+    {
+      "mode": "i2i",
+      "prompt": "The target image preserves the actor from <Picture 1> beside the doorway.",
+      "expected": "match",
+      "source": "参考图编辑，Picture 编号",
+      "media": {
+        "images": 1,
+        "videos": 0,
+        "audio": 0
+      }
+    },
+    {
+      "mode": "i2i",
+      "prompt": "The target image preserves the actor from <Picture 2> beside the doorway.",
+      "expected": "suggest",
+      "source": "参考图编辑，真实 Picture 编号",
+      "media": {
+        "images": 1,
+        "videos": 0,
+        "audio": 0
+      }
+    },
+    {
+      "mode": "i2i",
+      "prompt": "改红。",
+      "expected": "unknown",
+      "source": "参考图编辑，给出明确变化和保留关系",
+      "media": {
+        "images": 1,
+        "videos": 0,
+        "audio": 0
+      }
+    }
+  ]
+}

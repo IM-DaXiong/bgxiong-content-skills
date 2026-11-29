@@ -9,10 +9,175 @@
       "operationId": "local.example.comfy-qwen-i2i/qwen-i2i",
       "modelIds": [
         "qwen-image-2.1-single-edit"
+      ],
+      "modes": [
+        "i2i"
+      ]
+    },
+    {
+      "canonicalTargetId": "image.comfy.qwen-t2i",
+      "adapterId": "local.example.comfy-qwen-t2i",
+      "operationId": "local.example.comfy-qwen-t2i/qwen-t2i",
+      "modelIds": [
+        "qwen-image-2.1-t2i"
+      ],
+      "modes": [
+        "t2i"
+      ]
+    },
+    {
+      "canonicalTargetId": "image.comfy.qwen-multi-ref",
+      "adapterId": "local.example.comfy-qwen-multi-ref",
+      "operationId": "local.example.comfy-qwen-multi-ref/qwen-multi-ref",
+      "modelIds": [
+        "qwen-image-2.1-multi-ref"
+      ],
+      "modes": [
+        "i2i"
+      ]
+    },
+    {
+      "canonicalTargetId": "image.comfy.qwen-two-output",
+      "adapterId": "local.example.comfy-qwen-two-output",
+      "operationId": "local.example.comfy-qwen-two-output/qwen-two-output",
+      "modelIds": [
+        "qwen-image-2.1-two-output"
+      ],
+      "modes": [
+        "t2i"
+      ]
+    },
+    {
+      "canonicalTargetId": "image.runninghub-qwen-21.text-to-image",
+      "adapterId": "local.thirdparty.runninghub-qwen-image-21",
+      "operationId": "local.thirdparty.runninghub-qwen-image-21/text-to-image",
+      "modelIds": [
+        "runninghub-qwen-image-21-text-to-image"
+      ],
+      "modes": [
+        "t2i"
+      ]
+    },
+    {
+      "canonicalTargetId": "image.runninghub-qwen-21.image-edit",
+      "adapterId": "local.thirdparty.runninghub-qwen-image-21",
+      "operationId": "local.thirdparty.runninghub-qwen-image-21/image-edit",
+      "modelIds": [
+        "runninghub-qwen-image-21-image-edit"
+      ],
+      "modes": [
+        "i2i"
+      ]
+    },
+    {
+      "canonicalTargetId": "image_comfyui.image_qwen_image_2_1_image_edit",
+      "providerKind": "image_comfyui",
+      "workflowDigests": [
+        "b971698448f0b5ee328f81317af840219a6be1beac29cdfb365af1fa9d028e35",
+        "f3c2c1d3d72989971650f8701c777595b2ce773e956cca8584411ea347acac49"
+      ],
+      "modes": [
+        "i2i"
+      ]
+    },
+    {
+      "canonicalTargetId": "image_comfyui.image_qwen_image_2_1_multi_ref_author",
+      "providerKind": "image_comfyui",
+      "workflowDigests": [
+        "58cee191af55b06519a660d812de3bfca2c74946442048a747875939f0f39882",
+        "62f9dbb72d7ee01f08aea01c12f602ee0e444f2469fbdfa5bf7d5d9dd97899c9"
+      ],
+      "modes": [
+        "i2i"
+      ]
+    },
+    {
+      "canonicalTargetId": "image_comfyui.image_qwen_image_2_1_single_edit_author",
+      "providerKind": "image_comfyui",
+      "workflowDigests": [
+        "1fbf53f1c08960bf92241724b87b0979991f68705069469998a0ac904b15e833",
+        "e86a6b4fb204e844761eebe0c5fd77b784e2c1b537bde4614d318db001d4115b"
+      ],
+      "modes": [
+        "i2i"
+      ]
+    },
+    {
+      "canonicalTargetId": "image_comfyui.image_qwen_image_2_1_t2i",
+      "providerKind": "image_comfyui",
+      "workflowDigests": [
+        "580b36bef38bda5beba5bb84b3f788d74bc00322c21ac9c3a59c1afbedd25368",
+        "93e7d5f3030904b4aacf857691c33f7f2b214ef48e4095cbcec90dff2227a863"
+      ],
+      "modes": [
+        "t2i"
+      ]
+    },
+    {
+      "canonicalTargetId": "image_comfyui.image_qwen_image_2_1_two_output_author",
+      "providerKind": "image_comfyui",
+      "workflowDigests": [
+        "2a7bb071961a6e9d9c54b2cf10d5ed75e6c5e1e40ee1cdec0e37cf2dac42d046",
+        "2b4246077bc07eb2499b43a280fa579cb778b15e7b9efb7fca09085e3101c03b"
+      ],
+      "modes": [
+        "t2i"
+      ]
+    },
+    {
+      "canonicalTargetId": "image_comfyui.image_qwen_image_2_1_turbo_uncensored_image_edit",
+      "providerKind": "image_comfyui",
+      "workflowDigests": [
+        "2ca553f5a1e7b8aae60219867bb9716ba678b1dfa00cb0171225dfb1044fd327",
+        "85bd327c1d5b8ebd1975b7596315f93ecb70ae55132d717a77d61e7b68bc95b5"
+      ],
+      "modes": [
+        "i2i"
+      ]
+    },
+    {
+      "canonicalTargetId": "image_comfyui.image_qwen_image_2_1_turbo_uncensored_image_edit_base25",
+      "providerKind": "image_comfyui",
+      "workflowDigests": [
+        "623e426815429b3784bde12fbb87c4e5a9728006d1333b01896b85be5fdb1882",
+        "9cba7e166dbd3280aaeced2dff161796b5a7a17dbc288324d7226236cf962e22"
+      ],
+      "modes": [
+        "i2i"
+      ]
+    },
+    {
+      "canonicalTargetId": "image_comfyui.image_qwen_image_2_1_turbo_uncensored_multi_ref",
+      "providerKind": "image_comfyui",
+      "workflowDigests": [
+        "2bc405b77f46af7777dd76cf4d3317d449ccd5cd7c8919ff816cd8b2e9850267",
+        "cec94ca9f54425e1eeabd0381d172c388aebe6658b477a628445a6ef99939981"
+      ],
+      "modes": [
+        "i2i"
+      ]
+    },
+    {
+      "canonicalTargetId": "image_comfyui.image_qwen_image_2_1_turbo_uncensored_t2i",
+      "providerKind": "image_comfyui",
+      "workflowDigests": [
+        "2998ae27717f9993719904f8fd5c633bac2559d7849d76700358a0aabb274670",
+        "3a61dd6a9ca40f75d9d50a95b06bad764e7c2f7504bcbe38d57dabd815752e6e"
+      ],
+      "modes": [
+        "t2i"
       ]
     }
   ],
   "modes": [
+    {
+      "modes": [
+        "t2i"
+      ],
+      "mediaSyntax": "none",
+      "descriptionLanguages": "english",
+      "timeNotation": "unrestricted"
+    },
     {
       "modes": [
         "i2i"
@@ -55,6 +220,28 @@
       },
       "expected": "unknown",
       "source": "图片编辑，明确改什么、保留什么"
+    },
+    {
+      "mode": "t2i",
+      "prompt": "A blue bicycle stands beside the yellow door marked \"入口\".",
+      "expected": "match",
+      "source": "文生图，英文画面描述及原样保留画面文字",
+      "media": {
+        "images": 0,
+        "videos": 0,
+        "audio": 0
+      }
+    },
+    {
+      "mode": "t2i",
+      "prompt": "蓝色自行车停在黄色木门边，门上写着“入口”。",
+      "expected": "suggest",
+      "source": "文生图，默认英文画面描述",
+      "media": {
+        "images": 0,
+        "videos": 0,
+        "audio": 0
+      }
     }
   ]
 }
