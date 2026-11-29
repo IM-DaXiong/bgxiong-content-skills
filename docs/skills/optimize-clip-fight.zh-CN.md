@@ -1,6 +1,6 @@
 # 写实搏击提示词
 
-状态：`teaching`。版本：`1.0.3`。工作流：`clips-v1`。包目录：`examples/teaching/optimize-clip-fight`。
+状态：`teaching`。版本：`1.1.0`。工作流：`clips-v1`。包目录：`examples/teaching/optimize-clip-fight`。
 
 ## 用途
 
