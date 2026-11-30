@@ -54,7 +54,5 @@
 - [H3 多参内容整理](h3-multi-reference-content.zh-CN.md)：source-approved。整理 MiniMax H3 多参视频的片段原稿，明确参考图、视频、音频的用途与归属，保留动作顺序、说话人和逐字对白。
 - [AI 短剧剧本与分镜优化](reference-led-clip-writing.zh-CN.md)。按本集的戏剧问题优化 AI 短剧节奏，为片段写可拍的分镜。保留人物、因果、关键对白和素材引用；支持无图整稿与局部修改。
 - [武戏片段静帧设计](action-clip-keyframe-design.zh-CN.md)。为动作戏、武戏片段选关键帧，为已选帧写图片提示词；可诊断动作摆拍、人物遮挡和前后时相混杂，给出局部改词。
-- [文戏片段分镜规划](literary-clip-storyboard-planning.zh-CN.md)：source-approved。为生成片段稿约束文戏片段中的分镜提示词写法。不负责把剧集拆成多个片段，也不覆盖武戏分镜规划。
-- [武戏片段分镜规划](action-clip-storyboard-planning.zh-CN.md)：source-approved。根据已有剧本为武戏片段写视频分镜，按剧情选择动作时刻、人物视角和镜头衔接，沿用本次参考素材绑定。
 - [电商短视频创作](product-short-video.zh-CN.md)：source-approved。根据单件商品的参考图与可选演员、场景、简要说明，规划 15 秒或 30 秒电商短视频（含人物出镜试吃、推荐与对戏的剧情带货小段），按演示底板与投放包装两层拆三条投放变体，并展开为连续分镜。
 - [Seedream 5.5 图片提示词](seedream-5-5-prompt-writing.zh-CN.md)：source-approved。为豆包 Seedream 5.5 优化文生图、单图编辑和多参考图合成提示词。沿用用户语言和素材顺序，明确改动范围、保留项、画内文字与透明区域。供图片工作台的优化助手使用。

@@ -175,30 +175,6 @@
       "rights": "project-license"
     },
     {
-      "name": "literary-clip-storyboard-planning",
-      "version": "1.1.1",
-      "path": "skills/literary-clip-storyboard-planning",
-      "packageDigest": "sha256:8fbd8b93cdabf1bccd10c055c11cca4b8f320282be8540592ccf118dab12e5da",
-      "hosts": [
-        "clip-video-draft"
-      ],
-      "workflow": "clips-v1",
-      "distribution": "source-approved",
-      "rights": "project-license"
-    },
-    {
-      "name": "action-clip-storyboard-planning",
-      "version": "1.2.1",
-      "path": "skills/action-clip-storyboard-planning",
-      "packageDigest": "sha256:ef408c1f5b2c6e407583708f29ad11cf3ebbef085e209da751d60a6c03c1ec54",
-      "hosts": [
-        "clip-video-draft"
-      ],
-      "workflow": "clips-v1",
-      "distribution": "source-approved",
-      "rights": "project-license"
-    },
-    {
       "name": "product-short-video",
       "version": "1.3.0",
       "path": "skills/product-short-video",
@@ -225,9 +201,9 @@
     },
     {
       "name": "reference-led-clip-writing",
-      "version": "1.1.1",
+      "version": "1.2.0",
       "path": "skills/reference-led-clip-writing",
-      "packageDigest": "sha256:ef1c7775b60e811b52cb203dc30cde9710fc429cc942ad5d7c2f79a7eac2cf66",
+      "packageDigest": "sha256:446177e2a85b2e8da8254a1279dcc6a861b8d9cab6df62c4ccbda9554e331e66",
       "hosts": [
         "story-chapters",
         "clip-video-draft"
