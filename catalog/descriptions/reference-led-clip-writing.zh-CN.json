@@ -2,7 +2,7 @@
   "name": "reference-led-clip-writing",
   "displayName": "AI 短剧剧本与分镜优化",
   "packagePath": "skills/reference-led-clip-writing",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "workflow": "clips-v1",
   "hosts": [
     "story-chapters",
@@ -19,14 +19,14 @@
     "由模型决定是否复看"
   ],
   "intendedOutcome": [
-    "把故事材料整理成剧集章节结构。",
+    "按用户指定范围交付完整短剧正文，保留原有体裁、因果与素材引用。",
     "为单个片段写可独立提交的视频完整稿。"
   ],
   "observedEvidence": {
-    "status": "not-run",
-    "statement": "设计用途来自该包正文。本仓库没有为这个方法附上模型实测前后对照。"
+    "status": "recorded",
+    "statement": "MiniMax-M3 文本样例：1.1.0 在喜剧局部修改中只改指定一句，亲情稿沿用三份引用；悬疑稿自行增加人影并扩成九镜。1.1.1 同题复测保留空轿厢与末句揭示，未新增人影或镜号。"
   },
-  "exampleStatus": "pending",
+  "exampleStatus": "recorded",
   "limits": [
     "不新增宿主工具、权限或输出 schema。",
     "缺少 clips-v1 或当前用途时，包可以阅读，当前执行不可用。",
