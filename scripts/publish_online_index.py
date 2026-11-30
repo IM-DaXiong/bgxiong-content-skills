@@ -81,6 +81,26 @@ def older_sources(row: dict, history: list[dict]) -> list[dict]:
     return [{"version": v, "sourceSha256": sources[v][7:]} for v in sorted(sources, key=version_key)]
 
 
+def signed_prior_sources(path: Path, key_id: str, public_trust: str, sequence: int) -> list[dict]:
+    document = json.loads(verify(json.loads(path.read_bytes()), key_id, public_trust))
+    prior_sequence = document.get("sequence")
+    if (document.get("schemaVersion") != 1 or document.get("channel") != CHANNEL
+            or type(prior_sequence) is not int or not 0 < prior_sequence < sequence):
+        raise ValueError(f"Invalid previous production index: {path}")
+    history = []
+    for row in document["packages"]:
+        name = row["packageId"]
+        if not NAME_RE.fullmatch(name):
+            raise ValueError(f"Invalid previous Skill identity: {name}")
+        for source in [row, *row.get("upgradeFrom", [])]:
+            version_key(source["version"])
+            digest = source["sourceSha256"]
+            if not re.fullmatch(r"[0-9a-f]{64}", digest):
+                raise ValueError(f"Invalid previous Skill source digest: {name}")
+            history.append({name: {"version": source["version"], "packageDigest": "sha256:" + digest}})
+    return history
+
+
 def build(args: argparse.Namespace) -> None:
     inventory = source_rows(json.loads((ROOT / "catalog/packages.json").read_bytes()))
     prior_catalogs = [
@@ -88,6 +108,8 @@ def build(args: argparse.Namespace) -> None:
             ["git", "show", f"{revision}:catalog/packages.json"], cwd=ROOT,
         ))) for revision in args.prior_commit
     ]
+    for path in args.prior_index:
+        prior_catalogs.extend(signed_prior_sources(path, args.key_id, args.public_trust, args.sequence))
     names = sorted(set(args.package or inventory))
     if not names:
         raise ValueError("No approved Skills selected")
@@ -150,6 +172,8 @@ def main() -> None:
     cli.add_argument("--sequence", type=int, required=True)
     cli.add_argument("--package", action="append")
     cli.add_argument("--prior-commit", action="append", default=[])
+    cli.add_argument("--prior-index", type=Path, action="append", default=[],
+                     help="Preserve upgrade sources from an earlier index verified against production trust")
     cli.add_argument("--host-version-range", required=True)
     cli.add_argument("--test", action="store_true")
     cli.add_argument("--key-id")
@@ -160,6 +184,8 @@ def main() -> None:
         cli.error("A positive safe sequence and a host version range are required")
     if args.signing_host and (args.test or not args.public_trust or not re.fullmatch(r"[a-z0-9][a-z0-9._-]*", args.key_id or "")):
         cli.error("Remote signing requires a production key ID and its pinned public trust")
+    if args.prior_index and (args.test or not args.public_trust or not args.key_id or args.key_id.endswith("-test")):
+        cli.error("A previous signed index requires pinned production trust")
     build(args)
 
 
