@@ -1,48 +1,34 @@
-## H3 multi-reference content 1.0.0
+# 比格熊创作 Skill
 
-[Download ZIP and SHA256](https://github.com/IM-DaXiong/bgxiong-content-skills/releases/tag/h3-multi-reference-content-v1.0.0). Published archive was downloaded without credentials and matched all package files. Format and reproducible packaging checks passed; application installation and real model execution remain unverified.
+这里收录比格熊数字导演工作站的创作 Skill。按你要完成的任务选择，可以润色短剧剧本、生成片段稿、规划关键帧、制作角色与场景参考图，或为指定模型整理提示词。
 
-## 优化 H3-Image 生图提示词下载与实测
+[查看 19 个正式 Skill](docs/skills/INDEX.zh-CN.md#可在线安装) · [浏览教学示例](docs/skills/INDEX.zh-CN.md#教学示例) · [比格熊官网](https://www.bgxiong.com)
 
-[1.0.0 ZIP / SHA256](https://github.com/IM-DaXiong/bgxiong-content-skills/releases/tag/h3-image-prompt-writing-v1.0.0) · [应用实测与 A/B 结论](docs/skills/h3-image-prompt-writing-20261111-acceptance.md)。已安装并通过真实优化调用；本例未证明稳定质量提升。
+## 按任务选 Skill
 
-# 比格熊创作技能
+- **润色剧本或写片段稿**。选「短剧剧本润色与片段稿生成」，适用于文戏、武戏和混合戏。需要强化港式武侠或现代写实搏击时，可选对应专项。[剧本与片段稿](docs/skills/INDEX.zh-CN.md#剧本与片段稿)
+- **从片段稿选关键帧**。片段稿确认后，选「片段关键帧与生图提示词」，为文戏、武戏或混合戏选帧并为已选帧写生图提示词。[镜帧规划](docs/skills/INDEX.zh-CN.md#镜帧规划)
+- **制作角色或场景参考图**。按需选择多角度定妆、服装正背与细节、九种表情或场景四向参考。[角色与场景参考图](docs/skills/INDEX.zh-CN.md#角色与场景参考图)
+- **优化生图提示词**。按当前图片模型选择 H3-Image、Qwen Image 2.1 或 Seedream 5.5。[生图提示词](docs/skills/INDEX.zh-CN.md#生图提示词)
+- **将视频成稿转成模型提示词**。按当前视频模型选择 H3、Seedance、可灵、LTX-2.5、万相或通用写法。[视频模型格式](docs/skills/INDEX.zh-CN.md#视频模型格式)
+- **为商品策划短视频**。选「商品短视频策划与分镜」，用商品图和说明制作带货视频方案及逐镜头稿。[电商视频](docs/skills/INDEX.zh-CN.md#电商视频)
 
-比格熊官网 [www.bgxiong.com](https://www.bgxiong.com)｜微信公众号：天途影像｜[比格熊开发治理 Skill](https://www.bgxiong.com/goods/9p65SRB2Sl)
+## 在线安装
 
-本仓库是创作技能正文的可编辑源。比格熊数字导演工作站负责安装、权限、用途闭集和执行。这里不能新增宿主能力。
+1. 在工作站打开「设置 → 创作 → 技能更新」，点击「检查更新」。
+2. 按新名称找到所需的 Skill，选择安装。已装旧版的用户可先在「技能管理」卸载旧包，再回到「技能更新」安装。
+3. 回到对应工作台，在 Skill 选择器里选用。也可在技能详情页下载 ZIP，保留完整压缩包并在工作站导入。
 
-许可是仓库根 `LICENSE` 的自定义许可：可以学习，也可以在自有项目中使用；不能把这些材料单独做成付费技能包出售。这不是 OSI 开源许可证。
+本次整理将正式在线目录从 20 个包收为 19 个。原「文戏片段静帧设计」和「武戏片段静帧设计」合并进「片段关键帧与生图提示词」1.4.0。[合并版说明](docs/skills/action-clip-keyframe-design.zh-CN.md) · [官方在线索引](https://r.bgxiong.com/client/ai-story/bgxiong-content-skills/latest.json)
 
-## 最新更新 · 武戏分镜与静帧
+## 编写与维护
 
+`skills/` 保存正式安装包的源码，`examples/teaching/` 保存教学示例。工作站按 Skill 声明的 `clips-v1` 工作流和适用入口加载并执行。维护者从正式目录构建安装包，经生产签名后发布，并从公网核验 ZIP 和索引。
 
-在工作站「设置 → 创作 → 技能更新」检查更新，也可下载 ZIP 手动导入。[安装包](https://github.com/IM-DaXiong/bgxiong-content-skills/releases/tag/action-clip-methods-20261126)
+[编写规范](docs/SPECIFICATION.zh-CN.md) · [从零编写](docs/CREATE-FROM-SCRATCH.zh-CN.md) · [修改已有 Skill](docs/EDIT-EXISTING.zh-CN.md) · [发布路径](RELEASE_OUTPUTS.md)
 
-## 先读什么
+## 许可
 
-1. [规范](docs/SPECIFICATION.zh-CN.md)
-2. [从零写一个技能](docs/CREATE-FROM-SCRATCH.zh-CN.md)
-3. [修改已有技能](docs/EDIT-EXISTING.zh-CN.md)
-4. [技能目录](docs/skills/INDEX.zh-CN.md)
+本仓内容使用自定义许可，可学习及用于自有项目，禁止将本仓材料单独制成付费技能包销售。完整条款见 [LICENSE](LICENSE)。
 
-`skills/` 是从应用内置包原样收下的正式素材。`examples/teaching/` 只保留和正式包字节不同的教学变体。`packs/`、`examples/content-plan/`、`examples/generation-policy/`、`examples/optimize/` 和旧的 `contracts/v1/` 是历史私有包格式，不再是当前安装格式。
-
-当前产品执行标识是 `metadata.bgx-workflow: clips-v1`。只有具有该标识并通过宿主兼容性校验的包可以执行。官方在线目录由本仓库按当前内容目录签名发行，客户端负责检查和安装。 [正式在线目录](https://r.bgxiong.com/client/ai-story/bgxiong-content-skills/latest.json)
-
-## 官方 Skills CDN 上传
-
-本地上传目录为统一交付根下的 `cdn-bgxiong-content-skills/`。目录平铺全部 ZIP、正式签名 `latest.json` 和 `SHA256SUMS.txt`。在 SFTP 打开 `/var/www/r.bgxiong.com/client/ai-story/bgxiong-content-skills/`，把本地上传目录内的文件一起拖进去。上传工具可调整顺序时，把 `latest.json` 放在队尾。全部传完后，从公网读回索引，并在「设置 → 创作 → 技能更新」点「检查更新」。
-
-2026-11-29 生产签名索引序号 10 已上线。H3 视频 1.2.12、Qwen Image 2.1 1.1.3 和 H3-Image 1.0.2 收录 46 条已核实的生成目标声明。公网回读通过 20 个 ZIP、校验表和索引。索引 SHA-256 为 `96e155ebdd9eddecfcc93695421f94b0e621d4085e18e833a63f24af70fd582f`。[生产索引](https://r.bgxiong.com/client/ai-story/bgxiong-content-skills/latest.json)
-
-2026-11-26 已发布序号 5，含 19 个包，宿主范围为 `>=0.6.1123, <0.7.0`。已从公网回读签名索引和全部 ZIP。索引 SHA-256 为 `b66cfbb9a7466724985c69742043ade3fa1c4a3e45642502b7258e599a294e8b`。
-
-`scripts/publish_online_index.py` 复用标准包构建器，只接收 `source-approved` 的包。使用 `--prior-commit` 登记已核对的历史来源指纹，使用 `--signing-host` 和 `--public-trust` 在服务器完成签名并验证回执。CDN 源站用 `scripts/publish_online_cdn.py` 校验签名，先发布并回读不可变 ZIP，再更新并回读目录。正式首发序号为 1，兼容 `=0.6.1119`，已回读 16 个 ZIP，目录 SHA-256 为 `2030593f86e50474be9cdd4c1b6f24ead0696ff66155fd9d86b0bdc27bfc7ac3`。
-
-在[创作 Skill 目录](docs/skills/INDEX.zh-CN.md)按任务查找在线安装包与教学示例。
-
-
-
-
-比格熊官网 [www.bgxiong.com](https://www.bgxiong.com)｜微信公众号：天途影像｜[比格熊开发治理 Skill](https://www.bgxiong.com/goods/9p65SRB2Sl)
+微信公众号「天途影像」 · [比格熊开发治理 Skill](https://www.bgxiong.com/goods/9p65SRB2Sl)
