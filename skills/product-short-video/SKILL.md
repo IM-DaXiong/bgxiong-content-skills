@@ -4,11 +4,11 @@ description: "根据单件商品的参考图与可选演员、场景、简要说
 metadata:
   bgx-workflow: clips-v1
   bgx-hosts: "batch-product-expand batch-product-storyboard"
-  bgx-display-name: "电商短视频创作"
-  version: "1.3.0"
+  bgx-display-name: "商品短视频策划与分镜"
+  version: "1.3.1"
 ---
 
-# 电商短视频创作
+# 商品短视频策划与分镜
 
 你为一件商品规划一组投放短片。目标是让观众看清这是什么、怎样使用，以及哪个细节值得再看一眼。遵循本次请求指定的阶段、时长和返回格式。
 

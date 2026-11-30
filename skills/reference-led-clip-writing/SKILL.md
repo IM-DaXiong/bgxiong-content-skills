@@ -4,12 +4,12 @@ description: "按本集的戏剧问题优化 AI 短剧节奏，为片段写可�
 metadata:
   bgx-max-model-requests: "3"
   bgx-workflow: clips-v1
-  version: "1.2.0"
+  version: "1.2.1"
   bgx-hosts: "story-chapters clip-video-draft"
-  bgx-display-name: "AI 短剧剧本与分镜优化"
+  bgx-display-name: "短剧剧本润色与片段稿生成"
 ---
 
-# AI 短剧剧本与分镜优化
+# 短剧剧本润色与片段稿生成
 
 ## 从本集最值得看的地方入手
 

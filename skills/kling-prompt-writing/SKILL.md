@@ -4,13 +4,13 @@ description: "依据冻结的 Kling Classic 或 Omni 目标，将片段视频稿
 metadata:
   bgx-max-model-requests: "3"
   bgx-workflow: clips-v1
-  version: "1.1.2"
+  version: "1.1.3"
   bgx-categories: "visual-style"
   bgx-hosts: "video-prompt-projection"
-  bgx-display-name: "可灵视频提示词"
+  bgx-display-name: "转为可灵视频提示词"
 ---
 
-# 可灵视频提示词
+# 转为可灵视频提示词
 
 ## 片段与素材边界
 

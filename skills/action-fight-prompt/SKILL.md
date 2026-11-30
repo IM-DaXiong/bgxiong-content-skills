@@ -6,14 +6,14 @@ metadata:
   bgx-min-model-requests: "3"
   bgx-max-model-requests: "6"
   bgx-workflow: clips-v1
-  version: "2.1.0"
+  version: "2.1.1"
   bgx-quick-options: '[{"label":"风格","choices":["飘逸","凌厉","戏谑"]},{"label":"总时长","choices":["15秒","30秒","45秒"]},{"label":"单段时长","choices":["5秒","10秒","15秒"]},{"label":"必看结果","choices":["看清双方站位","交代原稿胜负","留住环境回响"]}]'
   bgx-categories: "visual-style"
   bgx-hosts: "optimize-segment clip-video-draft"
-  bgx-display-name: "武侠打斗提示词"
+  bgx-display-name: "优化武侠打斗片段稿"
 ---
 
-# 武侠打斗提示词
+# 优化武侠打斗片段稿
 
 ## 锁定意图与风格
 

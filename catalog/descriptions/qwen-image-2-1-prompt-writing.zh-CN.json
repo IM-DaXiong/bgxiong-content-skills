@@ -1,8 +1,8 @@
 {
   "name": "qwen-image-2-1-prompt-writing",
-  "displayName": "Qwen Image 2.1 图像提示词",
+  "displayName": "优化 Qwen Image 2.1 生图提示词",
   "packagePath": "skills/qwen-image-2-1-prompt-writing",
-  "version": "1.1.0",
+  "version": "1.1.5",
   "workflow": "clips-v1",
   "hosts": [
     "optimize-image-prompt",

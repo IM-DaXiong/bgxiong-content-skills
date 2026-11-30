@@ -1,6 +1,6 @@
-# LTX-2.5 视频提示词
+# 编写 LTX-2.5 视频提示词
 
-状态：`source-approved`。版本：`1.4.0`。工作流：`clips-v1`。包目录：`skills/ltx-2-5-prompt-writing`。
+状态：`source-approved`。版本：`1.4.2`。工作流：`clips-v1`。包目录：`skills/ltx-2-5-prompt-writing`。
 
 ## 用途
 
@@ -50,3 +50,5 @@
 - 宿主只执行当前合同里存在的用途和 `clips-v1`。
 - 本页不保证跨模型质量、身份完全一致或固定帧数。
 - 没有公开安装包下载地址。源码页不是单包安装包。
+
+[下载 1.4.2 安装包](https://r.bgxiong.com/client/ai-story/bgxiong-content-skills/ltx-2-5-prompt-writing-1.4.2.zip)。

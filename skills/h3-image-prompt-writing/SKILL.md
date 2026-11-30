@@ -4,13 +4,13 @@ description: "为 MiniMax H3-Image 整理文生图与参考图编辑提示词，
 metadata:
   bgx-max-model-requests: "3"
   bgx-workflow: clips-v1
-  version: "1.0.3"
+  version: "1.0.4"
   bgx-categories: "visual-style"
   bgx-hosts: "optimize-image-prompt"
-  bgx-display-name: "H3-Image 图片提示词"
+  bgx-display-name: "优化 H3-Image 生图提示词"
 ---
 
-# H3-Image 图片提示词
+# 优化 H3-Image 生图提示词
 
 用户明确写出的目标属性、动作和时序优先于参考素材。按编号及指定用途保留参考图引用，未改写部分由生成模型参照图像。普通优化按原稿整理表达，只有用户明确指定提取某张图的某项信息时，才在其范围内读图并写入正文。例如，人物按图 1 且要求赤脚时，保留赤脚和图 1 的引用。
 

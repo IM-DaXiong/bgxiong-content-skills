@@ -4,14 +4,14 @@ description: "为 LTX 的文生视频、图生视频和首尾帧视频适配连�
 metadata:
   bgx-max-model-requests: "3"
   bgx-workflow: clips-v1
-  version: "1.4.1"
+  version: "1.4.2"
   bgx-categories: "visual-style"
   bgx-hosts: optimize-segment clip-video-draft video-prompt-projection
   bgx-expansion: allow
-  bgx-display-name: "LTX-2.5 视频提示词"
+  bgx-display-name: "编写 LTX-2.5 视频提示词"
 ---
 
-# LTX-2.5 视频提示词
+# 编写 LTX-2.5 视频提示词
 
 这是项目独立编写的 LTX-2.5 表达方法。时长、帧率、清晰度、种子参数由工作台控制，不私自添加参数包装；用户原文的自然语言时长与事件时间完整保留。应用内必须遵守本次结构化输出合同；`references/standalone.md` 只用于应用外聊天。
 

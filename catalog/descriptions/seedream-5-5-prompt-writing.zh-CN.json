@@ -1,8 +1,8 @@
 {
   "name": "seedream-5-5-prompt-writing",
-  "displayName": "Seedream 5.5 图片提示词",
+  "displayName": "优化 Seedream 5.5 生图提示词",
   "packagePath": "skills/seedream-5-5-prompt-writing",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "workflow": "clips-v1",
   "hosts": [
     "optimize-image-prompt"

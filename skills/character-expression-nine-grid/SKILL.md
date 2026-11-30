@@ -4,13 +4,13 @@ description: "为同一人物设计可选表情参考，按工作台所选子模
 metadata:
   bgx-max-model-requests: "3"
   bgx-workflow: clips-v1
-  version: "1.1.1"
+  version: "1.1.2"
   bgx-categories: "character-design visual-style"
   bgx-hosts: "multi-view"
-  bgx-display-name: "角色表情九宫格"
+  bgx-display-name: "角色九种表情参考图"
 ---
 
-# 角色表情九宫格
+# 角色九种表情参考图
 
 用同一人物的正面半身表达不同表情。脸、发型和服装依据用户描述或实际参考；没有参考图时允许按描述设计。
 

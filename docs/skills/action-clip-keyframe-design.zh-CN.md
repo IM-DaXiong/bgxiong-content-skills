@@ -1,10 +1,10 @@
-# 武戏片段静帧设计
+# 片段关键帧与生图提示词
 
-状态：`source-approved`。版本：`1.2.0`。工作流：`clips-v1`。包目录：`skills/action-clip-keyframe-design`。
+状态：`source-approved`。版本：`1.4.0`。工作流：`clips-v1`。包目录：`skills/action-clip-keyframe-design`。
 
 ## 用途
 
-为动作戏、武戏片段选关键帧，为已选帧写图片提示词；可诊断动作摆拍、人物遮挡和前后时相混杂，给出局部改词。
+从确认后的片段稿选择关键帧，为已选帧写生图提示词。按当前一拍的叙事重点处理对白、反应、走位和动作，沿用真实参考和已确认的镜头。
 
 ## 适用场景
 
@@ -13,13 +13,9 @@
 ## 优化什么
 
 - 从片段稿取一拍
+- 对白、关系与混合戏选帧
 - 让动作在静图里读得出来
-- 按这一拍的叙事选择机位和焦段
-- 同一拍的两种机位
-- 已有画面读不清时怎样改词
-- 沿用已绑定的参考
-
-这些标题来自该包正文的章节，不是另一套执行规则。真正执行以包内 `SKILL.md` 为准。
+- 按已确认的构图写生图提示词
 
 ## 输入
 
@@ -32,7 +28,7 @@
 
 ## 可预期效果
 
-设计用途来自该包正文。本仓库没有为这个方法附上模型实测前后对照。
+合并版已按宿主用途核对，实际选帧与出图效果待验证。
 
 ## 安装与启用
 
@@ -46,7 +42,8 @@
 
 - 宿主只执行当前合同里存在的用途和 `clips-v1`。
 - 本页不保证跨模型质量、身份完全一致或固定帧数。
-- [下载 1.2.0 安装包](https://github.com/IM-DaXiong/bgxiong-content-skills/releases/download/action-keyframe-revision-1.2.0/action-clip-keyframe-design-1.2.0.zip)。
+
+- [下载 1.4.0 安装包](https://r.bgxiong.com/client/ai-story/bgxiong-content-skills/action-clip-keyframe-design-1.4.0.zip)。
 
 ## 摄影参考
 

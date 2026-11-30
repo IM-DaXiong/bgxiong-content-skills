@@ -1,8 +1,8 @@
 {
   "name": "character-expression-nine-grid",
-  "displayName": "角色表情九宫格",
+  "displayName": "角色九种表情参考图",
   "packagePath": "skills/character-expression-nine-grid",
-  "version": "1.1.0",
+  "version": "1.1.2",
   "workflow": "clips-v1",
   "hosts": [
     "multi-view"
@@ -33,7 +33,7 @@
       "path": "skills/character-expression-nine-grid",
       "distribution": "source-approved",
       "scenario": "为同一人物设计可选表情参考，按工作台所选子模式分张或合成参考板；保持已有身份和服装，不要求先制作九张图片。",
-      "version": "1.1.0"
+      "version": "1.1.2"
     },
     {
       "path": "examples/teaching/character-expression-nine-grid",

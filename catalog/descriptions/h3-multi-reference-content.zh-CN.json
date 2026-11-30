@@ -1,8 +1,8 @@
 {
   "name": "h3-multi-reference-content",
-  "displayName": "H3 多参内容整理",
+  "displayName": "整理 H3 多素材视频稿",
   "packagePath": "skills/h3-multi-reference-content",
-  "version": "1.0.2",
+  "version": "1.0.4",
   "workflow": "clips-v1",
   "hosts": [
     "optimize-segment"

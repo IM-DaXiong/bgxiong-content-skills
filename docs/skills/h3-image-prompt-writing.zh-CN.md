@@ -1,6 +1,6 @@
-# H3-Image 图片提示词
+# 优化 H3-Image 生图提示词
 
-状态：`source-approved`。版本：`1.0.0`。工作流：`clips-v1`。包目录：`skills/h3-image-prompt-writing`。
+状态：`source-approved`。版本：`1.0.4`。工作流：`clips-v1`。包目录：`skills/h3-image-prompt-writing`。
 
 ## 用途
 
@@ -45,3 +45,5 @@
 - 宿主只执行当前合同里存在的用途和 `clips-v1`。
 - 本页不保证跨模型质量、身份完全一致或固定帧数。
 - 没有公开安装包下载地址。源码页不是单包安装包。
+
+[下载 1.0.4 安装包](https://r.bgxiong.com/client/ai-story/bgxiong-content-skills/h3-image-prompt-writing-1.0.4.zip)。

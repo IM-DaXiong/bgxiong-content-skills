@@ -1,8 +1,8 @@
 {
   "name": "product-short-video",
-  "displayName": "电商短视频创作",
+  "displayName": "商品短视频策划与分镜",
   "packagePath": "skills/product-short-video",
-  "version": "1.0.1",
+  "version": "1.3.1",
   "workflow": "clips-v1",
   "hosts": [
     "batch-product-expand",

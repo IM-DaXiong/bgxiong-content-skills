@@ -1,8 +1,8 @@
 {
   "name": "seedance-prompt-writing",
-  "displayName": "Seedance 视频提示词",
+  "displayName": "转为 Seedance 视频提示词",
   "packagePath": "skills/seedance-prompt-writing",
-  "version": "1.1.0",
+  "version": "1.1.2",
   "workflow": "clips-v1",
   "hosts": [
     "video-prompt-projection"

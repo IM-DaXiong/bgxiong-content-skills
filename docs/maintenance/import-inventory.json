@@ -538,30 +538,6 @@
       "copiedDigest": "sha256:8bea5bdbba6d44386150a1af60c256bd0eeee655c268037c98633a368f669dcc",
       "authoredIn": "bgxiong-content-skills",
       "createdOn": "2026-11-11"
-    },
-    {
-      "name": "literary-clip-storyboard-planning",
-      "kind": "builtin",
-      "sourcePath": "skills/literary-clip-storyboard-planning",
-      "sourceDigest": "sha256:a6f7fa32bed40bf0f5e70270be63d66770c6371c3b9dd6255237d6c526156fb7",
-      "blocked": false,
-      "disposition": "source-retained",
-      "copiedTo": "skills/literary-clip-storyboard-planning",
-      "copiedDigest": "sha256:a6f7fa32bed40bf0f5e70270be63d66770c6371c3b9dd6255237d6c526156fb7",
-      "authoredIn": "bgxiong-content-skills",
-      "createdOn": "2026-11-17"
-    },
-    {
-      "name": "action-clip-storyboard-planning",
-      "kind": "builtin",
-      "sourcePath": "skills/action-clip-storyboard-planning",
-      "sourceDigest": "sha256:aaf2b6c9ca5554eddf637c9d513aff39de3915abf090b1e4efbe77932888f6a3",
-      "blocked": false,
-      "disposition": "source-retained",
-      "copiedTo": "skills/action-clip-storyboard-planning",
-      "copiedDigest": "sha256:aaf2b6c9ca5554eddf637c9d513aff39de3915abf090b1e4efbe77932888f6a3",
-      "authoredIn": "bgxiong-content-skills",
-      "createdOn": "2026-11-17"
     }
   ]
 }

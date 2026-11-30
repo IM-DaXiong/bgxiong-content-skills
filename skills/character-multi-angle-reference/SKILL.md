@@ -4,13 +4,13 @@ description: "为同一人物设计可选多角度与材质细节参考，按所
 metadata:
   bgx-max-model-requests: "3"
   bgx-workflow: clips-v1
-  version: "1.1.1"
+  version: "1.1.2"
   bgx-categories: "character-design visual-style"
   bgx-hosts: "multi-view"
-  bgx-display-name: "角色多角度定妆"
+  bgx-display-name: "角色多角度定妆图"
 ---
 
-# 角色多角度定妆
+# 角色多角度定妆图
 
 以用户描述或实际参考生成同一人物的多角度视图与细节切片，帮助表达脸、发型、体型、服装、配饰和材料。
 

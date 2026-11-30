@@ -1,8 +1,8 @@
 {
   "name": "h3-prompt-writing",
-  "displayName": "H3 视频提示词",
+  "displayName": "转为 H3 视频提示词",
   "packagePath": "skills/h3-prompt-writing",
-  "version": "1.2.10",
+  "version": "1.2.14",
   "workflow": "clips-v1",
   "hosts": [
     "video-prompt-projection"

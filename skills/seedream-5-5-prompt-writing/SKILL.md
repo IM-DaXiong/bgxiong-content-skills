@@ -4,13 +4,13 @@ description: "为豆包 Seedream 5.5 优化文生图、单图编辑和多参考�
 metadata:
   bgx-max-model-requests: "3"
   bgx-workflow: clips-v1
-  version: "1.0.1"
+  version: "1.0.2"
   bgx-categories: "visual-style"
   bgx-hosts: "optimize-image-prompt"
-  bgx-display-name: "Seedream 5.5 图片提示词"
+  bgx-display-name: "优化 Seedream 5.5 生图提示词"
 ---
 
-# Seedream 5.5 图片提示词
+# 优化 Seedream 5.5 生图提示词
 
 根据用户原稿、本次工作台的生成模式、已选参数和按顺序提供的参考图，整理一份可以直接用于 Seedream 5.5 的提示词。用户指定的主体、数量、关系、动作、颜色、风格和排除条件按原意保留。片段上下文只用于理解本次静态画面。
 

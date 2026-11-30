@@ -1,8 +1,8 @@
 {
   "name": "h3-image-prompt-writing",
-  "displayName": "H3-Image 图片提示词",
+  "displayName": "优化 H3-Image 生图提示词",
   "packagePath": "skills/h3-image-prompt-writing",
-  "version": "1.0.0",
+  "version": "1.0.4",
   "workflow": "clips-v1",
   "hosts": [
     "optimize-image-prompt"

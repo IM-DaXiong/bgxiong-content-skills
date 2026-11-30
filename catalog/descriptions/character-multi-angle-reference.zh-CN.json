@@ -1,8 +1,8 @@
 {
   "name": "character-multi-angle-reference",
-  "displayName": "角色多角度定妆",
+  "displayName": "角色多角度定妆图",
   "packagePath": "skills/character-multi-angle-reference",
-  "version": "1.1.0",
+  "version": "1.1.2",
   "workflow": "clips-v1",
   "hosts": [
     "multi-view"
@@ -33,7 +33,7 @@
       "path": "skills/character-multi-angle-reference",
       "distribution": "source-approved",
       "scenario": "为同一人物设计可选多角度与材质细节参考，按所选模板提供全身、脸部和局部视图；用于独立资产创作，不强制固定视频镜头或帧数。",
-      "version": "1.1.0"
+      "version": "1.1.2"
     },
     {
       "path": "examples/teaching/character-multi-angle-reference",

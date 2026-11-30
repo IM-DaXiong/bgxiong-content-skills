@@ -1,8 +1,8 @@
 {
   "name": "character-costume-reference",
-  "displayName": "角色服装参考",
+  "displayName": "角色服装正背与细节图",
   "packagePath": "skills/character-costume-reference",
-  "version": "1.1.0",
+  "version": "1.1.2",
   "workflow": "clips-v1",
   "hosts": [
     "multi-view"
@@ -33,7 +33,7 @@
       "path": "skills/character-costume-reference",
       "distribution": "source-approved",
       "scenario": "为同一人物设计可选服装参考：正背全身、脸部及服装细节，可按工作台选择分张或合成参考板；不作为片段或视频创作的前置。",
-      "version": "1.1.0"
+      "version": "1.1.2"
     },
     {
       "path": "examples/teaching/character-costume-reference",

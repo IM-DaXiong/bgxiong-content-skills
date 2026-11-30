@@ -1,6 +1,6 @@
-# 写实搏击提示词
+# 优化写实搏击片段稿
 
-状态：`source-approved`。版本：`1.1.2`。工作流：`clips-v1`。包目录：`skills/optimize-clip-fight`。
+状态：`source-approved`。版本：`1.1.3`。工作流：`clips-v1`。包目录：`skills/optimize-clip-fight`。
 
 ## 用途
 
@@ -44,3 +44,5 @@
 
 - 宿主只执行当前合同里存在的用途和 `clips-v1`。
 - 本页不保证跨模型质量、身份完全一致或固定帧数。
+
+[下载 1.1.3 安装包](https://r.bgxiong.com/client/ai-story/bgxiong-content-skills/optimize-clip-fight-1.1.3.zip)。

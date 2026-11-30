@@ -1,23 +1,21 @@
 {
   "name": "action-clip-keyframe-design",
-  "displayName": "武戏片段静帧设计",
+  "displayName": "片段关键帧与生图提示词",
   "packagePath": "skills/action-clip-keyframe-design",
-  "version": "1.2.0",
+  "version": "1.4.0",
   "workflow": "clips-v1",
   "hosts": [
     "clip-frame-plan",
     "clip-frame-prompt"
   ],
   "distribution": "source-approved",
-  "scenario": "为动作戏、武戏片段选关键帧，为已选帧写图片提示词；可诊断动作摆拍、人物遮挡和前后时相混杂，给出局部改词。",
+  "scenario": "从确认后的片段稿选择关键帧，为已选帧写生图提示词。按当前一拍的叙事重点处理对白、反应、走位和动作，沿用真实参考和已确认的镜头。",
   "audience": "正在使用比格熊创作工作台、并选择了上述用途的作者。",
   "painPoints": [
     "从片段稿取一拍",
+    "对白、关系与混合戏选帧",
     "让动作在静图里读得出来",
-    "按这一拍的叙事选择机位和焦段",
-    "同一拍的两种机位",
-    "已有画面读不清时怎样改词",
-    "沿用已绑定的参考"
+    "按已确认的构图写生图提示词"
   ],
   "intendedOutcome": [
     "为片段规划画面帧，不把规划本身当成已生成视频。",
@@ -25,7 +23,7 @@
   ],
   "observedEvidence": {
     "status": "not-run",
-    "statement": "设计用途来自该包正文。本仓库没有为这个方法附上模型实测前后对照。"
+    "statement": "合并版已按宿主用途核对，实际选帧与出图效果待验证。"
   },
   "exampleStatus": "pending",
   "limits": [

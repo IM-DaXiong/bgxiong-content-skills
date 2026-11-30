@@ -1,6 +1,6 @@
-# 武侠打斗提示词
+# 优化武侠打斗片段稿
 
-状态：`source-approved`。版本：`2.1.0`。工作流：`clips-v1`。包目录：`skills/action-fight-prompt`。
+状态：`source-approved`。版本：`2.1.1`。工作流：`clips-v1`。包目录：`skills/action-fight-prompt`。
 
 ## 用途
 
@@ -84,3 +84,5 @@
 
 - 宿主只执行当前合同里存在的用途和 `clips-v1`。
 - 本页不保证跨模型质量、身份完全一致或固定帧数。
+
+[下载 2.1.1 安装包](https://r.bgxiong.com/client/ai-story/bgxiong-content-skills/action-fight-prompt-2.1.1.zip)。

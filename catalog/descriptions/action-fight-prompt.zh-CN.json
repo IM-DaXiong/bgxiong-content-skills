@@ -1,8 +1,8 @@
 {
   "name": "action-fight-prompt",
-  "displayName": "武侠打斗提示词",
+  "displayName": "优化武侠打斗片段稿",
   "packagePath": "skills/action-fight-prompt",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "workflow": "clips-v1",
   "hosts": [
     "optimize-segment",

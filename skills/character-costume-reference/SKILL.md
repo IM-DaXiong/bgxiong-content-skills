@@ -4,13 +4,13 @@ description: "为同一人物设计可选服装参考：正背全身、脸部及
 metadata:
   bgx-max-model-requests: "3"
   bgx-workflow: clips-v1
-  version: "1.1.1"
+  version: "1.1.2"
   bgx-categories: "character-design visual-style"
   bgx-hosts: "multi-view"
-  bgx-display-name: "角色服装参考"
+  bgx-display-name: "角色服装正背与细节图"
 ---
 
-# 角色服装参考
+# 角色服装正背与细节图
 
 以用户描述或实际参考中的同一人物为依据，表达脸型、发型、服装、配饰、颜色和材质。允许从描述设计，不强制要求先生成身份图。
 

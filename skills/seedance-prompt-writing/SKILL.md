@@ -4,13 +4,13 @@ description: "把冻结的片段视频内容表达成 Seedance（2.0 系列）�
 metadata:
   bgx-max-model-requests: "3"
   bgx-workflow: clips-v1
-  version: "1.1.1"
+  version: "1.1.2"
   bgx-categories: "visual-style"
   bgx-hosts: video-prompt-projection
-  bgx-display-name: "Seedance 视频提示词"
+  bgx-display-name: "转为 Seedance 视频提示词"
 ---
 
-# Seedance 视频提示词
+# 转为 Seedance 视频提示词
 
 本技能只管“怎么说”：把一份已经确定的视频内容（下称母版：镜头、事实、逐字台词与画面文字、参考素材及其用途）写成 Seedance 容易理解的提示词。它不负责重做剧情规划；母版在这里指本次冻结的视频内容，不表示审阅必须先通过。
 

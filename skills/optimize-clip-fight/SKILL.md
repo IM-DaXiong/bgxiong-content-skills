@@ -4,13 +4,13 @@ description: "用于现代写实搏击片段，保留原稿事实、对白与风
 metadata:
   bgx-max-model-requests: "3"
   bgx-workflow: clips-v1
-  version: "1.1.2"
+  version: "1.1.3"
   bgx-categories: "story-writing storyboard review-rewrite"
   bgx-hosts: "optimize-segment clip-video-draft"
-  bgx-display-name: "写实搏击提示词"
+  bgx-display-name: "优化写实搏击片段稿"
 ---
 
-# 写实搏击提示词
+# 优化写实搏击片段稿
 
 ## 方法
 

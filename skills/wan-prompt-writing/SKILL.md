@@ -4,13 +4,13 @@ description: "依据实际绑定的 Wan 目标和输入模式表达片段视频�
 metadata:
   bgx-max-model-requests: "3"
   bgx-workflow: clips-v1
-  version: "1.1.1"
+  version: "1.1.2"
   bgx-categories: "visual-style"
   bgx-hosts: "video-prompt-projection"
-  bgx-display-name: "万相视频提示词"
+  bgx-display-name: "转为万相视频提示词"
 ---
 
-# 万相视频提示词
+# 转为万相视频提示词
 
 ## 片段与素材边界
 
