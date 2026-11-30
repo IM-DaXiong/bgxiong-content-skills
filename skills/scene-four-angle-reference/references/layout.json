@@ -26,8 +26,8 @@
       "slotId": "scene_front",
       "orientation": "Face the established forward direction. Use the scene's main sightline from the chosen observation point. A location reference that already looks forward supplies this framing.",
       "framing": "One ordinary wide perspective frame from the same observation point and camera height. Recompose around this direction's visible features. Overlap neighboring directions only where they actually share a sightline.",
-      "suffix": "Continue the actual type of location in the reference or description. Keep existing terrain, structures, paths, fixed objects and world-space light sources in place. Maintain materials, scale, weather and time. Observe the fixed relationships and object counts. Keep the original perspective role of each reference. Eye-level, low and oblique references are valid. Never force an aerial or overhead composition. Continue occluded areas in the same location without adding new landmarks.",
-      "negatives": "repeated forward composition, mirrored layout, new or duplicated landmark, disconnected route, different location type, overhead view, collage, new captions, watermark",
+      "suffix": "Use the reference or description to identify the stable spatial relationships that actually distinguish this place. Preserve their relative positions, scale, materials and world-space light sources where evidenced. Reflections and transient details can change with viewpoint or state. Allow features to leave the frame or be occluded. Extend unseen space coherently. Eye-level, low and oblique references are valid; interpret overhead references at their actual viewpoint. Never force an aerial or overhead composition.",
+      "negatives": "copied forward framing in another direction, mirror-flipped scene geometry, relocated or duplicated fixed feature, changed observation point, unexplained change of setting or lighting, collage, added captions, watermark",
       "label": {
         "zh-CN": "正面",
         "en": "Front"
@@ -37,8 +37,8 @@
       "slotId": "scene_left",
       "orientation": "Turn 90 degrees left in place. Face the scene sector to the observer's left. Any visible part of the forward sector falls toward the right edge, while previously unseen space continues to the left.",
       "framing": "One ordinary wide perspective frame from the same observation point and camera height. Recompose around this direction's visible features. Overlap neighboring directions only where they actually share a sightline.",
-      "suffix": "Continue the actual type of location in the reference or description. Keep existing terrain, structures, paths, fixed objects and world-space light sources in place. Maintain materials, scale, weather and time. Observe the fixed relationships and object counts. Keep the original perspective role of each reference. Eye-level, low and oblique references are valid. Never force an aerial or overhead composition. Continue occluded areas in the same location without adding new landmarks.",
-      "negatives": "repeated forward composition, mirrored layout, new or duplicated landmark, disconnected route, different location type, overhead view, collage, new captions, watermark",
+      "suffix": "Use the reference or description to identify the stable spatial relationships that actually distinguish this place. Preserve their relative positions, scale, materials and world-space light sources where evidenced. Reflections and transient details can change with viewpoint or state. Allow features to leave the frame or be occluded. Extend unseen space coherently. Eye-level, low and oblique references are valid; interpret overhead references at their actual viewpoint. Never force an aerial or overhead composition.",
+      "negatives": "copied forward framing in another direction, mirror-flipped scene geometry, relocated or duplicated fixed feature, changed observation point, unexplained change of setting or lighting, collage, added captions, watermark",
       "label": {
         "zh-CN": "左侧",
         "en": "Left"
@@ -48,8 +48,8 @@
       "slotId": "scene_right",
       "orientation": "Turn 90 degrees right in place. Face the scene sector to the observer's right. Any visible part of the forward sector falls toward the left edge, while previously unseen space continues to the right.",
       "framing": "One ordinary wide perspective frame from the same observation point and camera height. Recompose around this direction's visible features. Overlap neighboring directions only where they actually share a sightline.",
-      "suffix": "Continue the actual type of location in the reference or description. Keep existing terrain, structures, paths, fixed objects and world-space light sources in place. Maintain materials, scale, weather and time. Observe the fixed relationships and object counts. Keep the original perspective role of each reference. Eye-level, low and oblique references are valid. Never force an aerial or overhead composition. Continue occluded areas in the same location without adding new landmarks.",
-      "negatives": "repeated forward composition, mirrored layout, new or duplicated landmark, disconnected route, different location type, overhead view, collage, new captions, watermark",
+      "suffix": "Use the reference or description to identify the stable spatial relationships that actually distinguish this place. Preserve their relative positions, scale, materials and world-space light sources where evidenced. Reflections and transient details can change with viewpoint or state. Allow features to leave the frame or be occluded. Extend unseen space coherently. Eye-level, low and oblique references are valid; interpret overhead references at their actual viewpoint. Never force an aerial or overhead composition.",
+      "negatives": "copied forward framing in another direction, mirror-flipped scene geometry, relocated or duplicated fixed feature, changed observation point, unexplained change of setting or lighting, collage, added captions, watermark",
       "label": {
         "zh-CN": "右侧",
         "en": "Right"
@@ -59,8 +59,8 @@
       "slotId": "scene_back",
       "orientation": "Turn 180 degrees in place to face the space behind the original forward direction. Continue the same place behind the observer. Forward landmarks outside this field of view are naturally absent.",
       "framing": "One ordinary wide perspective frame from the same observation point and camera height. Recompose around this direction's visible features. Overlap neighboring directions only where they actually share a sightline.",
-      "suffix": "Continue the actual type of location in the reference or description. Keep existing terrain, structures, paths, fixed objects and world-space light sources in place. Maintain materials, scale, weather and time. Observe the fixed relationships and object counts. Keep the original perspective role of each reference. Eye-level, low and oblique references are valid. Never force an aerial or overhead composition. Continue occluded areas in the same location without adding new landmarks.",
-      "negatives": "repeated forward composition, mirrored layout, new or duplicated landmark, disconnected route, different location type, overhead view, collage, new captions, watermark",
+      "suffix": "Use the reference or description to identify the stable spatial relationships that actually distinguish this place. Preserve their relative positions, scale, materials and world-space light sources where evidenced. Reflections and transient details can change with viewpoint or state. Allow features to leave the frame or be occluded. Extend unseen space coherently. Eye-level, low and oblique references are valid; interpret overhead references at their actual viewpoint. Never force an aerial or overhead composition.",
+      "negatives": "copied forward framing in another direction, mirror-flipped scene geometry, relocated or duplicated fixed feature, changed observation point, unexplained change of setting or lighting, collage, added captions, watermark",
       "label": {
         "zh-CN": "背后",
         "en": "Back"
@@ -73,10 +73,10 @@
   "sheet": {
     "view4": {
       "layout": "Make a 2 by 2 reference board with four equally sized ordinary perspective images, without added labels. Top left: established forward sightline. Top right: 90-degree turn left, shared forward features only at the right side if visible. Bottom left: 90-degree turn right, shared forward features only at the left side if visible. Bottom right: 180-degree turn, facing the space behind the observer. Show four different fields of view from the same spot.",
-      "refPreamble": "Use the real location type and visual evidence in the references. Establish the visible terrain, connecting routes and fixed landmarks with their counts and relationships before recomposing each view. Eye-level, low and oblique references are valid. Never force an aerial or overhead composition.",
-      "preamble": "Four-direction reference board of a single location. Use the location type, terrain and fixed landmarks in the description. Establish how these landmarks connect before composing the views.",
-      "negatives": "repeated forward composition, mirrored layout, relocated or duplicated landmark, disconnected route, different location type, overhead view, extra captions, watermark",
-      "qualityTail": "Same observation point, camera height, materials, time, weather and world-space light in all panels. Preserve the placement, direction and count of existing landmarks and natural occlusions. If a landmark is out of view, leave it out. Extend unseen areas with the same terrain or architecture and do not introduce distinct new landmarks. Keep panel boundaries clear."
+      "refPreamble": "Read each reference at its actual viewpoint. Eye-level, low and oblique references are valid, as are overhead references. Choose the stable spatial relationships supported by this particular scene; infer uncovered areas consistently.",
+      "preamble": "Four-direction reference board of one location. Establish the observation point and the spatial relationships supported by the description before composing each view.",
+      "negatives": "copied forward framing in another direction, mirror-flipped scene geometry, relocated or duplicated fixed feature, changed observation point, added captions, watermark",
+      "qualityTail": "Keep the observation point, height, scale, materials and lighting conditions consistent. Preserve visible relationships across views. Features may be occluded or outside the frame, and reflections can change with the viewpoint. Continue unseen space coherently. Keep panel boundaries clear."
     }
   }
 }

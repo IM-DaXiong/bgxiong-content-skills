@@ -2,7 +2,7 @@
   "name": "scene-four-angle-reference",
   "displayName": "场景四向参考图",
   "packagePath": "skills/scene-four-angle-reference",
-  "version": "1.4.0",
+  "version": "1.4.2",
   "workflow": "clips-v1",
   "hosts": [
     "multi-view",
@@ -13,7 +13,7 @@
   "scenario": "同一环境的正面、左侧、右侧和背面。",
   "audience": "正在使用比格熊创作工作台、并选择了上述用途的作者。",
   "painPoints": [
-    "同一地点换方向后门窗、陈设及光线需要保持连续"
+    "同一地点换向后，如何从画面里的空间关系、遮挡和照明判断场景是否连续。"
   ],
   "intendedOutcome": [
     "按所选布局产出同一主体的多张参考图或一张合成参考图。槽位数量以该包 layout 的当前模式为准，不是固定视频帧数。",
@@ -36,7 +36,7 @@
       "path": "skills/scene-four-angle-reference",
       "distribution": "source-approved",
       "scenario": "同一环境的正面、左侧、右侧和背面。",
-      "version": "1.4.0"
+      "version": "1.4.2"
     }
   ]
 }

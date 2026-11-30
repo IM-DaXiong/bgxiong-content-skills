@@ -114,9 +114,9 @@
     },
     {
       "name": "scene-four-angle-reference",
-      "version": "1.4.0",
+      "version": "1.4.2",
       "path": "skills/scene-four-angle-reference",
-      "packageDigest": "sha256:ea6855490c068d3cc5e33a5ea791d46278ff47f4c71ea955c3686a0ca937739f",
+      "packageDigest": "sha256:0bcbe0a93b870a6461c226abd3c4cc7501efdc833640ad9be5567b87ab0573bf",
       "hosts": [
         "multi-view",
         "optimize-image-prompt",
