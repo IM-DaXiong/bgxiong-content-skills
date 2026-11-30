@@ -69,6 +69,8 @@ def parse_frontmatter(text: str) -> tuple[dict[str, str], str]:
                 literal = value.strip()
                 if len(literal) < 2 or literal[0] not in ("'", '"') or literal[-1] != literal[0]:
                     raise ValueError(f"{key.strip()} must be a quoted positive integer")
+                data[key.strip()] = literal[1:-1]
+                continue
             data[key.strip()] = value.strip().strip('"').strip("'")
             continue
         if ":" not in line:

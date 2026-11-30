@@ -24,10 +24,10 @@
     "为单个片段写可独立提交的视频完整稿。"
   ],
   "observedEvidence": {
-    "status": "not-run",
-    "statement": "2.0.0 的三轮片段视频优化与母版写回待 MiniMax-M3 五组对照验收。"
+    "status": "recorded",
+    "statement": "MiniMax-M3 五组片段视频对照中，1.9.1 各一轮、2.0.0 各三轮。新版保持指定机位与结局；廊下换边进入母稿，客栈交手过程未完整写入。详见方法说明。"
   },
-  "exampleStatus": "pending",
+  "exampleStatus": "recorded",
   "limits": [
     "不新增宿主工具、权限或输出 schema。",
     "缺少 clips-v1 或当前用途时，包可以阅读，当前执行不可用。",
