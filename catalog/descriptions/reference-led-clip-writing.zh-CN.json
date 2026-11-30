@@ -1,20 +1,22 @@
 {
   "name": "reference-led-clip-writing",
-  "displayName": "按参考素材写剧本与分镜",
+  "displayName": "AI 短剧剧本与分镜优化",
   "packagePath": "skills/reference-led-clip-writing",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "workflow": "clips-v1",
   "hosts": [
     "story-chapters",
     "clip-video-draft"
   ],
   "distribution": "source-approved",
-  "scenario": "优化剧集剧本或撰写视频片段稿时，按用户原文和指定素材绑定主体、环境与音色，精简重复的外观描写和分镜说明。",
+  "scenario": "按本集的戏剧问题优化 AI 短剧节奏，为片段写可拍的分镜。保留人物、因果、关键对白和素材引用；支持无图整稿与局部修改。",
   "audience": "正在使用比格熊创作工作台、并选择了上述用途的作者。",
   "painPoints": [
-    "决定哪些内容要写",
-    "一次交代每份素材管什么",
-    "镜头写发生的变化"
+    "从本集最值得看的地方入手",
+    "按桥段的作用决定快慢",
+    "有参考就直接引用",
+    "剧本与片段分别交稿",
+    "由模型决定是否复看"
   ],
   "intendedOutcome": [
     "把故事材料整理成剧集章节结构。",
