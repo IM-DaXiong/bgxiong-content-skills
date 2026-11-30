@@ -446,17 +446,6 @@
       "copiedDigest": "sha256:e95fa484b93e64be88ea7b491e15323c724493b29a6150ccda2d60599c9af437"
     },
     {
-      "name": "scene-four-angle-reference",
-      "kind": "fixture",
-      "sourcePath": "fixtures/agent-skills/scene-four-angle-reference",
-      "sourceDigest": "sha256:1a0f6b6c237e6b2c52eb07e534047dd11c9d7dcb5a3b1d94b3f9b73b74c86880",
-      "blocked": false,
-      "disposition": "teaching-variant",
-      "copiedTo": "examples/teaching/scene-four-angle-reference",
-      "copiedDigest": "sha256:51012dd179c25475837538721a3d4b976c3ee2a97d1ee360bfbdb830d1047dbf",
-      "derivesFrom": "skills/scene-four-angle-reference"
-    },
-    {
       "name": "short-video-creative",
       "kind": "fixture",
       "sourcePath": "fixtures/agent-skills/short-video-creative",

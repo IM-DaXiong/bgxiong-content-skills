@@ -114,26 +114,13 @@
     },
     {
       "name": "scene-four-angle-reference",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "path": "skills/scene-four-angle-reference",
-      "packageDigest": "sha256:6c792da07912fafe881c282641081e1e0e4fce60381586a22c227ca8dc79e75e",
+      "packageDigest": "sha256:ea6855490c068d3cc5e33a5ea791d46278ff47f4c71ea955c3686a0ca937739f",
       "hosts": [
         "multi-view",
         "optimize-image-prompt",
-        "clip-environment-prompt",
-        "chapter-scene-design"
-      ],
-      "workflow": "clips-v1",
-      "distribution": "source-approved",
-      "rights": "project-license"
-    },
-    {
-      "name": "scene-spatial-multiview",
-      "version": "1.0.0",
-      "path": "skills/scene-spatial-multiview",
-      "packageDigest": "sha256:a82bf8d1cb556033b0f8a5c9fb3964cbc6de6305f1d37ca61df1dd2969adee47",
-      "hosts": [
-        "chapter-scene-design"
+        "clip-environment-prompt"
       ],
       "workflow": "clips-v1",
       "distribution": "source-approved",

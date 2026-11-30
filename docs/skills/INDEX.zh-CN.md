@@ -11,7 +11,7 @@
 - [可灵视频提示词](kling-prompt-writing.zh-CN.md)：source-approved。依据冻结的 Kling Classic 或 Omni 目标，将片段视频稿表达为当前模式所需内容，保留真实引用与原话；经典版和 Omni 的资源与能力不混用。
 - [LTX-2.5 视频提示词](ltx-2-5-prompt-writing.zh-CN.md)：source-approved。为 LTX 的文生视频、图生视频和首尾帧视频适配连贯段落，按时间组织动作、镜头、光线和声音，逐字保留原语言对白、歌词与用户画面文字，并按应用合同交付正负提示词。
 - [Qwen Image 2.1 图像提示词](qwen-image-2-1-prompt-writing.zh-CN.md)：source-approved。为 Qwen Image 2.1 优化文生图与参考图编辑提示词。文生图整理为英文画面描述，图片编辑明确修改与保留内容，多图编号严格沿用输入顺序；画面文字保留用户指定语言。用于生图工作台点击优化提示词后审阅结果，不负责提交生图或改变画幅。
-- [场景四视角](scene-four-angle-reference.zh-CN.md)：source-approved。为同一环境编写空间参考或普通图片提示词，可选正左右后四向模板；用于片段环境及独立图像，不要求旧场次、场景实体或故事板。 同名素材若正文不同，以下变体分别保留，不以较高版本覆盖。
+- [场景四向参考图](scene-four-angle-reference.zh-CN.md)。同一地点的四向参考。
 - [Seedance 视频提示词](seedance-prompt-writing.zh-CN.md)：source-approved。把冻结的片段视频内容表达成 Seedance（2.0 系列）视频提示词的写法：主体定义与绑定、镜头1/镜头2 分镜时序、动作与运镜措辞、参考图／视频／音频的用途说法，以及文生、首帧／首尾帧、多图与多模态参考、编辑、延长等模式差异。只改写表达，不新增、删改或重排母版事实。为 Seedance 目标投影或整理视频提示词时使用。
 - [万相视频提示词](wan-prompt-writing.zh-CN.md)：source-approved。依据实际绑定的 Wan 目标和输入模式表达片段视频内容，保留来源、声音用途、时序与原话；不从历史名称推断模型能力。
 - [剧本与片段创作](bgx-screenwriter.zh-CN.md)：teaching。文学剧本与片段创作方法：用人物欲望、行动因果、关系与对白写出完整正文，或把已保存单集忠实组织为视频片段规划。

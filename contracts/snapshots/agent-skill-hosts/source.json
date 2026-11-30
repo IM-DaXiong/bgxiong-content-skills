@@ -8,7 +8,7 @@
   "files": [
     {
       "name": "agent-skill-hosts.json",
-      "sha256": "ae23ec040ed056325afbdfa22f34e5e5dc55c176fe55a44f9dad5da3885f6d17",
+      "sha256": "0048c59ac0bfc99e112e965d789b5ac90dcc7bfb14000b5854979707b9af3a80",
       "sourcePath": "packages/app-contracts/v1/agent-skill-hosts.json"
     }
   ],

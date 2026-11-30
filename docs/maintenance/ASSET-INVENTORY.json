@@ -1296,14 +1296,6 @@
     "sha256": "34482b886d61bd68e1056de94e16c1c7c35adb2f78cfc2060a8884a72b57a250"
   },
   {
-    "path": "examples/teaching/scene-four-angle-reference/references/layout.json",
-    "sha256": "8fa16243f9c9187832c0fff7847e92ecc3b96ce64a43c6069d1a9ef8e1128567"
-  },
-  {
-    "path": "examples/teaching/scene-four-angle-reference/SKILL.md",
-    "sha256": "c8a2a2ac287846f37736d12742cbf379bc884f1cf88357e93c8a10ff9f7b378b"
-  },
-  {
     "path": "examples/teaching/short-video-creative/SKILL.md",
     "sha256": "576b980f04c69d3300286de7a6dbea103ade11d0980001250859363806ed0429"
   },
