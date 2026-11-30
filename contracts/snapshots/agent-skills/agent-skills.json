@@ -236,6 +236,8 @@
       "bgx-hosts",
       "bgx-display-name",
       "bgx-expansion",
+      "bgx-max-model-requests",
+      "bgx-min-model-requests",
       "bgx-workflow",
       "bgx-categories",
       "bgx-tags",

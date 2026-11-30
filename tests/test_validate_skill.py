@@ -27,6 +27,15 @@ class ValidateTests(unittest.TestCase):
         folder.mkdir(parents=True)
         (folder / "SKILL.md").write_text(body, encoding="utf-8")
 
+    def test_request_minimum(self):
+        for minimum, valid in [(None, True), ('"3"', True), ('"0"', False), ('"7"', False), ('"1.5"', False), ("3", False)]:
+            with self.subTest(minimum=minimum), tempfile.TemporaryDirectory() as tmp:
+                package = Path(tmp) / "method"
+                declaration = f"  bgx-min-model-requests: {minimum}\n" if minimum is not None else ""
+                self.write_package(package, '---\nname: method\ndescription: Method\nmetadata:\n  version: "1.0.0"\n  bgx-workflow: clips-v1\n  bgx-hosts: optimize-segment\n  bgx-max-model-requests: "6"\n' + declaration + '---\n\nMethod.\n')
+                report = check_package(package, "publish")
+                self.assertEqual(not report.failed("publish"), valid, report.findings)
+
     def test_format_rejects_bad_name(self):
         with tempfile.TemporaryDirectory() as tmp:
             package = Path(tmp) / "Bad Name"

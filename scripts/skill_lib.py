@@ -65,6 +65,10 @@ def parse_frontmatter(text: str) -> tuple[dict[str, str], str]:
             if section != "metadata":
                 raise ValueError("unexpected indented frontmatter")
             key, value = line.strip().split(":", 1)
+            if key.strip() in {"bgx-min-model-requests", "bgx-max-model-requests"}:
+                literal = value.strip()
+                if len(literal) < 2 or literal[0] not in ("'", '"') or literal[-1] != literal[0]:
+                    raise ValueError(f"{key.strip()} must be a quoted positive integer")
             data[key.strip()] = value.strip().strip('"').strip("'")
             continue
         if ":" not in line:

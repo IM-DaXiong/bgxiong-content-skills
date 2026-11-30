@@ -2,9 +2,9 @@
   "packages": [
     {
       "name": "action-fight-prompt",
-      "version": "1.9.0",
+      "version": "2.0.0",
       "path": "skills/action-fight-prompt",
-      "packageDigest": "sha256:2fa8fae6209207ec66f3f047266109a0d7687e10d78ddc053b45859677548691",
+      "packageDigest": "sha256:3e6e6f032bb56c5c20e9a54773be236d4607953380d0dc91387c9e42bf7811d2",
       "hosts": [
         "optimize-segment",
         "clip-video-draft"
@@ -264,9 +264,9 @@
     },
     {
       "name": "optimize-clip-fight",
-      "version": "1.1.0",
+      "version": "1.1.2",
       "path": "skills/optimize-clip-fight",
-      "packageDigest": "sha256:cc2b0340a429a2a297b323c13dc46df1d161da7d61b183760b0ce740c3442ad7",
+      "packageDigest": "sha256:b5607ba1d4ea2e8c8a0050fb98d709e2916abe764aee3b3947daba5db545bd94",
       "hosts": [
         "optimize-segment",
         "clip-video-draft"

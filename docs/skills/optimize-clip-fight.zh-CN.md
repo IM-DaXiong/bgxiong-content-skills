@@ -1,10 +1,10 @@
 # 写实搏击提示词
 
-状态：`source-approved`。版本：`1.1.0`。工作流：`clips-v1`。包目录：`skills/optimize-clip-fight`。
+状态：`source-approved`。版本：`1.1.2`。工作流：`clips-v1`。包目录：`skills/optimize-clip-fight`。
 
 ## 用途
 
-润色写实搏击片段的视频提示词，写清人物距离、接触反应与前后镜头的位置关系，保留原稿事实、对白及风格。
+用于现代写实搏击片段，保留原稿事实、对白与风格，写清人物距离、接触反应和镜头连续性。武侠威亚片段请选择武侠打斗方法。
 
 ## 适用场景
 
@@ -32,7 +32,9 @@
 
 ## 安装与启用
 
-首次安装可在比格熊的创作技能在线列表中选择「写实搏击提示词」。已有手动安装的同名条目时，导入 ZIP 并确认替换。 [下载 1.1.0 ZIP](https://r.bgxiong.com/client/ai-story/bgxiong-content-skills/optimize-clip-fight-1.1.0.zip)
+在比格熊的创作技能管理中导入 1.1.2 ZIP，确认版本后启用。已有同名手动安装条目时确认替换。
+
+[下载 1.1.2 安装包](https://github.com/IM-DaXiong/bgxiong-content-skills/releases/download/wuxia-wave1-20261130/optimize-clip-fight-1.1.2.zip)
 
 ## 示例
 

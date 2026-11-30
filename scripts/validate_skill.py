@@ -165,6 +165,12 @@ def check_package(package: Path, profile: str) -> Report:
                 "error", "AUTHOR_OPTIMIZE_REQUEST_LIMIT",
                 f"{package}: bgx-max-model-requests must be a quoted positive integer",
             )
+    minimum = meta.get("bgx-min-model-requests")
+    if minimum is not None:
+        low = minimum.lstrip("0")
+        high = (request_limit or "").lstrip("0")
+        if not minimum.isascii() or not minimum.isdecimal() or not low or (len(low), low) > (len(high), high):
+            report.add("error", "AUTHOR_OPTIMIZE_REQUEST_MIN", f"{package}: invalid bgx-min-model-requests")
     if not tokens:
         report.add("error", "AUTHOR_HOSTS_EMPTY", f"{package}: bgx-hosts is empty")
     unknown = [token for token in tokens if token not in historical]
