@@ -2,7 +2,7 @@
   "name": "action-fight-prompt",
   "displayName": "武侠打斗提示词",
   "packagePath": "skills/action-fight-prompt",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "workflow": "clips-v1",
   "hosts": [
     "optimize-segment",

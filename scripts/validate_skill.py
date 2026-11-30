@@ -147,6 +147,25 @@ def check_package(package: Path, profile: str) -> Report:
             check_prompt_format(files[prompt_format_rel], name)
         except (ValueError, AttributeError, TypeError) as exc:
             report.add("error", "FORMAT_PROMPT_RULES", f"{package}: {exc}")
+    if "bgx-quick-options" in meta:
+        try:
+            options = json.loads(meta["bgx-quick-options"])
+            if not isinstance(options, list):
+                raise ValueError("expected an array")
+            labels = set()
+            for row in options:
+                if not isinstance(row, dict) or set(row) != {"label", "choices"}:
+                    raise ValueError("expected label and choices")
+                label, choices = row["label"], row["choices"]
+                if not isinstance(label, str) or not label.strip() or label.strip() in labels:
+                    raise ValueError("labels must be nonempty and unique")
+                labels.add(label.strip())
+                if not isinstance(choices, list) or not choices or any(
+                    not isinstance(choice, str) or not choice.strip() for choice in choices
+                ) or len({choice.strip() for choice in choices}) != len(choices):
+                    raise ValueError("choices must be unique nonempty strings")
+        except ValueError as exc:
+            report.add("error", "FORMAT_QUICK_OPTIONS", f"{package}: {exc}")
     if profile == "format":
         return report
     current, historical = load_hosts()

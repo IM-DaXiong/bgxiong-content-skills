@@ -36,6 +36,16 @@ class ValidateTests(unittest.TestCase):
                 report = check_package(package, "publish")
                 self.assertEqual(not report.failed("publish"), valid, report.findings)
 
+    def test_quick_options_are_optional_and_package_independent(self):
+        good = '[{"label":"Weather","choices":["Rain","Snow"]}]'
+        for raw, valid in [(None, True), (good, True), ("{}", False), (good.replace("Snow", "Rain"), False)]:
+            with self.subTest(raw=raw), tempfile.TemporaryDirectory() as tmp:
+                package = Path(tmp) / "method"
+                declaration = f"  bgx-quick-options: '{raw}'\n" if raw is not None else ""
+                self.write_package(package, "---\nname: method\ndescription: Method\nmetadata:\n" + declaration + "---\n\nMethod.\n")
+                findings = check_package(package, "format").findings
+                self.assertEqual(not any(code == "FORMAT_QUICK_OPTIONS" for _, code, _ in findings), valid)
+
     def test_format_rejects_bad_name(self):
         with tempfile.TemporaryDirectory() as tmp:
             package = Path(tmp) / "Bad Name"

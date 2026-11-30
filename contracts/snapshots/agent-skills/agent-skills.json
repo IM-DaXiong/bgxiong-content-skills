@@ -241,7 +241,8 @@
       "bgx-workflow",
       "bgx-categories",
       "bgx-tags",
-      "bgx-category-labels"
+      "bgx-category-labels",
+      "bgx-quick-options"
     ],
     "workflow": {
       "key": "bgx-workflow",
@@ -263,6 +264,17 @@
         "preserve": "本 Skill 明确要求保留原意，不新增内容事实。",
         "undeclared": "不主动授予扩写，也不否决另一已选 Skill 的显式 allow；两者都未声明时采用系统默认保真。"
       }
+    },
+    "quickOptions": {
+      "key": "bgx-quick-options",
+      "encoding": "jsonArrayInString",
+      "shape": {
+        "label": "显示名称，非空且在本组内唯一",
+        "choices": "非空字符串数组，每项非空且唯一"
+      },
+      "selection": "每项可留空或单选一个值，默认留空；切换方法、关闭工作台或提交本次优化时清空。",
+      "delivery": "选中的项按声明顺序以“名称：选值”逐行追加到当次优化的补充要求，保留用户手写内容。未选项省略。",
+      "invalid": "不是合法声明时，包校验返回元数据错误。"
     }
   },
   "diagnostics": [
