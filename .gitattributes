@@ -4,3 +4,4 @@ examples/optimize/30-optimize-storyboard-fight/*.json text eol=lf
 skills/** -text
 examples/teaching/** -text
 contracts/snapshots/agent-skill-hosts/agent-skill-hosts.json text eol=lf
+contracts/snapshots/agent-skills/agent-skills.json text eol=lf
