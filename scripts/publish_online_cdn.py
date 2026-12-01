@@ -79,6 +79,10 @@ def install_file(source_path, target, replace=False):
                 stage.unlink()
 
 
+def upgrade_sources(package):
+    return {(item["version"], item["sourceSha256"]) for item in [package, *package["upgradeFrom"]]}
+
+
 def publish(staging, root, base, trust):
     index_bytes, catalog = read_index(staging / "latest.json", trust)
     sequence = catalog["sequence"]
@@ -104,6 +108,13 @@ def publish(staging, root, base, trust):
             current_bytes, current = read_index(current_path, trust)
             if current["sequence"] > sequence or (current["sequence"] == sequence and current_bytes != index_bytes):
                 raise ValueError("Skill index sequence rollback or reuse")
+            prior = {row["packageId"]: row for row in current["packages"]}
+            for row in catalog["packages"]:
+                old = prior.get(row["packageId"])
+                if old is None:
+                    continue
+                if not upgrade_sources(old).issubset(upgrade_sources(row)):
+                    raise ValueError("Skill upgrade history lost: " + row["packageId"])
         for name, expected in archives.items():
             target = root / name
             if not target.exists():

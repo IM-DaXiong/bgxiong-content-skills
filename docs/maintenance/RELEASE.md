@@ -14,3 +14,5 @@
 ## 唯一交付与CDN根（2026-11-23）
 
 必读根`RELEASE_OUTPUTS.md`。Skills生产在线批次用`publish_online_index.py --output`指定`L:/00Dev/bgxiong-00-release/cdn-bgxiong-content-skills/`，整套ZIP、生产签名latest.json和既有公开验签材料保持同批；签名/资格前置不变。本轮不执行签名或发布，测试签名不可上传生产。远端打开相同前缀，拖本地该目录**内容**，不多套文件夹。只报旧dist路径不算交付。
+
+生产目录从第二批起用 `--prior-index` 传入上一序号的生产签名 latest.json，同时传入固定公钥和 key ID。工具逐包继承已发布的升级摘要。修复历史断档时可追加更早的签名目录与核实过的 `--prior-commit`。发布端在切换索引前核对仍在架包的旧版本及其摘要全部保留。

@@ -81,7 +81,7 @@ def older_sources(row: dict, history: list[dict]) -> list[dict]:
     return [{"version": v, "sourceSha256": sources[v][7:]} for v in sorted(sources, key=version_key)]
 
 
-def signed_prior_sources(path: Path, key_id: str, public_trust: str, sequence: int) -> list[dict]:
+def signed_prior_sources(path: Path, key_id: str, public_trust: str, sequence: int) -> tuple[int, list[dict]]:
     document = json.loads(verify(json.loads(path.read_bytes()), key_id, public_trust))
     prior_sequence = document.get("sequence")
     if (document.get("schemaVersion") != 1 or document.get("channel") != CHANNEL
@@ -98,7 +98,7 @@ def signed_prior_sources(path: Path, key_id: str, public_trust: str, sequence: i
             if not re.fullmatch(r"[0-9a-f]{64}", digest):
                 raise ValueError(f"Invalid previous Skill source digest: {name}")
             history.append({name: {"version": source["version"], "packageDigest": "sha256:" + digest}})
-    return history
+    return prior_sequence, history
 
 
 def build(args: argparse.Namespace) -> None:
@@ -108,8 +108,13 @@ def build(args: argparse.Namespace) -> None:
             ["git", "show", f"{revision}:catalog/packages.json"], cwd=ROOT,
         ))) for revision in args.prior_commit
     ]
+    sequences = set()
     for path in args.prior_index:
-        prior_catalogs.extend(signed_prior_sources(path, args.key_id, args.public_trust, args.sequence))
+        sequence, sources = signed_prior_sources(path, args.key_id, args.public_trust, args.sequence)
+        sequences.add(sequence)
+        prior_catalogs.extend(sources)
+    if not args.test and args.sequence > 1 and args.sequence - 1 not in sequences:
+        raise ValueError("Include the preceding signed production catalog with --prior-index")
     names = sorted(set(args.package or inventory))
     if not names:
         raise ValueError("No approved Skills selected")
