@@ -54,7 +54,7 @@ def approved_packages() -> list[Path]:
 
 
 def main(argv: list[str]) -> int:
-    output = Path("L:/00Dev/bgxiong-00-release/release-bgxiong-content-skills")
+    output = ROOT.parent / "bgxiong-00-release" / "release-bgxiong-content-skills"
     if "--output" in argv:
         output = Path(argv[argv.index("--output") + 1])
         if not output.is_absolute():
