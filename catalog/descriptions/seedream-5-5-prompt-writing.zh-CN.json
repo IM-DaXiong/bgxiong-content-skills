@@ -2,7 +2,7 @@
   "name": "seedream-5-5-prompt-writing",
   "displayName": "优化 Seedream 5.5 生图提示词",
   "packagePath": "skills/seedream-5-5-prompt-writing",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "workflow": "clips-v1",
   "hosts": [
     "optimize-image-prompt"
@@ -31,5 +31,5 @@
     "缺少 clips-v1 或当前用途时，包可以阅读，当前执行不可用。",
     "效果没有量化承诺。"
   ],
-  "download": null
+  "download": "https://github.com/IM-DaXiong/bgxiong-content-skills/releases/download/seedream-5-5-prompt-writing-1.0.3/seedream-5-5-prompt-writing-1.0.3.zip"
 }

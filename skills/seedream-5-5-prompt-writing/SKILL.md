@@ -4,7 +4,7 @@ description: "为豆包 Seedream 5.5 优化文生图、单图编辑和多参考�
 metadata:
   bgx-max-model-requests: "3"
   bgx-workflow: clips-v1
-  version: "1.0.2"
+  version: "1.0.3"
   bgx-categories: "visual-style"
   bgx-hosts: "optimize-image-prompt"
   bgx-display-name: "优化 Seedream 5.5 生图提示词"

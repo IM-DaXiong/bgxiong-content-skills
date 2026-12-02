@@ -189,9 +189,9 @@
     },
     {
       "name": "seedream-5-5-prompt-writing",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "path": "skills/seedream-5-5-prompt-writing",
-      "packageDigest": "sha256:a52cbcfd3ee018f211235974cb3f63f10ff31cd374e835f140bc58ac82130b7a",
+      "packageDigest": "sha256:32f9aa0056936d39f594723f696338aacaf8728e1bce9b44b1654c96962e2f22",
       "hosts": [
         "optimize-image-prompt"
       ],

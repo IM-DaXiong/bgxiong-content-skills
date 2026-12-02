@@ -1,6 +1,6 @@
 # 优化 Seedream 5.5 生图提示词
 
-状态：`source-approved`。版本：`1.0.2`。工作流：`clips-v1`。包目录：`skills/seedream-5-5-prompt-writing`。
+状态：`source-approved`。版本：`1.0.3`。工作流：`clips-v1`。包目录：`skills/seedream-5-5-prompt-writing`。
 
 ## 用途
 
@@ -35,7 +35,7 @@
 
 ## 安装与启用
 
-在比格熊中使用目录或 ZIP 导入 `skills/seedream-5-5-prompt-writing`，预览后确认替换。单文件导入会丢掉 references 等附件，带布局的包不要只用单文件。
+画布的生成前优化读取已启用的官方内置方法。主程序开发版随包提供 1.0.3，在下次启动时载入。工具库手动导入的 ZIP 归为用户方法。
 
 ## 示例
 
@@ -45,6 +45,5 @@
 
 - 宿主只执行当前合同里存在的用途和 `clips-v1`。
 - 本页不保证跨模型质量、身份完全一致或固定帧数。
-- 没有公开安装包下载地址。源码页不是单包安装包。
 
-[下载 1.0.2 安装包](https://r.bgxiong.com/client/ai-story/bgxiong-content-skills/seedream-5-5-prompt-writing-1.0.2.zip)。
+[下载 1.0.3 完整方法包](https://github.com/IM-DaXiong/bgxiong-content-skills/releases/download/seedream-5-5-prompt-writing-1.0.3/seedream-5-5-prompt-writing-1.0.3.zip)。

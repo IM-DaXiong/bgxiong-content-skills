@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "profileId": "seedream-5-5-prompt-writing:v1",
+  "skillId": "seedream-5-5-prompt-writing",
+  "targets": [
+    {
+      "canonicalTargetId": "image.seedream-5-5.generate",
+      "adapterId": "local.bgx.seedream-55-image",
+      "operationId": "local.bgx.seedream-55-image/generate",
+      "modelIds": [
+        "doubao-seedream-5-5-261028"
+      ],
+      "modes": [
+        "t2i"
+      ]
+    },
+    {
+      "canonicalTargetId": "image.seedream-5-5.edit",
+      "adapterId": "local.bgx.seedream-55-image",
+      "operationId": "local.bgx.seedream-55-image/edit",
+      "modelIds": [
+        "doubao-seedream-5-5-261028"
+      ],
+      "modes": [
+        "i2i"
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "modes": [
+        "t2i",
+        "i2i"
+      ],
+      "mediaSyntax": "none",
+      "descriptionLanguages": "followInput",
+      "timeNotation": "unrestricted"
+    }
+  ],
+  "fixtures": [
+    {
+      "mode": "t2i",
+      "prompt": "雨后巷口的小书店，门楣居中写“晚风书店”。",
+      "media": {
+        "images": 0,
+        "videos": 0,
+        "audio": 0
+      },
+      "expected": "match",
+      "source": "文生图，沿用原稿语言并保留画内文字"
+    },
+    {
+      "mode": "t2i",
+      "prompt": "Blue evening light falls across the shop window.",
+      "media": {
+        "images": 0,
+        "videos": 0,
+        "audio": 0
+      },
+      "expected": "match",
+      "source": "文生图，沿用英文原稿"
+    },
+    {
+      "mode": "t2i",
+      "prompt": "书店",
+      "media": {
+        "images": 0,
+        "videos": 0,
+        "audio": 0
+      },
+      "expected": "unknown",
+      "source": "文生图，简短原稿"
+    },
+    {
+      "mode": "i2i",
+      "prompt": "只将输入图左侧台灯的灯罩改为深绿色，保留照明方向。",
+      "media": {
+        "images": 1,
+        "videos": 0,
+        "audio": 0
+      },
+      "expected": "match",
+      "source": "单图编辑，指明改动与保留项"
+    },
+    {
+      "mode": "i2i",
+      "prompt": "以图1为底图，只将人物的外套换成图2的外套。",
+      "media": {
+        "images": 2,
+        "videos": 0,
+        "audio": 0
+      },
+      "expected": "match",
+      "source": "多参考图合成，按素材顺序使用图号"
+    },
+    {
+      "mode": "i2i",
+      "prompt": "将外套替换成@图2的款式，保留人物姿态。",
+      "media": {
+        "images": 1,
+        "videos": 0,
+        "audio": 0
+      },
+      "expected": "suggest",
+      "source": "多参考图合成，只引用已提供的素材"
+    }
+  ]
+}
