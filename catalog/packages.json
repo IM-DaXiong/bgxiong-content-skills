@@ -201,9 +201,9 @@
     },
     {
       "name": "reference-led-clip-writing",
-      "version": "1.2.2",
+      "version": "1.2.3",
       "path": "skills/reference-led-clip-writing",
-      "packageDigest": "sha256:ef575c678237f4f432c95f9456afd3dfad41d821c8f63b303b2c5fa771be9952",
+      "packageDigest": "sha256:67c06517896dcb60658f9d8c79113c0f446acbea2afb797f5f36208e49901873",
       "hosts": [
         "story-chapters",
         "clip-video-draft"

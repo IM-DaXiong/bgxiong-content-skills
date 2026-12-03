@@ -2,7 +2,7 @@
   "name": "reference-led-clip-writing",
   "displayName": "短剧剧本润色与片段稿生成",
   "packagePath": "skills/reference-led-clip-writing",
-  "version": "1.2.2",
+  "version": "1.2.3",
   "workflow": "clips-v1",
   "hosts": [
     "story-chapters",
@@ -17,6 +17,7 @@
     "有参考就直接引用",
     "剧本与片段分别交稿",
     "在一段戏里转移观众的注意力",
+    "连续镜头、剪辑点与反打",
     "由模型决定是否复看"
   ],
   "intendedOutcome": [
