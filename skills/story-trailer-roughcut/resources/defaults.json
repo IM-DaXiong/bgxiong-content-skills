@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "skillId": "story-trailer-roughcut",
+  "purpose": "story-trailer-roughcut",
+  "protocol": "roughcut/v1",
+  "targetDurationSec": 30,
+  "durationToleranceSec": 3,
+  "candidatesPerNode": 3,
+  "preferredShotSec": 2.5,
+  "allowHistoricalVersions": false,
+  "music": {
+    "instrumental": true,
+    "dialogueHeadroomDb": -8,
+    "mood": "cinematic-warm"
+  },
+  "sql": {
+    "file": "resources/select-candidates.sql",
+    "maxRows": 64,
+    "timeoutMs": 1500
+  }
+}
