@@ -1,6 +1,6 @@
 # 短剧剧本润色与片段稿生成
 
-状态：`source-approved`。版本：`1.2.3`。工作流：`clips-v1`。包目录：`skills/reference-led-clip-writing`。
+状态：`source-approved`。版本：`1.2.4`。工作流：`clips-v1`。包目录：`skills/reference-led-clip-writing`。
 
 ## 用途
 
@@ -17,6 +17,7 @@
 - 有参考就直接引用
 - 剧本与片段分别交稿
 - 在一段戏里转移观众的注意力
+- 入画方向与走位
 - 连续镜头、剪辑点与反打
 - 由模型决定是否复看
 
@@ -50,4 +51,4 @@ MiniMax-M3 文本样例：1.1.0 在喜剧局部修改中只改指定一句，亲
 - 宿主只执行当前合同里存在的用途和 `clips-v1`。
 - 本页不保证跨模型质量、身份完全一致或固定帧数。
 
-[下载 1.2.3 安装包](https://r.bgxiong.com/client/ai-story/bgxiong-content-skills/reference-led-clip-writing-1.2.3.zip)。
+[下载 1.2.4 安装包](https://github.com/IM-DaXiong/bgxiong-content-skills/releases/download/reference-led-clip-writing-v1.2.4/reference-led-clip-writing-1.2.4.zip)。
