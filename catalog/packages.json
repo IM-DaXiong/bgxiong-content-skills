@@ -139,6 +139,18 @@
       "rights": "project-license"
     },
     {
+      "name": "story-trailer-roughcut",
+      "version": "0.1.0",
+      "path": "skills/story-trailer-roughcut",
+      "packageDigest": "sha256:668a539d9ba40a298ede6cf39f58c72a5d041dd34190cde6a05dd3ac36629afb",
+      "hosts": [
+        "montaduo-roughcut"
+      ],
+      "workflow": "clips-v1",
+      "distribution": "source-approved",
+      "rights": "project-license"
+    },
+    {
       "name": "wan-prompt-writing",
       "version": "1.1.2",
       "path": "skills/wan-prompt-writing",

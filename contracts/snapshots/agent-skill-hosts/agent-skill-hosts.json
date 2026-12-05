@@ -18,7 +18,8 @@
     "clip-frame-plan",
     "clip-frame-prompt",
     "batch-product-expand",
-    "batch-product-storyboard"
+    "batch-product-storyboard",
+    "montaduo-roughcut"
   ],
   "hosts": [
     "image-photography-style",
@@ -43,6 +44,7 @@
     "clip-frame-plan",
     "clip-frame-prompt",
     "batch-product-expand",
-    "batch-product-storyboard"
+    "batch-product-storyboard",
+    "montaduo-roughcut"
   ]
 }
