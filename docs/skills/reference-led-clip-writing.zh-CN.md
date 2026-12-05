@@ -51,4 +51,4 @@ MiniMax-M3 文本样例：1.1.0 在喜剧局部修改中只改指定一句，亲
 - 宿主只执行当前合同里存在的用途和 `clips-v1`。
 - 本页不保证跨模型质量、身份完全一致或固定帧数。
 
-[下载 1.2.4 安装包](https://github.com/IM-DaXiong/bgxiong-content-skills/releases/download/reference-led-clip-writing-v1.2.4/reference-led-clip-writing-1.2.4.zip)。
+[下载 1.2.4 安装包](https://r.bgxiong.com/client/ai-story/bgxiong-content-skills/reference-led-clip-writing-1.2.4.zip)。
