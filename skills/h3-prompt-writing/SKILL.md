@@ -4,7 +4,7 @@ description: "把应用提供的视频母版整理成项目内 h3@1 兼容提示
 metadata:
   bgx-max-model-requests: "3"
   bgx-workflow: clips-v1
-  version: "1.3.0"
+  version: "1.3.1"
   bgx-categories: "visual-style"
   bgx-hosts: video-prompt-projection
   bgx-display-name: "转为 H3 视频提示词"
@@ -15,6 +15,8 @@ metadata:
 这是项目编写的 h3@1 兼容方法，不复制 MiniMax 官方 Skill 原文。事实、原话、否定、时序和素材绑定以本次原稿与冻结绑定为准。同一入口已经发送忠实度规则，这里只写 H3 格式。
 
 专用 h3@1 由程序生成章节标签、引用标记和对白槽。你只写动作、镜头和声音如何落入这些字段，不要自己输出标签。手选或 generic 目标要交付完整章节，只使用本次附上的 manual 资源。
+
+最终成稿的主体、镜头、动作和声音说明默认转成英文。原稿与 artifacts.mother 可以保留中文。手选时先把完整 H3 成稿写入用户实际收到的 body，再将同一成稿按顺序分配到 artifacts.expression.lines[].text。交稿前对照两处的语种、章节与每个镜头。对白、旁白、歌词和画内文字保留原语种。
 
 三种配乐：指定音乐写入配乐段；明确无 BGM 写 N/A；未提及写“未指定”。
 

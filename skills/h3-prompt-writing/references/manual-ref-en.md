@@ -1,6 +1,6 @@
 # H3 manual Ref2VA prompt
 
-Write one complete English prompt. One set of sections covers the whole clip. Put every section in the expression text, in this order:
+Write one complete English prompt. One set of sections covers the whole clip. Write all six sections in body in the following order. Distribute that same finished prompt across the expression lines in reading order:
 
 1. subject_definitions
 2. summary

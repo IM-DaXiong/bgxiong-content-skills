@@ -1,6 +1,6 @@
 # H3 manual base prompt
 
-Write one complete English prompt for T2VA, I2VA, FL2VA or L2VA. The outer JSON stays the host contract. Put the whole prompt in the expression text. Do not return a summary line plus a separate full body.
+Write one complete English prompt for T2VA, I2VA, FL2VA or L2VA. The outer JSON stays the host contract. Write all three sections in body. Distribute that same finished prompt across the expression lines in reading order.
 
 Section order:
 
