@@ -108,4 +108,6 @@ overall_soundscape: Unspecified.
 non_diegetic_music: Unspecified.
 ```
 
+Check the assembled expression against the finished body. Preserve all six sections, every numbered shot, its supplied cut time and the bound references. For example, a camera cut at 5.4 seconds opens [Shot 2] At 00:05.400, while a zoom roughly 0.6 seconds later stays in the same shot.
+
 For this example the entire result can be a single lines.text value with quoteIds empty. With several lines, the keys still appear once across the assembled clip. Use the actual shotId, factIds and referenceUseIds from the request. Preserve the utterance inline at its original point of speech.
