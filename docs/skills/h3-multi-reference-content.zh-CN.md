@@ -1,6 +1,6 @@
 # 整理 H3 多素材视频稿
 
-状态：`source-approved`。版本：`1.0.4`。工作流：`clips-v1`。包目录：`skills/h3-multi-reference-content`。
+状态：`source-approved`。版本：`1.0.5`。工作流：`clips-v1`。包目录：`skills/h3-multi-reference-content`。
 
 ## 用途
 
@@ -45,3 +45,4 @@
 - 没有公开安装包下载地址。源码页不是单包安装包。
 
 [下载 1.0.4 安装包](https://r.bgxiong.com/client/ai-story/bgxiong-content-skills/h3-multi-reference-content-1.0.4.zip)。
+- 当前源码版本尚未发布安装包。

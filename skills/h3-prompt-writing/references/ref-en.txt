@@ -1,113 +1,11 @@
-# Project-authored h3@1 full-reference compatibility guide
+# H3 Ref2VA reference lines
 
-Read this file only for Ref2VA. The base rules in `base-en.txt` still apply. This file defines the six-section layout used by this application's projector and is not copied from a vendor Skill.
+Use this only for Ref2VA, together with the shot guide. The compiler still emits the six labels.
 
-## Field order
+State each subject once: the subject, the frozen scope and the real picture ordinal. A full costume list taken from one portrait becomes "overall look from <Picture N>". A face-only binding stays "facial features from <Picture N>". Later shots use the subject label and the action. Do not re-list face, cloth or set dressing. Keep an explicit size, placement, override or prohibition at the first event it governs.
 
-For the dedicated h3@1 compiler, the application emits these labels. For a manually selected method with profileId=generic, write these sections and labels inside lines.text in this order; keep the outer JSON contract unchanged:
+The summary states the events and starts with the real task prefix, such as [reference generation]. retention_analysis is one line per subject, e.g. "<Subject 1> — fully_preserved". Picture markers: fully_preserved, partially_preserved, attribute_transfer, weak_reference. Audio markers: fully_copy, partially_copy, reference, weak_reference. Use a marker only inside the frozen role. Do not infer soundtrack copy from the mere presence of audio.
 
-1. `subject_definitions`
-2. `summary`
-3. `retention_analysis`
-4. `detailed_description`
-5. `overall_soundscape`
-6. `non_diegetic_music`
+Voice-timbre reference borrows voice identity only. It does not copy words, melody or the signal. Soundtrack reuse plays that audio as the track and follows its mouth timing; do not write a second spoken line. Do not invent a speaker for vocals embedded in music unless the mother names that person. One timbre reference binds one speaker, taken from the mother or a declared identity. If the link is unstated, leave the reference unbound.
 
-The dedicated h3@1 compiler owns labels and reference tokens. In generic manual mode, write all H3 labels in text using each frozen media category and ordinal. Preserve internal IDs in referenceUseIds.
-
-## Reference discipline
-
-- Use only reference ids and purposes supplied by the frozen inventory.
-- Keep one id attached to the same subject or source throughout all six fields.
-- A reference can constrain identity, appearance, composition, motion, voice timbre, or soundtrack reuse only when that purpose is explicitly frozen.
-- Do not describe incidental details that appear in a source but are absent from the mother document.
-- Do not use a visual reference as evidence for sound, or an audio reference as evidence for appearance.
-
-## Section responsibilities
-
-`subject_definitions` identifies referenced subjects and the frozen traits that must remain consistent. State the subject, scoped use and actual picture ordinal once, e.g. “<Subject 1>: the woman; facial features from <Picture 1>.” Compress a list explicitly copied from one costume portrait (face, hair, glasses, outfit, build) to “the woman; overall look from <Picture N>”. A face-only binding stays face-only. Use similarly scoped terms for a set layout, a product appearance or an arrangement. Independent dimensions, placement and overrides still belong at their relevant event. In shots use the subject label directly with its action. Keep independent source constraints and overrides. Do not inventory the visual traits of a bound portrait, set or product.
-
-`summary` states the requested target result and the applicable reference task types. Describe the events concisely. Reference mappings belong in subject_definitions alone.
-
-`retention_analysis` uses one compact entry per subject, e.g. “<Subject 1> — fully_preserved”. The definition already supplies its picture and scope. Omit attribute lists, picture numbers and explanations here. Mention an exception only when needed to express an actual change. Use the application's frozen audio-use mapping; never infer soundtrack copying from the mere presence of audio.
-
-`detailed_description` presents the complete target timeline in playback order. For each shot, preserve composition, subject positions, actions, camera, lighting, sound events, dialogue placement, and the exact moment a reference takes effect. Numeric phase boundaries supplied by the user remain numeric phase boundaries.
-
-`overall_soundscape` and `non_diegetic_music` follow the base-mode sound rules. Referenced soundtrack material belongs only where the frozen audio purpose permits it.
-
-## Audio constraints
-
-- Voice-timbre reference guides voice identity only. It does not copy words, melody, timing, or the source signal.
-- Soundtrack-copy use preserves only the scope explicitly frozen by the application.
-- Speaker ids follow actual speaking order in the target timeline and remain stable across shots.
-- Do not invent a speaker for vocals embedded in background audio unless the mother document identifies that person as an on-screen speaker.
-
-## Speakers, pictures and voice-timbre audio
-
-These follow official full-reference §2.4 and §5.4 and are writing recommendations.
-
-- Follow the base guide's "Speakers and voiced lines".
-- On a line that carries a voiced quote of a referenced on-screen subject, list that subject's picture reference in `referenceUseIds`, so the visible speaker is tied to the words.
-- When the request offers `speakerVoiceBinding`, report in `speakerVoiceBindings` which frozen speaker each voice-timbre reference belongs to (`speakerId`, `voiceReferenceUseId`, and the optional `subjectId` of the identity lock that speaks). Use only offered ids: one reference per speaker and one speaker per reference. Take the relationship from the mother document, reference labels or declared identities; if it is not stated, leave the reference unbound instead of guessing.
-- The application writes the binding sentences itself: the `subject_definitions` mapping line and the voice-timbre clause at every voiced line of that speaker. Do not write `<Audio N>` or voice-timbre phrases in line text for this purpose.
-- Speaker IDs never appear in `retention_analysis`. `overall_soundscape` does not repeat dialogue or list the speaking order.
-
-## Writing recommendations
-
-Section layout, labels and suggested expressions are advisory. Dialogue or narration may stay inline in the complete timeline; lack of a quote slot is never permission to omit the original words. Retain source and editable new result separately, showing an unreviewed state when fidelity has not been checked.
-
-## Output checks
-
-- The dedicated compiler inserts six fields. In generic manual mode, the expression supplies their labels inside line text. A missing section is writing advice, never a rejection.
-- Every reference mentioned in prose exists in the frozen inventory.
-- Every retained property is supported by a mother fact or explicit reference purpose.
-- Dialogue, lyrics, visible text, negative constraints, and timing are unchanged.
-- No reference content leaks into an unrelated subject, medium, or section.
-
-## Clip workflow scope
-
-The mother document means the frozen input content for this projection, not a required review approval. Internal shots are cuts inside one clip, not scene or storyboard records. A clip draft follows its own supplied schema; the projector fields here do not become draft fields. Images stay ordinary assets, with start/end or identity roles supplied by explicit reference uses. Shot count, image count and duration are not fixed by this guide. Writing and fidelity reviews remain advisory; retain source and new results without automatic repair retries.
-
-
-## Official retention markers (advisory vocabulary)
-
-When the host asks for retention wording aligned with MiniMax-H3 full-reference guides, prefer these fixed English markers without inventing new contract fields:
-
-- Visible (`<Subject>` / `<Picture>` / `<Video>` structure): `fully_preserved`, `partially_preserved`, `attribute_transfer`, `weak_reference`
-- Audio (`<Audio>`): `fully_copy`, `partially_copy`, `reference`, `weak_reference`
-
-Choose a marker only inside the frozen reference role. Do not treat newly added mother-absent plot as a fidelity loss.
-
-## Output language
-
-Write section prose in English by default, including shot descriptions and sound instructions. Keep dialogue, narration, lyrics and visible scene text verbatim in their original language. Apply an explicit language request from the user when supplied. This also applies to manual generic projection.
-
-
-## Label roles for manual generic output
-
-Use <Subject N> for reusable characters, objects and environments, citing their actual source <Picture N>, <Video N> or <Audio N> in the definition. Subject numbering is independent of asset ordinals. Keep image ordinals tied to the supplied image order. A standalone Picture definition is for an actual frame or composition anchor. Define no new reference asset.
-
-Begin summary with a task prefix such as [reference generation], selected from the actual task. Give each retention entry its own line and relationship marker. Reuse the same labels where the corresponding content appears in detailed_description.
-
-Open detailed_description with one or two English sentences about the visual treatment supported by the draft, such as its light, palette, movement or editing rhythm. If the draft gives no such cues, start with the opening shot. Put [Shot 1] on a new line and describe the opening frame without a timecode. Number only actual cuts. For contiguous source ranges, render each later shot's start as “[Shot N] At MM:SS.mmm, …” and omit the bracketed ranges. State an explicit final endpoint or hold duration in the last shot's prose. Keep times of actions within their shot, approximations approximate, and explicit gaps accounted for. Leave untimed cuts untimed.
-
-
-## One finished clip in manual generic mode
-
-Each key appears once for the whole clip. Continue the same detailed_description across motion and cuts, even when JSON lines carry separate passages. This two-shot draft specifies soft window light throughout, the worker's line at the opening, a cut to the box at 1.25 seconds and a hold to the 3-second endpoint.
-
-```text
-subject_definitions: <Subject 1>, the worker, follows the workwear in <Picture 1>.
-summary: [reference generation] The worker directs a colleague to set a box down.
-retention_analysis: <Subject 1> — fully_preserved
-detailed_description:
-Soft window light fills the scene.
-[Shot 1] <Subject 1> (S1) looks up and says: <d>[Chinese] 把箱子放这里。</d>
-[Shot 2] At 00:01.250, the camera cuts to the cardboard box settling on the workbench. The shot holds until the clip ends at 3 seconds.
-overall_soundscape: Unspecified.
-non_diegetic_music: Unspecified.
-```
-
-Check the assembled expression against the finished body. Preserve all six sections, every numbered shot, its supplied cut time and the bound references. For example, a camera cut at 5.4 seconds opens [Shot 2] At 00:05.400, while a zoom roughly 0.6 seconds later stays in the same shot.
-
-For this example the entire result can be a single lines.text value with quoteIds empty. With several lines, the keys still appear once across the assembled clip. Use the actual shotId, factIds and referenceUseIds from the request. Preserve the utterance inline at its original point of speech.
+A picture is not evidence for sound, and audio is not evidence for appearance. Use only frozen ids and purposes. Subject numbers are independent of picture numbers.

@@ -2,7 +2,7 @@
   "name": "h3-multi-reference-content",
   "displayName": "整理 H3 多素材视频稿",
   "packagePath": "skills/h3-multi-reference-content",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "workflow": "clips-v1",
   "hosts": [
     "optimize-segment"

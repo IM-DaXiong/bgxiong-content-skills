@@ -1,6 +1,6 @@
 # 转为万相视频提示词
 
-状态：`source-approved`。版本：`1.1.2`。工作流：`clips-v1`。包目录：`skills/wan-prompt-writing`。
+状态：`source-approved`。版本：`1.2.0`。工作流：`clips-v1`。包目录：`skills/wan-prompt-writing`。
 
 ## 用途
 
@@ -46,3 +46,4 @@
 - 没有公开安装包下载地址。源码页不是单包安装包。
 
 [下载 1.1.2 安装包](https://r.bgxiong.com/client/ai-story/bgxiong-content-skills/wan-prompt-writing-1.1.2.zip)。
+- 当前源码版本尚未发布安装包。

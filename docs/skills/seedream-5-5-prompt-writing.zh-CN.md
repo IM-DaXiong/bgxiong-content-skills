@@ -1,6 +1,6 @@
 # 优化 Seedream 5.5 生图提示词
 
-状态：`source-approved`。版本：`1.0.3`。工作流：`clips-v1`。包目录：`skills/seedream-5-5-prompt-writing`。
+状态：`source-approved`。版本：`1.0.4`。工作流：`clips-v1`。包目录：`skills/seedream-5-5-prompt-writing`。
 
 ## 用途
 
@@ -47,3 +47,4 @@
 - 本页不保证跨模型质量、身份完全一致或固定帧数。
 
 [下载 1.0.3 完整方法包](https://github.com/IM-DaXiong/bgxiong-content-skills/releases/download/seedream-5-5-prompt-writing-1.0.3/seedream-5-5-prompt-writing-1.0.3.zip)。
+- 当前源码版本尚未发布安装包。

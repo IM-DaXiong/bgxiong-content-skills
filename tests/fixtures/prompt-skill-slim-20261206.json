@@ -1,0 +1,24 @@
+{
+  "note": "Offline selection and wording checks. Live model regeneration and frozen-reply replay are not in this file.",
+  "samples": [
+    {"id": "F-01", "profile": "h3", "mode": "text_to_video", "selection": "targetDefault", "resources": ["references/lines-en.md"], "check": "no dialogue and no reference picture"},
+    {"id": "F-02", "profile": "h3", "mode": "text_to_video", "selection": "custom", "resources": ["references/manual-base-en.md"], "check": "two speakers and cuts at 0 and 1.25 seconds"},
+    {"id": "F-03", "profile": "h3", "mode": "image_to_video", "selection": "targetDefault", "resources": ["references/lines-en.md"], "check": "first frame anchors the opening"},
+    {"id": "F-04", "profile": "h3", "mode": "first_last_frame", "selection": "targetDefault", "resources": ["references/lines-en.md"], "check": "path from first frame to last frame"},
+    {"id": "F-05", "profile": "h3", "mode": "last_frame_only", "selection": "targetDefault", "resources": ["references/lines-en.md"], "check": "ending converges on the last frame"},
+    {"id": "F-06", "profile": "h3", "mode": "reference_to_video", "selection": "targetDefault", "resources": ["references/lines-en.md", "references/ref-lines-en.md"], "check": "two subjects and one environment, no audio"},
+    {"id": "F-07", "profile": "h3", "mode": "reference_to_video", "selection": "targetDefault", "resources": ["references/lines-en.md", "references/ref-lines-en.md"], "check": "voice timbre binds one speaker"},
+    {"id": "F-08", "profile": "h3", "mode": "reference_to_video", "selection": "targetDefault", "resources": ["references/lines-en.md", "references/ref-lines-en.md"], "check": "soundtrack reuse is not a second spoken line"},
+    {"id": "F-09", "profile": "seedance", "mode": "reference_to_video", "selection": "targetDefault", "resources": ["references/mode-reference.md"], "check": "reference audio and on-screen text; text mode does not load this file"},
+    {"id": "F-10", "profile": "kling.omni", "mode": "reference_to_video", "selection": "targetDefault", "resources": ["references/omni.md"], "check": "feature reference is distinct from the video being edited"},
+    {"id": "F-11", "profile": "wan", "mode": "reference_to_video", "selection": "targetDefault", "resources": ["references/mode-reference.md"], "check": "reference audio is voice timbre only"},
+    {"id": "F-12", "profile": "h3-image", "mode": "edit", "resources": ["SKILL.md"], "check": "local recolor keeps adjacent regions and readable text in reading order"},
+    {"id": "F-13", "profile": "h3-image", "mode": "text", "resources": ["SKILL.md"], "check": "halfwidth, fullwidth and no-space sign text stay inside quotes"},
+    {"id": "F-14", "profile": "seedream", "mode": "edit", "resources": ["SKILL.md"], "check": "only the left lampshade turns green"},
+    {"id": "F-15", "profile": "qwen", "mode": "edit", "resources": ["SKILL.md"], "check": "image1 is the base and image2 supplies cloth; swapped order swaps the tags"},
+    {"id": "F-16", "profile": "h3", "mode": "text_to_video", "selection": "custom", "resources": ["references/manual-base-en.md"], "check": "走！ in two shots is two events; inline punctuation stays"},
+    {"id": "F-17", "profile": "generic", "mode": "text_to_video", "selection": "custom", "resources": ["references/manual-base-en.md"], "check": "hand-selected H3 writes complete sections, not a summary line"},
+    {"id": "F-18", "profile": "kling.classic", "mode": "text_to_video", "resources": ["references/classic.md"], "check": "2500 is guidance, 2600 and 3072 are inside the field, 3073 exceeds 3072"},
+    {"id": "F-19", "profile": "h3", "mode": "text_to_video", "resources": ["references/lines-en.md"], "check": "不要穿鞋 may be written as barefoot"}
+  ]
+}

@@ -2,7 +2,7 @@
   "name": "wan-prompt-writing",
   "displayName": "转为万相视频提示词",
   "packagePath": "skills/wan-prompt-writing",
-  "version": "1.1.2",
+  "version": "1.2.0",
   "workflow": "clips-v1",
   "hosts": [
     "video-prompt-projection"

@@ -2,7 +2,7 @@
   "name": "ltx-2-5-prompt-writing",
   "displayName": "编写 LTX-2.5 视频提示词",
   "packagePath": "skills/ltx-2-5-prompt-writing",
-  "version": "1.4.2",
+  "version": "1.4.3",
   "workflow": "clips-v1",
   "hosts": [
     "optimize-segment",
