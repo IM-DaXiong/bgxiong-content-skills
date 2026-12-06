@@ -101,9 +101,9 @@
     },
     {
       "name": "qwen-image-2-1-prompt-writing",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "path": "skills/qwen-image-2-1-prompt-writing",
-      "packageDigest": "sha256:a04794478788809371db054ec70b9a89f21bba4fa679521d743f1864e3e0c484",
+      "packageDigest": "sha256:5661d87d0c30a2ec60beccb8f15de5f574643893e706d1c2fb81acd8eba23489",
       "hosts": [
         "optimize-image-prompt",
         "clip-environment-prompt"
@@ -213,9 +213,9 @@
     },
     {
       "name": "reference-led-clip-writing",
-      "version": "1.2.4",
+      "version": "1.2.5",
       "path": "skills/reference-led-clip-writing",
-      "packageDigest": "sha256:3c201a5e7708885fdd6a4f5f269d1ed9d4593ee0026d17943f104251ff7cd5f4",
+      "packageDigest": "sha256:660c8282eb99b05b6beab6362618cedd23bb8aaf852a62ff3843472108641490",
       "hosts": [
         "story-chapters",
         "clip-video-draft"

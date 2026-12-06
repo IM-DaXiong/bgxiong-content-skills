@@ -4,7 +4,7 @@ description: "为 Qwen Image 2.1 优化文生图与参考图编辑提示词。�
 metadata:
   bgx-max-model-requests: "3"
   bgx-workflow: clips-v1
-  version: "1.2.0"
+  version: "1.2.1"
   bgx-categories: "visual-style"
   bgx-hosts: "optimize-image-prompt clip-environment-prompt"
   bgx-display-name: "优化 Qwen Image 2.1 生图提示词"
@@ -19,5 +19,7 @@ metadata:
 编辑先分清底图和属性来源。局部修改只改指定属性，并点明保留的身份、姿态、服装、背景或构图。单图称输入图，不用多图标签。多图从 1 编号，与输入顺序一致：第一张是 <image1>，第二张是 <image2>。交换输入顺序后，编号和显式绑定一起换，不能沿用旧编号。
 
 图 1 为底图、图 2 只提供衣料时，保留图 1 的人物身份、姿态和构图，只取图 2 的衣料属性。未改部分保持原样。新文字用直双引号，不误改其余文案。
+
+角色称呼或昵称含动物、神话或器物词（如“大熊”）但参考图为人类时，显式锁定人类身份与常规体征，禁止按名字字面生成动物或兽化特征。若下游静帧反复带出与剧情矛盾的场景物件或损毁状态（如已毁物件仍在原位），先核对并修正上游场景参考图版本，再重生成下游画面。
 
 依据 Qwen-Image-2.1 提交 ab96caa944157ca28a4f36b695c3047549f48f98 的文生图和编辑规则独立提炼，不复制整篇提示词。

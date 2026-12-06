@@ -1,6 +1,6 @@
 # 优化 Qwen Image 2.1 生图提示词
 
-状态：`source-approved`。版本：`1.2.0`。工作流：`clips-v1`。包目录：`skills/qwen-image-2-1-prompt-writing`。
+状态：`source-approved`。版本：`1.2.1`。工作流：`clips-v1`。包目录：`skills/qwen-image-2-1-prompt-writing`。
 
 ## 用途
 

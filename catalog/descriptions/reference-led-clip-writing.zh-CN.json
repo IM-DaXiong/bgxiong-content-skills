@@ -2,7 +2,7 @@
   "name": "reference-led-clip-writing",
   "displayName": "短剧剧本润色与片段稿生成",
   "packagePath": "skills/reference-led-clip-writing",
-  "version": "1.2.4",
+  "version": "1.2.5",
   "workflow": "clips-v1",
   "hosts": [
     "story-chapters",
@@ -35,5 +35,5 @@
     "缺少 clips-v1 或当前用途时，包可以阅读，当前执行不可用。",
     "效果没有量化承诺。"
   ],
-  "download": "https://r.bgxiong.com/client/ai-story/bgxiong-content-skills/reference-led-clip-writing-1.2.4.zip"
+  "download": "https://github.com/IM-DaXiong/bgxiong-content-skills/releases/download/reference-led-clip-writing-1.2.5/reference-led-clip-writing-1.2.5.zip"
 }
