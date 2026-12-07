@@ -249,6 +249,18 @@
       "workflow": "clips-v1",
       "distribution": "source-approved",
       "rights": "project-license"
+    },
+    {
+      "name": "flux2-prompt-writing",
+      "version": "1.0.0",
+      "path": "skills/flux2-prompt-writing",
+      "packageDigest": "sha256:pending-local",
+      "hosts": [
+        "optimize-image-prompt"
+      ],
+      "workflow": "clips-v1",
+      "distribution": "source-approved",
+      "rights": "project-license"
     }
   ]
 }

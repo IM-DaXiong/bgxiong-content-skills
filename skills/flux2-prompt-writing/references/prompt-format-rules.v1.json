@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "profileId": "flux2-prompt-writing:v1",
+  "skillId": "flux2-prompt-writing",
+  "targets": [
+    {
+      "canonicalTargetId": "image.comfy.flux2.text-to-image",
+      "adapterId": "local.independent.flux2-ordered-reference",
+      "operationId": "local.independent.flux2-ordered-reference/flux2-text-to-image",
+      "modelIds": [
+        "flux2-dev-text-to-image"
+      ],
+      "modes": [
+        "t2i"
+      ]
+    },
+    {
+      "canonicalTargetId": "image.comfy.flux2.multi-ref",
+      "adapterId": "local.independent.flux2-ordered-reference",
+      "operationId": "local.independent.flux2-ordered-reference/flux2-multi-ref",
+      "modelIds": [
+        "flux2-dev-ordered-multi-reference"
+      ],
+      "modes": [
+        "i2i"
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "modes": [
+        "t2i"
+      ],
+      "mediaSyntax": "none",
+      "descriptionLanguages": "english",
+      "timeNotation": "unrestricted"
+    },
+    {
+      "modes": [
+        "i2i"
+      ],
+      "mediaSyntax": "none",
+      "descriptionLanguages": "english",
+      "timeNotation": "unrestricted"
+    }
+  ],
+  "fixtures": [
+    {
+      "mode": "t2i",
+      "prompt": "A red bicycle leans against a brick wall at dusk.",
+      "expected": "match",
+      "source": "文生图，英文画面描述",
+      "media": {
+        "images": 0,
+        "videos": 0,
+        "audio": 0
+      }
+    },
+    {
+      "mode": "i2i",
+      "prompt": "The person from image 1 wears the jacket from image 2 in the room from image 3.",
+      "expected": "match",
+      "source": "多参考，image N 编号",
+      "media": {
+        "images": 3,
+        "videos": 0,
+        "audio": 0
+      }
+    },
+    {
+      "mode": "i2i",
+      "prompt": "改红。",
+      "expected": "unknown",
+      "source": "多参考，需写清来源与保留",
+      "media": {
+        "images": 2,
+        "videos": 0,
+        "audio": 0
+      }
+    }
+  ]
+}
