@@ -254,7 +254,7 @@
       "name": "flux2-prompt-writing",
       "version": "1.0.0",
       "path": "skills/flux2-prompt-writing",
-      "packageDigest": "sha256:pending-local",
+      "packageDigest": "sha256:a9cb36f174b42b0bfee629a06dbee3668536cd9ccdd1f652ff0e46858dd27ac6",
       "hosts": [
         "optimize-image-prompt"
       ],
