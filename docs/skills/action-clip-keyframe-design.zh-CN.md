@@ -1,6 +1,6 @@
 # 片段关键帧与生图提示词
 
-状态：`source-approved`。版本：`1.4.0`。工作流：`clips-v1`。包目录：`skills/action-clip-keyframe-design`。
+状态：`source-approved`。版本：`1.4.1`。工作流：`clips-v1`。包目录：`skills/action-clip-keyframe-design`。
 
 ## 用途
 
@@ -43,7 +43,7 @@
 - 宿主只执行当前合同里存在的用途和 `clips-v1`。
 - 本页不保证跨模型质量、身份完全一致或固定帧数。
 
-- [下载 1.4.0 安装包](https://r.bgxiong.com/client/ai-story/bgxiong-content-skills/action-clip-keyframe-design-1.4.0.zip)。
+- [下载 1.4.1 安装包](https://github.com/IM-DaXiong/bgxiong-content-skills/releases/download/action-clip-keyframe-design-1.4.1/action-clip-keyframe-design-1.4.1.zip)。
 
 ## 摄影参考
 

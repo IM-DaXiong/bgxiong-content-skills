@@ -2,7 +2,7 @@
   "name": "action-clip-keyframe-design",
   "displayName": "片段关键帧与生图提示词",
   "packagePath": "skills/action-clip-keyframe-design",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "workflow": "clips-v1",
   "hosts": [
     "clip-frame-plan",
