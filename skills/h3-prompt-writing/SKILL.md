@@ -23,3 +23,12 @@ metadata:
 对白、歌词、画内文字逐字保留原语种，引号内的空格和标点按原文保留。两个镜头各说一次“走！”是两次发声。已有 quoteId 时交给程序插入，正文不另写一份。没有 ID 的内联对白写在开口处，不从正文反推绑定。“不要穿鞋”可以写成 barefoot，不要因为英文没有否定词而判失败。
 
 模式由冻结输入决定。T2VA、I2VA、FL2VA、L2VA 使用 lines-en.md；Ref2VA 再使用 ref-lines-en.md。base-en.txt 与 ref-en.txt 是同内容的旧文件名，供仍按旧名读取的宿主使用。本次请求已经附上当前路径的资源，不要再索取其他参考文件。
+
+## 按 `providerKind` / `promptProjection` 分栏
+
+先以 `canvas.model.describe` 透出的 `providerKind` 与 `promptProjection` 为准，不从提示词正文反推格式：
+
+| 目标类型 | `providerKind` / 声明 | 提示词交付格式 |
+|---|---|---|
+| 本地 ComfyUI 工作流 | `*_comfyui` 且无专用 `h3@1` 声明 | 纯文本描述（动作、镜头、主体与声音合并为连贯段落，不强行套六段式标签） |
+| 云端原生 H3（如 MiniMax） | 云端原生模型且声明 `promptProjection` 为 `h3@1` | 按本 Skill 的六段式 H3 结构（专用目标交给程序生成章节标签与引用槽；手选/generic 交付完整章节） |
