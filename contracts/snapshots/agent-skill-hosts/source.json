@@ -8,9 +8,16 @@
   "files": [
     {
       "name": "agent-skill-hosts.json",
-      "sha256": "0048c59ac0bfc99e112e965d789b5ac90dcc7bfb14000b5854979707b9af3a80",
+      "sha256": "3eec70283127d64d729b66dad41237dc22720098a80645a0d81ede51c0ed0549",
       "sourcePath": "packages/app-contracts/v1/agent-skill-hosts.json"
     }
   ],
-  "baseCommit": "633e04d5c24b1c303eb70224150e68aa4e860556"
+  "baseCommit": "633e04d5c24b1c303eb70224150e68aa4e860556",
+  "snapshotExtensions": [
+    {
+      "host": "montaduo-roughcut",
+      "sourceCommit": "af6d85c",
+      "consumer": "MontaDuo"
+    }
+  ]
 }

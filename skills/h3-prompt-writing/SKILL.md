@@ -4,7 +4,7 @@ description: "把应用提供的视频母版整理成项目内 h3@1 兼容提示
 metadata:
   bgx-max-model-requests: "3"
   bgx-workflow: clips-v1
-  version: "1.3.2"
+  version: "1.3.3"
   bgx-categories: "visual-style"
   bgx-hosts: video-prompt-projection
   bgx-display-name: "转为 H3 视频提示词"

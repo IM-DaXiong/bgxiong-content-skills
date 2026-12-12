@@ -63,9 +63,9 @@
     },
     {
       "name": "h3-prompt-writing",
-      "version": "1.3.2",
+      "version": "1.3.3",
       "path": "skills/h3-prompt-writing",
-      "packageDigest": "sha256:2a0f3b890d7064e41350fd6cb7914d6893092e4500e98ea3ec290cca96a7c75c",
+      "packageDigest": "sha256:c1a012753cef1f982d4869bc9d25dc2cd63ec27effe238b7b8094d026a331180",
       "hosts": [
         "video-prompt-projection"
       ],
@@ -142,7 +142,7 @@
       "name": "story-trailer-roughcut",
       "version": "0.1.0",
       "path": "skills/story-trailer-roughcut",
-      "packageDigest": "sha256:668a539d9ba40a298ede6cf39f58c72a5d041dd34190cde6a05dd3ac36629afb",
+      "packageDigest": "sha256:72eb60229be2bde517741cf3ca3ecfa444940dcf821a73d68bf5f1f726ccbf5a",
       "hosts": [
         "montaduo-roughcut"
       ],
