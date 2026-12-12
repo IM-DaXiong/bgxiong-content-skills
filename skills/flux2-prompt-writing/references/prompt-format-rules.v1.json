@@ -77,6 +77,17 @@
         "videos": 0,
         "audio": 0
       }
+    },
+    {
+      "mode": "t2i",
+      "prompt": "A red bicycle leans against a brick wall at dusk. 夕阳下的红色自行车。",
+      "expected": "suggest",
+      "source": "英文画面描述中混入中文叙述",
+      "media": {
+        "images": 0,
+        "videos": 0,
+        "audio": 0
+      }
     }
   ]
 }

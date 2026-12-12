@@ -1,10 +1,10 @@
-﻿---
+---
 name: flux2-prompt-writing
 description: "为 FLUX.2 整理文生图与多参考编辑提示词。多参考按输入顺序用 image 1…image 8 指代，并写清每张图提供的元素与保留关系；文生图写连贯画面描述。供图片工作台优化提示词使用。"
 metadata:
   bgx-max-model-requests: "3"
   bgx-workflow: clips-v1
-  version: "1.0.0"
+  version: "1.0.1"
   bgx-categories: "visual-style"
   bgx-hosts: "optimize-image-prompt"
   bgx-display-name: "优化 FLUX.2 生图提示词"
