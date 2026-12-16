@@ -1,0 +1,32 @@
+{
+  "name": "happywan-prompt-writing",
+  "displayName": "转为 HappyWan 视频提示词",
+  "packagePath": "skills/happywan-prompt-writing",
+  "version": "1.0.0",
+  "workflow": "clips-v1",
+  "hosts": [
+    "video-prompt-projection"
+  ],
+  "distribution": "source-approved",
+  "scenario": "按 HappyWan 或 Prime 的生成、参考、编辑或延长方式组织提示词，保留原话、素材用途与时间顺序。",
+  "audience": "正在使用比格熊创作工作台、并选择了上述用途的作者。",
+  "painPoints": [
+    "先按任务写",
+    "多模态参考",
+    "声音和修改"
+  ],
+  "intendedOutcome": [
+    "按 HappyWan 或 Prime 的生成、参考、编辑或延长方式组织提示词，保留原话、素材用途与时间顺序。"
+  ],
+  "observedEvidence": {
+    "status": "not-run",
+    "statement": "设计用途来自该包正文。本仓库没有为这个方法附上模型实测前后对照。"
+  },
+  "exampleStatus": "pending",
+  "limits": [
+    "不新增宿主工具、权限或输出 schema。",
+    "缺少 clips-v1 或当前用途时，包可以阅读，当前执行不可用。",
+    "效果没有量化承诺。"
+  ],
+  "download": null
+}

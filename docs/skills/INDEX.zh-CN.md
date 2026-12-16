@@ -4,6 +4,9 @@
 
 ### 剧本与片段稿
 
+- [整理 HappyWan 多素材视频稿](happywan-multi-reference-content.zh-CN.md)。区分人物、动作、环境与音色。
+- [整理可灵多素材视频稿](kling-multi-reference-content.zh-CN.md)。区分关键帧、主体特征与运镜。
+
 - [短剧剧本润色与片段稿生成](reference-led-clip-writing.zh-CN.md)。润色整集剧本，或按已划分的片段写完整视频稿。
 - [优化武侠打斗片段稿](action-fight-prompt.zh-CN.md)。用于港式武侠、威亚和写意身段，保留作者指定的胜负和风格。
 - [优化写实搏击片段稿](optimize-clip-fight.zh-CN.md)。用于现代写实搏击，交代双方距离、接触反应和动作衔接。
@@ -27,6 +30,8 @@
 - [优化 Seedream 5.5 生图提示词](seedream-5-5-prompt-writing.zh-CN.md)。为 Seedream 5.5 整理文生图、图片编辑与多图合成要求。
 
 ### 视频模型格式
+
+- [转为 HappyWan 视频提示词](happywan-prompt-writing.zh-CN.md)。适用于 HappyWan 和 Prime。
 
 - [转为通用视频提示词](generic-video-prompt-writing.zh-CN.md)。让成稿适合使用通用格式的视频模型，保留时序、对白与素材。
 - [转为 H3 视频提示词](h3-prompt-writing.zh-CN.md)。把已整理的成稿转为 H3 当前模式的提示词格式。

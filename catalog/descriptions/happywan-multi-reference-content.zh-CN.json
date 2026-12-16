@@ -1,0 +1,32 @@
+{
+  "name": "happywan-multi-reference-content",
+  "displayName": "整理 HappyWan 多素材视频稿",
+  "packagePath": "skills/happywan-multi-reference-content",
+  "version": "1.0.0",
+  "workflow": "clips-v1",
+  "hosts": [
+    "optimize-segment"
+  ],
+  "distribution": "source-approved",
+  "scenario": "为 HappyWan 和 Prime 理清谁在何处做什么、镜头跟谁、谁说话，以及每份素材借用和保留的部分。",
+  "audience": "正在使用比格熊创作工作台、并选择了上述用途的作者。",
+  "painPoints": [
+    "人物、环境与参考",
+    "事件和声音",
+    "改动范围"
+  ],
+  "intendedOutcome": [
+    "为 HappyWan 和 Prime 理清谁在何处做什么、镜头跟谁、谁说话，以及每份素材借用和保留的部分。"
+  ],
+  "observedEvidence": {
+    "status": "not-run",
+    "statement": "设计用途来自该包正文。本仓库没有为这个方法附上模型实测前后对照。"
+  },
+  "exampleStatus": "pending",
+  "limits": [
+    "不新增宿主工具、权限或输出 schema。",
+    "缺少 clips-v1 或当前用途时，包可以阅读，当前执行不可用。",
+    "效果没有量化承诺。"
+  ],
+  "download": null
+}
