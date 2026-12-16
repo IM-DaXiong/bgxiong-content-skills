@@ -4,6 +4,9 @@
 
 ### 剧本与片段稿
 
+- [整理 Seedance 视频稿](seedance-multi-reference-content.zh-CN.md)。逐段核对动作、台词、时间与素材用途。
+- [整理万相视频稿](wan-multi-reference-content.zh-CN.md)。区分帧约束、音画驱动和原片修改范围。
+- [整理视频稿](video-multi-reference-content.zh-CN.md)。供没有专用内容方法的视频入口使用。
 - [整理 HappyWan 多素材视频稿](happywan-multi-reference-content.zh-CN.md)。区分人物、动作、环境与音色。
 - [整理可灵多素材视频稿](kling-multi-reference-content.zh-CN.md)。区分关键帧、主体特征与运镜。
 

@@ -297,6 +297,42 @@
       "workflow": "clips-v1",
       "distribution": "source-approved",
       "rights": "project-license"
+    },
+    {
+      "name": "video-multi-reference-content",
+      "version": "1.0.0",
+      "path": "skills/video-multi-reference-content",
+      "packageDigest": "sha256:e421a99f31f35e494a96876002b1dcb535ba73bad804584852fbff3ca9131d4e",
+      "hosts": [
+        "optimize-segment"
+      ],
+      "workflow": "clips-v1",
+      "distribution": "source-approved",
+      "rights": "project-license"
+    },
+    {
+      "name": "seedance-multi-reference-content",
+      "version": "1.0.0",
+      "path": "skills/seedance-multi-reference-content",
+      "packageDigest": "sha256:cc7eed4a4175a9687f5bbddeba65bde30810b80983719f31564f3bcfdfd5b710",
+      "hosts": [
+        "optimize-segment"
+      ],
+      "workflow": "clips-v1",
+      "distribution": "source-approved",
+      "rights": "project-license"
+    },
+    {
+      "name": "wan-multi-reference-content",
+      "version": "1.0.0",
+      "path": "skills/wan-multi-reference-content",
+      "packageDigest": "sha256:336591ae82b9e96bf323c5a0274034d26cabec3d38296f275bfb9cc3bed96de8",
+      "hosts": [
+        "optimize-segment"
+      ],
+      "workflow": "clips-v1",
+      "distribution": "source-approved",
+      "rights": "project-license"
     }
   ]
 }
