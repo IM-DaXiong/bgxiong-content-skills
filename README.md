@@ -9,7 +9,7 @@
 - **润色剧本或写片段稿**。选「短剧剧本润色与片段稿生成」，适用于文戏、武戏和混合戏。需要强化港式武侠或现代写实搏击时，可选对应专项。[剧本与片段稿](docs/skills/INDEX.zh-CN.md#剧本与片段稿)
 - **从片段稿选关键帧**。片段稿确认后，选「片段关键帧与生图提示词」，为文戏、武戏或混合戏选帧并为已选帧写生图提示词。[镜帧规划](docs/skills/INDEX.zh-CN.md#镜帧规划)
 - **制作角色或场景参考图**。按需选择多角度定妆、服装正背与细节、九种表情或场景四向参考。[角色与场景参考图](docs/skills/INDEX.zh-CN.md#角色与场景参考图)
-- **优化生图提示词**。按当前图片模型选择 H3-Image、Qwen Image 2.1 或 Seedream 5.5。[生图提示词](docs/skills/INDEX.zh-CN.md#生图提示词)
+- **优化生图提示词**。按当前图片模型选择 FLUX.2、H3-Image、Qwen Image 2.1 或 Seedream 5.5。[生图提示词](docs/skills/INDEX.zh-CN.md#生图提示词)
 - **将视频成稿转成模型提示词**。按当前视频模型选择 H3、HappyWan、Seedance、可灵、LTX-2.5、万相或通用写法。[视频模型格式](docs/skills/INDEX.zh-CN.md#视频模型格式)
 - **为商品策划短视频**。选「商品短视频策划与分镜」，用商品图和说明制作带货视频方案及逐镜头稿。[电商视频](docs/skills/INDEX.zh-CN.md#电商视频)
 

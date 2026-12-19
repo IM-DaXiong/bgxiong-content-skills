@@ -4,9 +4,6 @@
 
 ### 剧本与片段稿
 
-- [整理 Seedance 视频稿](seedance-multi-reference-content.zh-CN.md)。逐段核对动作、台词、时间与素材用途。
-- [整理万相视频稿](wan-multi-reference-content.zh-CN.md)。区分帧约束、音画驱动和原片修改范围。
-- [整理视频稿](video-multi-reference-content.zh-CN.md)。供没有专用内容方法的视频入口使用。
 - [整理 HappyWan 多素材视频稿](happywan-multi-reference-content.zh-CN.md)。区分人物、动作、环境与音色。
 - [整理可灵多素材视频稿](kling-multi-reference-content.zh-CN.md)。区分关键帧、主体特征与运镜。
 
@@ -28,6 +25,7 @@
 
 ### 生图提示词
 
+- [优化 FLUX.2 生图提示词](flux2-prompt-writing.zh-CN.md)。按顺序区分多张参考图的用途。
 - [优化 H3-Image 生图提示词](h3-image-prompt-writing.zh-CN.md)。为 H3-Image 整理文生图和参考图编辑指令。
 - [优化 Qwen Image 2.1 生图提示词](qwen-image-2-1-prompt-writing.zh-CN.md)。为 Qwen Image 2.1 整理生图与编辑指令，明确改哪里、保留哪里。
 - [优化 Seedream 5.5 生图提示词](seedream-5-5-prompt-writing.zh-CN.md)。为 Seedream 5.5 整理文生图、图片编辑与多图合成要求。
@@ -46,6 +44,13 @@
 ### 电商视频
 
 - [商品短视频策划与分镜](product-short-video.zh-CN.md)。从商品图和说明出发，做带货视频方案及逐镜头稿。
+
+## 未列入在线安装目录的源码
+
+- [整理 Seedance 视频稿](seedance-multi-reference-content.zh-CN.md)。逐段核对动作、台词、时间与素材用途。
+- [整理万相视频稿](wan-multi-reference-content.zh-CN.md)。区分帧约束、音画驱动和原片修改范围。
+- [整理视频稿](video-multi-reference-content.zh-CN.md)。供没有专用内容方法的视频入口使用。
+- [故事预告可视化粗剪](story-trailer-roughcut.zh-CN.md)。为 MontaDuo 预告或片头挑选镜头。
 
 ## 教学示例
 

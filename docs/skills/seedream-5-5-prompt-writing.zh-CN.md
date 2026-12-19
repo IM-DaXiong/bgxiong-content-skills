@@ -35,7 +35,7 @@
 
 ## 安装与启用
 
-画布的生成前优化读取已启用的官方内置方法。主程序开发版随包提供 1.0.3，在下次启动时载入。工具库手动导入的 ZIP 归为用户方法。
+画布的生成前优化读取已启用的官方内置方法。工具库手动导入的 ZIP 归为用户方法。
 
 ## 示例
 
@@ -46,5 +46,4 @@
 - 宿主只执行当前合同里存在的用途和 `clips-v1`。
 - 本页不保证跨模型质量、身份完全一致或固定帧数。
 
-[下载 1.0.3 完整方法包](https://github.com/IM-DaXiong/bgxiong-content-skills/releases/download/seedream-5-5-prompt-writing-1.0.3/seedream-5-5-prompt-writing-1.0.3.zip)。
-- 当前源码版本尚未发布安装包。
+[下载 1.0.4 安装包](https://r.bgxiong.com/client/ai-story/bgxiong-content-skills/seedream-5-5-prompt-writing-1.0.4.zip)。

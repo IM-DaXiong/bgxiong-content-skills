@@ -42,7 +42,5 @@
 
 - 宿主只执行当前合同里存在的用途和 `clips-v1`。
 - 本页不保证跨模型质量、身份完全一致或固定帧数。
-- 没有公开安装包下载地址。源码页不是单包安装包。
 
-[下载 1.0.4 安装包](https://r.bgxiong.com/client/ai-story/bgxiong-content-skills/h3-multi-reference-content-1.0.4.zip)。
-- 当前源码版本尚未发布安装包。
+[下载 1.0.5 安装包](https://r.bgxiong.com/client/ai-story/bgxiong-content-skills/h3-multi-reference-content-1.0.5.zip)。

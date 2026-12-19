@@ -1,0 +1,31 @@
+{
+  "name": "flux2-prompt-writing",
+  "displayName": "优化 FLUX.2 生图提示词",
+  "packagePath": "skills/flux2-prompt-writing",
+  "version": "1.0.1",
+  "workflow": "clips-v1",
+  "hosts": [
+    "optimize-image-prompt"
+  ],
+  "distribution": "source-approved",
+  "scenario": "为 FLUX.2 整理文生图与多参考编辑提示词。多参考按输入顺序用 image 1…image 8 指代，并写清每张图提供的元素与保留关系；文生图写连贯画面描述。供图片工作台优化提示词使用。",
+  "audience": "使用 FLUX.2 生成图片或编辑参考图的作者。",
+  "painPoints": [
+    "文生图",
+    "多参考编辑（1～8 张）"
+  ],
+  "intendedOutcome": [
+    "整理文生图或多图编辑提示词，按输入顺序标明每张参考图的用途。"
+  ],
+  "observedEvidence": {
+    "status": "not-run",
+    "statement": "设计用途来自该包正文。本仓库没有为这个方法附上模型实测前后对照。"
+  },
+  "exampleStatus": "pending",
+  "limits": [
+    "不新增宿主工具、权限或输出 schema。",
+    "缺少 clips-v1 或当前用途时，包可以阅读，当前执行不可用。",
+    "效果没有量化承诺。"
+  ],
+  "download": null
+}
