@@ -2,7 +2,7 @@
   "name": "kling-prompt-writing",
   "displayName": "转为可灵视频提示词",
   "packagePath": "skills/kling-prompt-writing",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "workflow": "clips-v1",
   "hosts": [
     "video-prompt-projection"
@@ -12,10 +12,11 @@
   "audience": "正在使用比格熊创作工作台、并选择了上述用途的作者。",
   "painPoints": [
     "动作和镜头",
-    "参考和编辑"
+    "参考和编辑",
+    "图片引用"
   ],
   "intendedOutcome": [
-    "按可灵 Classic 或 Omni 的当前模式整理动作、运镜、关键帧与声音，保留原话和明确的素材用途。"
+    "把片段意图写成目标视频模型可阅读的提示词投影，不提交生成任务。"
   ],
   "observedEvidence": {
     "status": "not-run",
