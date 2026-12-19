@@ -4,7 +4,7 @@ description: "冻结目标为 generic@1 时，将片段视频内容整理为中�
 metadata:
   bgx-max-model-requests: "3"
   bgx-workflow: clips-v1
-  version: "1.1.4"
+  version: "1.2.0"
   bgx-categories: "visual-style"
   bgx-hosts: "video-prompt-projection"
   bgx-display-name: "转为通用视频提示词"

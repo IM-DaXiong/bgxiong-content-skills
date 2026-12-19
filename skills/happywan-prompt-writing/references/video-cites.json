@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "profile": "happywan@1",
+  "templates": {
+    "image": "@图{n}",
+    "video": "@视频{n}",
+    "audio": "@音频{n}"
+  },
+  "imageIncludesFrames": false,
+  "coversContent": "happywan-multi-reference-content",
+  "coversContentDigest": "sha256:7445fc62d5e4d55149cd8abf6f8fbd15357f844fcd8a5b1408136bd05d57bc66"
+}

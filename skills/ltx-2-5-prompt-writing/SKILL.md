@@ -4,7 +4,7 @@ description: "为 LTX 的文生视频、图生视频和首尾帧视频适配连�
 metadata:
   bgx-max-model-requests: "3"
   bgx-workflow: clips-v1
-  version: "1.4.3"
+  version: "1.5.0"
   bgx-categories: "visual-style"
   bgx-hosts: optimize-segment clip-video-draft video-prompt-projection
   bgx-expansion: allow

@@ -25,3 +25,9 @@
 包摘要按应用合同 `bgx-agent-skill-digest-v1` 计算，包含包内全部普通文件。给用户看的长说明放在本仓库 `docs/skills/`，不要为了写说明去改已经发布的包字节。若说明必须放进包内，先提高 `metadata.version`，再重新计算摘要。
 
 旧格式要求 `skill.manifest.json` 和 `local.*` 标识。那是本仓库的历史材料，不是新技能的默认写法。
+
+## 视频优化单正文方法
+
+支持单正文的宿主读取同一个格式包的 `references/video-body.md` 和 `references/video-cites.json`。前者只描述目标模式的差异，后者以 `schemaVersion: 1` 关联 `profile`、按媒体类型分组的 `templates` 和首尾帧是否占图片号的 `imageIncludesFrames`。模板只使用固定文字和一个 `{n}` 序号。无标记模式保留用途，不输出厂商标签。原 SKILL.md 和旧附件保留给原合同。
+
+仅当已经覆盖对应官方内容方法，才一起写明 `coversContent` 包名与 `coversContentDigest` 整包摘要。修改内容包后需核对方法是否仍然等价。LTX 同包双用途按自身摘要识别。用户选择的独立创作方法仍单独应用。声明不改变轮数、扩写授权或资源访问权限。

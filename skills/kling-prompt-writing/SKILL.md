@@ -5,7 +5,7 @@ metadata:
   bgx-max-model-requests: "3"
   bgx-expansion: preserve
   bgx-workflow: clips-v1
-  version: "1.4.0"
+  version: "1.5.0"
   bgx-categories: "visual-style"
   bgx-display-name: "转为可灵视频提示词"
   bgx-hosts: "video-prompt-projection"

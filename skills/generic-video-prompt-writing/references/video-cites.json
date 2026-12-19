@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "profile": "generic@1",
+  "templates": {},
+  "imageIncludesFrames": false,
+  "coversContent": "video-multi-reference-content",
+  "coversContentDigest": "sha256:e421a99f31f35e494a96876002b1dcb535ba73bad804584852fbff3ca9131d4e"
+}

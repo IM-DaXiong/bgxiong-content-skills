@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "profile": "wan@1",
+  "templates": {
+    "image": "图{n}",
+    "video": "视频{n}",
+    "audio": "音频{n}"
+  },
+  "imageIncludesFrames": false,
+  "coversContent": "wan-multi-reference-content",
+  "coversContentDigest": "sha256:336591ae82b9e96bf323c5a0274034d26cabec3d38296f275bfb9cc3bed96de8"
+}

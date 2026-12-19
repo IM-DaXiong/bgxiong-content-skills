@@ -1,5 +1,7 @@
 # 转为通用视频提示词
 
+> 源码 1.2.0 增加单正文方法及引用声明，尚未发布。以下为先前发行版说明。
+
 状态：`source-approved`。版本：`1.1.4`。工作流：`clips-v1`。包目录：`skills/generic-video-prompt-writing`。
 
 ## 用途

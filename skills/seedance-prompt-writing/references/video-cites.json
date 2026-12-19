@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "profile": "seedance@1",
+  "templates": {
+    "image": "图片{n}",
+    "video": "视频{n}",
+    "audio": "音频{n}"
+  },
+  "imageIncludesFrames": false,
+  "coversContent": "seedance-multi-reference-content",
+  "coversContentDigest": "sha256:cc7eed4a4175a9687f5bbddeba65bde30810b80983719f31564f3bcfdfd5b710"
+}

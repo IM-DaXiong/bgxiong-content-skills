@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "profile": "kling@1",
+  "templates": {
+    "image": "@image_{n}"
+  },
+  "imageIncludesFrames": true,
+  "coversContent": "kling-multi-reference-content",
+  "coversContentDigest": "sha256:c9a0c407e44e41b022ea61a5c790eb93ef5c86334ec8b82344d10223a1a8251b"
+}

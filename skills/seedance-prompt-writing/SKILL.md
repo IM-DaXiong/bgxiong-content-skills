@@ -4,7 +4,7 @@ description: "把冻结的片段视频内容表达成 Seedance（2.0 系列）�
 metadata:
   bgx-max-model-requests: "3"
   bgx-workflow: clips-v1
-  version: "1.2.0"
+  version: "1.3.0"
   bgx-categories: "visual-style"
   bgx-hosts: video-prompt-projection
   bgx-display-name: "转为 Seedance 视频提示词"

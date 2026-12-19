@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "profile": "h3@1",
+  "templates": {
+    "image": "<Picture {n}>",
+    "video": "<Video {n}>",
+    "audio": "<Audio {n}>"
+  },
+  "imageIncludesFrames": false,
+  "coversContent": "h3-multi-reference-content",
+  "coversContentDigest": "sha256:6d6b0ef5f853eb0050c33deaa9b11de1ae10699bf424185f8562ed25555d0c41"
+}

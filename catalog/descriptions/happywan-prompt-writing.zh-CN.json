@@ -2,7 +2,7 @@
   "name": "happywan-prompt-writing",
   "displayName": "转为 HappyWan 视频提示词",
   "packagePath": "skills/happywan-prompt-writing",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "workflow": "clips-v1",
   "hosts": [
     "video-prompt-projection"

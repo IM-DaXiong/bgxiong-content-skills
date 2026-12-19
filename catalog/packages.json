@@ -51,9 +51,9 @@
     },
     {
       "name": "generic-video-prompt-writing",
-      "version": "1.1.4",
+      "version": "1.2.0",
       "path": "skills/generic-video-prompt-writing",
-      "packageDigest": "sha256:5a3bf9c375ac55853498a7ca2e8104e407a5d8383e38b2af2251e9b933c22eae",
+      "packageDigest": "sha256:d67180e4fd6b32d785bdf7c51274e37569c24268d9a9f932a9d28969f6da3177",
       "hosts": [
         "video-prompt-projection"
       ],
@@ -63,9 +63,9 @@
     },
     {
       "name": "h3-prompt-writing",
-      "version": "1.3.4",
+      "version": "1.4.0",
       "path": "skills/h3-prompt-writing",
-      "packageDigest": "sha256:735308e91e7738bf0886261c84b72a7953322bb127ee7b094ba750f7530179d2",
+      "packageDigest": "sha256:e42b4010973064c2a5048bad297c900d52bbc614139fde60d175a389873f3845",
       "hosts": [
         "video-prompt-projection"
       ],
@@ -75,9 +75,9 @@
     },
     {
       "name": "kling-prompt-writing",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "path": "skills/kling-prompt-writing",
-      "packageDigest": "sha256:ee717482842d977b1e5a8d470fc969e9d3e65f9446c79be9358591373899a1c0",
+      "packageDigest": "sha256:1c8ff01226537902216cac008af675fd1df60ece42474b540c247719a8bc3244",
       "hosts": [
         "video-prompt-projection"
       ],
@@ -87,9 +87,9 @@
     },
     {
       "name": "ltx-2-5-prompt-writing",
-      "version": "1.4.3",
+      "version": "1.5.0",
       "path": "skills/ltx-2-5-prompt-writing",
-      "packageDigest": "sha256:57850bc1b2a1a9d24781fac71ccc1e0f3cb1d1ff40548387eb495722a152186f",
+      "packageDigest": "sha256:85d9249f768ccfe5421b2745b0dc6dec4c13052aeed3b6a7c0195985988bc9cb",
       "hosts": [
         "optimize-segment",
         "clip-video-draft",
@@ -128,9 +128,9 @@
     },
     {
       "name": "seedance-prompt-writing",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "path": "skills/seedance-prompt-writing",
-      "packageDigest": "sha256:093aebc3fe08e184fbad1474e79be21567c4b4ba260079aeec24f01b08236aa3",
+      "packageDigest": "sha256:6224ebe157412b8de58abfae9d2fa515ff1b91bceedae937bbdace8194e50d68",
       "hosts": [
         "video-prompt-projection"
       ],
@@ -152,9 +152,9 @@
     },
     {
       "name": "wan-prompt-writing",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "path": "skills/wan-prompt-writing",
-      "packageDigest": "sha256:595f2d771dc8066f9df85ab199b1b6915dd237b758eaf3396fe34165590acffa",
+      "packageDigest": "sha256:18da12c3b9b9bc3493dd50314803a7cc7b62a9c06ee354ae01a03faffaf3bce0",
       "hosts": [
         "video-prompt-projection"
       ],
@@ -288,9 +288,9 @@
     },
     {
       "name": "happywan-prompt-writing",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "path": "skills/happywan-prompt-writing",
-      "packageDigest": "sha256:3b634ee98bf215120932cae549de8f4aeb0b3b8fcbfc32ba78dbf9da1c34e0c3",
+      "packageDigest": "sha256:8e992c16b300de345ba26ea786a1b0e8d4d8ee607b974fd2019393e2953baaeb",
       "hosts": [
         "video-prompt-projection"
       ],

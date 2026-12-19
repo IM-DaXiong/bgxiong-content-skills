@@ -30,17 +30,6 @@
 - [优化 Qwen Image 2.1 生图提示词](qwen-image-2-1-prompt-writing.zh-CN.md)。为 Qwen Image 2.1 整理生图与编辑指令，明确改哪里、保留哪里。
 - [优化 Seedream 5.5 生图提示词](seedream-5-5-prompt-writing.zh-CN.md)。为 Seedream 5.5 整理文生图、图片编辑与多图合成要求。
 
-### 视频模型格式
-
-- [转为 HappyWan 视频提示词](happywan-prompt-writing.zh-CN.md)。适用于 HappyWan 和 Prime。
-
-- [转为通用视频提示词](generic-video-prompt-writing.zh-CN.md)。让成稿适合使用通用格式的视频模型，保留时序、对白与素材。
-- [转为 H3 视频提示词](h3-prompt-writing.zh-CN.md)。把已整理的成稿转为 H3 当前模式的提示词格式。
-- [转为 Seedance 视频提示词](seedance-prompt-writing.zh-CN.md)。按 Seedance 模式整理镜头和参考素材表达。
-- [转为可灵视频提示词](kling-prompt-writing.zh-CN.md)。按所选可灵 Classic 或 Omni 模式整理成稿。
-- [编写 LTX-2.5 视频提示词](ltx-2-5-prompt-writing.zh-CN.md)。支持直接写稿、改稿和格式适配，并分开交付正、负提示词。
-- [转为万相视频提示词](wan-prompt-writing.zh-CN.md)。依实际绑定的万相模型与输入模式整理成稿。
-
 ### 电商视频
 
 - [商品短视频策划与分镜](product-short-video.zh-CN.md)。从商品图和说明出发，做带货视频方案及逐镜头稿。
@@ -51,6 +40,17 @@
 - [整理万相视频稿](wan-multi-reference-content.zh-CN.md)。区分帧约束、音画驱动和原片修改范围。
 - [整理视频稿](video-multi-reference-content.zh-CN.md)。供没有专用内容方法的视频入口使用。
 - [故事预告可视化粗剪](story-trailer-roughcut.zh-CN.md)。为 MontaDuo 预告或片头挑选镜头。
+
+### 视频模型格式
+
+- [转为 HappyWan 视频提示词](happywan-prompt-writing.zh-CN.md)。适用于 HappyWan 和 Prime。
+
+- [转为通用视频提示词](generic-video-prompt-writing.zh-CN.md)。让成稿适合使用通用格式的视频模型，保留时序、对白与素材。
+- [转为 H3 视频提示词](h3-prompt-writing.zh-CN.md)。把已整理的成稿转为 H3 当前模式的提示词格式。
+- [转为 Seedance 视频提示词](seedance-prompt-writing.zh-CN.md)。按 Seedance 模式整理镜头和参考素材表达。
+- [转为可灵视频提示词](kling-prompt-writing.zh-CN.md)。按所选可灵 Classic 或 Omni 模式整理成稿。
+- [编写 LTX-2.5 视频提示词](ltx-2-5-prompt-writing.zh-CN.md)。支持直接写稿、改稿和格式适配，并分开交付正、负提示词。
+- [转为万相视频提示词](wan-prompt-writing.zh-CN.md)。依实际绑定的万相模型与输入模式整理成稿。
 
 ## 教学示例
 
