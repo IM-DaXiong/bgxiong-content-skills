@@ -32,6 +32,8 @@
 
 ## 安装与启用
 
+[下载 1.0.0 ZIP](https://r.bgxiong.com/client/ai-story/bgxiong-content-skills/wan-multi-reference-content-1.0.0.zip)
+
 在比格熊中使用目录或 ZIP 导入 `skills/wan-multi-reference-content`，预览后确认替换。单文件导入会丢掉 references 等附件，带布局的包不要只用单文件。
 
 ## 示例
@@ -42,4 +44,3 @@
 
 - 宿主只执行当前合同里存在的用途和 `clips-v1`。
 - 本页不保证跨模型质量、身份完全一致或固定帧数。
-- 没有公开安装包下载地址。源码页不是单包安装包。
