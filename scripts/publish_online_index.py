@@ -101,6 +101,13 @@ def signed_prior_sources(path: Path, key_id: str, public_trust: str, sequence: i
     return prior_sequence, history
 
 
+def host_range(row: dict, default: str) -> str:
+    # Earlier desktop releases discard this host at import and cannot invoke it.
+    if "montaduo-roughcut" in row["hosts"]:
+        return default + ", >=0.6.1222"
+    return default
+
+
 def build(args: argparse.Namespace) -> None:
     inventory = source_rows(json.loads((ROOT / "catalog/packages.json").read_bytes()))
     prior_catalogs = [
@@ -150,7 +157,7 @@ def build(args: argparse.Namespace) -> None:
             raise ValueError(f"Built ZIP differs from the approved source: {name}")
         packages.append({
             "packageId": name, "version": row["version"], "displayName": meta.get("bgx-display-name", name),
-            "newInstall": True, "hostVersionRange": args.host_version_range,
+            "newInstall": True, "hostVersionRange": host_range(row, args.host_version_range),
             "upgradeFrom": older_sources(row, prior_catalogs),
             "file": filename, "bytes": package["size"], "sha256": package["sha256"],
             "sourceSha256": row["packageDigest"][7:],

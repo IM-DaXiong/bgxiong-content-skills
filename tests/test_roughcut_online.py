@@ -1,0 +1,17 @@
+import json
+from pathlib import Path
+import sys
+import unittest
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+from publish_online_index import host_range
+
+
+class RoughcutReleaseTests(unittest.TestCase):
+    def test_only_roughcut_needs_the_new_desktop(self):
+        baseline = ">=0.6.1123, <0.7.0"
+        packages = json.loads((ROOT / "catalog/packages.json").read_bytes())["packages"]
+        changed = {row["name"]: host_range(row, baseline) for row in packages
+                   if host_range(row, baseline) != baseline}
+        self.assertEqual(changed, {"story-trailer-roughcut": baseline + ", >=0.6.1222"})
