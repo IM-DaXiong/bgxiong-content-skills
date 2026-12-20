@@ -34,13 +34,6 @@
 
 - [商品短视频策划与分镜](product-short-video.zh-CN.md)。从商品图和说明出发，做带货视频方案及逐镜头稿。
 
-## 未列入在线安装目录的源码
-
-- [整理 Seedance 视频稿](seedance-multi-reference-content.zh-CN.md)。逐段核对动作、台词、时间与素材用途。
-- [整理万相视频稿](wan-multi-reference-content.zh-CN.md)。区分帧约束、音画驱动和原片修改范围。
-- [整理视频稿](video-multi-reference-content.zh-CN.md)。供没有专用内容方法的视频入口使用。
-- [故事预告可视化粗剪](story-trailer-roughcut.zh-CN.md)。为 MontaDuo 预告或片头挑选镜头。
-
 ### 视频模型格式
 
 - [转为 HappyWan 视频提示词](happywan-prompt-writing.zh-CN.md)。适用于 HappyWan 和 Prime。
@@ -51,6 +44,13 @@
 - [转为可灵视频提示词](kling-prompt-writing.zh-CN.md)。按所选可灵 Classic 或 Omni 模式整理成稿。
 - [编写 LTX-2.5 视频提示词](ltx-2-5-prompt-writing.zh-CN.md)。支持直接写稿、改稿和格式适配，并分开交付正、负提示词。
 - [转为万相视频提示词](wan-prompt-writing.zh-CN.md)。依实际绑定的万相模型与输入模式整理成稿。
+
+## 未列入在线安装目录的源码
+
+- [整理 Seedance 视频稿](seedance-multi-reference-content.zh-CN.md)。逐段核对动作、台词、时间与素材用途。
+- [整理万相视频稿](wan-multi-reference-content.zh-CN.md)。区分帧约束、音画驱动和原片修改范围。
+- [整理视频稿](video-multi-reference-content.zh-CN.md)。供没有专用内容方法的视频入口使用。
+- [故事预告可视化粗剪](story-trailer-roughcut.zh-CN.md)。为 MontaDuo 预告或片头挑选镜头。
 
 ## 教学示例
 

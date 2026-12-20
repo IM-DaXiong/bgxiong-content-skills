@@ -1,8 +1,8 @@
 # 编写 LTX-2.5 视频提示词
 
-> 源码 1.5.0 增加单正文方法及引用声明，尚未发布。以下为先前发行版说明。
+> 本版增加单正文方法及素材引用声明。支持该规则的客户端可在同一次优化中整理内容并匹配目标格式。
 
-状态：`source-approved`。版本：`1.4.3`。工作流：`clips-v1`。包目录：`skills/ltx-2-5-prompt-writing`。
+状态：`source-approved`。版本：`1.5.0`。工作流：`clips-v1`。包目录：`skills/ltx-2-5-prompt-writing`。
 
 ## 用途
 
@@ -52,4 +52,4 @@
 - 宿主只执行当前合同里存在的用途和 `clips-v1`。
 - 本页不保证跨模型质量、身份完全一致或固定帧数。
 
-[下载 1.4.3 安装包](https://r.bgxiong.com/client/ai-story/bgxiong-content-skills/ltx-2-5-prompt-writing-1.4.3.zip)。
+[下载 1.5.0 安装包](https://r.bgxiong.com/client/ai-story/bgxiong-content-skills/ltx-2-5-prompt-writing-1.5.0.zip)。
