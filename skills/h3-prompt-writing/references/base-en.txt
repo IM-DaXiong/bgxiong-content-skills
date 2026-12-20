@@ -10,9 +10,9 @@ Describe a camera move only when the mother has one: type, direction, speed, amp
 
 ## Voices and sound
 
-Place the speaker, delivery and exact words with the speaking action. Ordinary drafts keep the words inline and leave quoteIds empty. When the compiler already holds a quoteId, do not write that occurrence again. The same sentence in two shots is two events. Do not dedupe or rewrite it.
+Every audible spoken, sung or read-out line is inline: speaker says: <d>[Language] exact words</d>, on or off screen. A telephone voice, radio or narrator is dialogue too. With no subject label, describe the source (an unseen man over the telephone says: <d>[Chinese] words</d>); never invent an id or drop the tag. <d> is inline text, not a field label. Ordinary drafts keep the words inline and leave quoteIds empty. When the compiler already holds a quoteId, do not write that occurrence again. The same sentence in two shots is two events. Do not dedupe or rewrite it.
 
-overall_soundscape holds ambient sound, physical action sound and non-verbal human sound. It does not repeat dialogue, lyrics or audience-only music. non_diegetic_music holds music the characters cannot hear: the specified music, N/A when the mother says there is none, or unspecified when music is not mentioned. Put diegetic sound on the event that produces it.
+overall_soundscape holds ambient sound, physical action sound and non-verbal human sound. It does not repeat dialogue, lyrics or audience-only music. non_diegetic_music holds music the characters cannot hear: the specified music, N/A when the mother says there is none, or unspecified when music is not mentioned. Put diegetic sound on the event that produces it. List every stated non-speech sound; use a placeholder only when none is stated.
 
 ## Frames
 
@@ -20,4 +20,4 @@ I2VA: the first picture anchors the opening. FL2VA: the first and last pictures 
 
 ## Checks
 
-Every mother fact appears once in a compatible field. Add no speaker, time or reference. Keep dialogue, lyrics, on-screen text and negation verbatim. Section prose is English unless the user asks for another language.
+Every mother fact appears once in a compatible field. Add no time or reference. Keep dialogue, lyrics, on-screen text and negation verbatim. Section prose is English unless the user asks for another language.

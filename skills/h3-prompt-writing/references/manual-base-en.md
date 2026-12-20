@@ -14,8 +14,8 @@ Soft window light fills the scene.
 [Shot 1] The worker looks up.
 [Shot 2] At 00:01.250, the camera cuts to the box settling on the workbench. The shot holds until the clip ends at 3 seconds.
 
-Write inline speech with the action, for example: The worker looks up (S1) and says: <d>[Chinese] 把箱子放这里。</d> Keep quoteIds empty unless the host already supplied a structured quote. Keep original wording and punctuation. Two shots that each say 走！ are two events.
+Write inline speech with the action, for example: The worker looks up (S1) and says: <d>[Chinese] 把箱子放这里。</d> Every audible spoken line gets <d>[Language] words</d>, on or off screen. A telephone voice, radio or narrator is dialogue too: An unseen man over the telephone says: <d>[Chinese] 原话</d>. Without a subject label, describe the source; never invent an id and never drop the tag. Keep quoteIds empty unless the host already supplied a structured quote. Keep original wording and punctuation. Two shots that each say 走！ are two events.
 
-overall_soundscape is ambient, action and non-verbal sound, not dialogue. non_diegetic_music is the specified music, N/A, or 未指定. I2VA starts from the first frame. FL2VA travels from the first frame to the last. L2VA converges on the last frame. Do not invent frame detail the mother did not state. Cite <Picture N>, <Video N> or <Audio N> with the frozen ordinal of that media kind.
+overall_soundscape is ambient, action and non-verbal sound, not dialogue. List every stated non-speech sound; do not use a generic placeholder when the mother states sounds. non_diegetic_music is the specified music, N/A, or 未指定. I2VA starts from the first frame. FL2VA travels from the first frame to the last. L2VA converges on the last frame. Do not invent frame detail the mother did not state. Cite <Picture N>, <Video N> or <Audio N> with the frozen ordinal of that media kind.
 
 Add no person, action, prop, shot or sound. Section prose is English. Dialogue, lyrics and on-screen text stay in their original language.
