@@ -14,3 +14,9 @@ CDN项目平级目录只放该远端前缀的载荷，拖**其中内容**；本�
 若入口有输出参数，显式传对应目标；否则构建成功并完成现行验收后，用主仓`scripts/stage-delivery-output.py --source <完整已验成品> --relative <上表相对路径> --check`核对，再去掉--check归集。主仓不在本机时按相同规则人工白名单复制并核每文件摘要，不因此要求外部SDK用户安装主程序。自动归集入口与显式stage边界见权威合同；本次包含已确认交付成品迁移，但没有构建、打包、签名、上传或部署。源码内部工作目录/运行安装档案不因归集要求迁移。
 
 完成前回报真实归集路径、版本/源码/平台、文件闭包与摘要、实际验证层及NOT_RUN；空目录/复制成功不能代替发布/真实运行验收。待签名、缺包、未归集或依赖原checkout的启动器均标待交付。
+
+## GitHub Releases 同步 zip（2026-12-23，长期有效）
+
+创作 Skill 更新并形成正式版本后，必须把该版本 zip 同步到 GitHub Releases：`https://github.com/IM-DaXiong/bgxiong-content-skills/releases`。这与归集到 `../bgxiong-00-release`、发布正式 CDN 是并列步骤，不能只推源码或只更新 CDN。
+
+每个正式版本单独一个 Release，标签和附件名使用 `<skill-id>-<version>`。附件取已经校验的当前版本 zip，并与正式 CDN 同版本包核对 SHA-256。同版本已存在且摘要一致时不覆盖；旧版本 zip 不得作为当前版本上传。发布后回读 GitHub 附件，确认文件名、版本和摘要。
