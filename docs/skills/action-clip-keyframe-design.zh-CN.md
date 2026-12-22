@@ -1,10 +1,10 @@
 # 片段关键帧与生图提示词
 
-状态：`source-approved`。版本：`1.5.0`。工作流：`clips-v1`。包目录：`skills/action-clip-keyframe-design`。
+状态：`source-approved`。版本：`1.6.0`。工作流：`clips-v1`。包目录：`skills/action-clip-keyframe-design`。
 
 ## 用途
 
-从确认后的片段稿选择关键帧，为已选帧写生图提示词。按当前一拍的叙事重点处理对白、反应、走位和动作，沿用真实参考和已确认的镜头。
+从确认后的片段稿选关键帧并写生图提示词。顶部极简列出场景、主角与道具，按宿主阶段分离规划与写词，对齐参考选图与引用合同。
 
 ## 适用场景
 
@@ -12,10 +12,10 @@
 
 ## 优化什么
 
-- 从片段稿取一拍
-- 对白、关系与混合戏选帧
-- 让动作在静图里读得出来
-- 按已确认的构图写生图提示词
+- 多镜头定位与首尾帧取舍
+- 文戏、武戏、钩子与异变帧选择
+- 剔除声音与多步动作，只留单瞬间可见结果
+- 对齐宿主 referenceIds 与 <imageN> 合同
 
 ## 输入
 
@@ -43,7 +43,7 @@
 - 宿主只执行当前合同里存在的用途和 `clips-v1`。
 - 本页不保证跨模型质量、身份完全一致或固定帧数。
 
-[下载 1.5.0 安装包](https://r.bgxiong.com/client/ai-story/bgxiong-content-skills/action-clip-keyframe-design-1.5.0.zip)。
+[下载 1.6.0 安装包](https://r.bgxiong.com/client/ai-story/bgxiong-content-skills/action-clip-keyframe-design-1.6.0.zip)。
 
 ## 摄影参考
 

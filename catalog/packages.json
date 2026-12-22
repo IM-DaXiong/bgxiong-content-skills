@@ -226,9 +226,9 @@
     },
     {
       "name": "action-clip-keyframe-design",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "path": "skills/action-clip-keyframe-design",
-      "packageDigest": "sha256:b6e382125fa828be1a1c51bd6971bb70a1c5ab2fad2a92ab5ebfff799d73cf40",
+      "packageDigest": "sha256:be52472475d50713ff2c57db024ff814adab6cee68c091d61d9baabd07444d36",
       "hosts": [
         "clip-frame-plan",
         "clip-frame-prompt"

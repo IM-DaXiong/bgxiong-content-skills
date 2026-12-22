@@ -2,20 +2,20 @@
   "name": "action-clip-keyframe-design",
   "displayName": "片段关键帧与生图提示词",
   "packagePath": "skills/action-clip-keyframe-design",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "workflow": "clips-v1",
   "hosts": [
     "clip-frame-plan",
     "clip-frame-prompt"
   ],
   "distribution": "source-approved",
-  "scenario": "从确认后的片段稿选择关键帧，为已选帧写生图提示词。按当前一拍的叙事重点处理对白、反应、走位和动作，沿用真实参考和已确认的镜头。",
+  "scenario": "从确认后的片段稿选关键帧并写生图提示词。顶部极简列出场景、主角与道具，按宿主阶段分离规划与写词，对齐参考选图与引用合同。",
   "audience": "正在使用比格熊创作工作台、并选择了上述用途的作者。",
   "painPoints": [
-    "从片段稿取一拍",
-    "对白、关系与混合戏选帧",
-    "让动作在静图里读得出来",
-    "按已确认的构图写生图提示词"
+    "多镜头定位与首尾帧取舍",
+    "文戏、武戏、钩子与异变帧选择",
+    "剔除声音与多步动作，只留单瞬间可见结果",
+    "对齐宿主 referenceIds 与 <imageN> 合同"
   ],
   "intendedOutcome": [
     "为片段规划画面帧，不把规划本身当成已生成视频。",
