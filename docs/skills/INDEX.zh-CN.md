@@ -33,6 +33,7 @@
 - [优化 H3-Image 生图提示词](h3-image-prompt-writing.zh-CN.md)。为 H3-Image 整理文生图和参考图编辑指令。
 - [优化 Qwen Image 2.1 生图提示词](qwen-image-2-1-prompt-writing.zh-CN.md)。为 Qwen Image 2.1 整理生图与编辑指令，明确改哪里、保留哪里。
 - [优化 Seedream 5.5 生图提示词](seedream-5-5-prompt-writing.zh-CN.md)。为 Seedream 5.5 整理文生图、图片编辑与多图合成要求。
+- [真人卡通夸张表演](photoreal-slapstick-comedy.zh-CN.md)。为写实夸张喜剧写单张分镜关键帧图提示词和对应视频动态提示词，用真实电影实拍质感配合浑然一体的卡通比例变形与《功夫》式无厘头动作。
 
 ### 电商视频
 
@@ -48,10 +49,6 @@
 - [转为可灵视频提示词](kling-prompt-writing.zh-CN.md)。按所选可灵 Classic 或 Omni 模式整理成稿。
 - [编写 LTX-2.5 视频提示词](ltx-2-5-prompt-writing.zh-CN.md)。支持直接写稿、改稿和格式适配，并分开交付正、负提示词。
 - [转为万相视频提示词](wan-prompt-writing.zh-CN.md)。依实际绑定的万相模型与输入模式整理成稿。
-
-## 源码已加入、尚未发布
-
-- [真人卡通夸张表演](photoreal-slapstick-comedy.zh-CN.md)。为写实夸张喜剧写单张分镜关键帧图提示词和对应视频动态提示词，用真实电影实拍质感配合浑然一体的卡通比例变形与《功夫》式无厘头动作。
 
 ## 教学示例
 
