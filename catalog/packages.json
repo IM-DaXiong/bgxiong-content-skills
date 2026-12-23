@@ -213,9 +213,9 @@
     },
     {
       "name": "reference-led-clip-writing",
-      "version": "1.8.0",
+      "version": "1.9.0",
       "path": "skills/reference-led-clip-writing",
-      "packageDigest": "sha256:7f52f7976ecbf28e0ae2b7946bad8510a1722ca1f1ef3a43fb52e8eff548612e",
+      "packageDigest": "sha256:8abf571f637b129287f90cb09312eab7bb760e3b6d14c14993956c2212e86ea4",
       "hosts": [
         "story-chapters",
         "clip-video-draft"
@@ -226,9 +226,9 @@
     },
     {
       "name": "action-clip-keyframe-design",
-      "version": "1.9.0",
+      "version": "1.10.0",
       "path": "skills/action-clip-keyframe-design",
-      "packageDigest": "sha256:c35d1ba272965d0b7836b3d4754452ee9b75b738c1101a52c88daf415892f738",
+      "packageDigest": "sha256:e3402c4191448810ff3581839606c8f6fc97a14d97e156ab6d8e9b2219591929",
       "hosts": [
         "clip-frame-plan",
         "clip-frame-prompt"
