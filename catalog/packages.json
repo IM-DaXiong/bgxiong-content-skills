@@ -333,6 +333,21 @@
       "workflow": "clips-v1",
       "distribution": "source-approved",
       "rights": "project-license"
+    },
+    {
+      "name": "photoreal-slapstick-comedy",
+      "version": "1.0.0",
+      "path": "skills/photoreal-slapstick-comedy",
+      "packageDigest": "sha256:7126ef195774972a799a5578bd877c72eb24689a467b333a65faf059ecaf433b",
+      "hosts": [
+        "clip-frame-prompt",
+        "optimize-image-prompt",
+        "clip-video-draft",
+        "optimize-segment"
+      ],
+      "workflow": "clips-v1",
+      "distribution": "source-approved",
+      "rights": "project-license"
     }
   ]
 }

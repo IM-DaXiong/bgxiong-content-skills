@@ -9,6 +9,7 @@
 - **润色剧本或写片段稿**。选「短剧剧本润色与片段稿生成」1.6.0。它按宿主阶段分开文学稿和视频稿，顶部绑定场景、主角、道具与音色，素材引用写成 `@{ref:短号}`，并写清台词归属与画外音、双基准朝向、1 秒收尾定格和天气连续性，适用于文戏、武戏和混合戏。需要强化港式武侠或现代写实搏击时，可选对应专项。[剧本与片段稿](docs/skills/INDEX.zh-CN.md#剧本与片段稿)
 - **整理多素材视频稿**。按目标模型选择「整理 H3 多素材视频稿」「整理 Seedance 视频稿」「整理万相视频稿」「整理 HappyWan 多素材视频稿」或「整理可灵多素材视频稿」，用来核对动作、台词、时间与素材用途。没有专用内容方法时，选「整理视频稿」。[剧本与片段稿](docs/skills/INDEX.zh-CN.md#剧本与片段稿)
 - **从片段稿选关键帧**。片段稿确认后，选「片段关键帧与生图提示词」1.7.0。它按宿主阶段分开选帧和写词，顶部列出场景、主角与道具，要求挂上参考图、不走纯文生，并写清双基准朝向和光线，为文戏、武戏或混合戏的已选帧写生图提示词。[镜帧规划](docs/skills/INDEX.zh-CN.md#镜帧规划)
+- **做写实夸张喜剧画面**。选「真人卡通夸张表演」1.0.0，为夸张喜剧写单张分镜关键帧图提示词和对应视频动态提示词，保持真实电影实拍质感，同时做整脸卡通化变形、低机位超广角全身拉伸和《功夫》式前扑追逐等夸张表演。[生图提示词](docs/skills/INDEX.zh-CN.md#生图提示词)
 - **制作角色或场景参考图**。按需选择多角度定妆、服装正背与细节、九种表情或场景四向参考。[角色与场景参考图](docs/skills/INDEX.zh-CN.md#角色与场景参考图)
 - **优化生图提示词**。按当前图片模型选择 FLUX.2、H3-Image、Qwen Image 2.1 或 Seedream 5.5。[生图提示词](docs/skills/INDEX.zh-CN.md#生图提示词)
 - **将视频成稿转成模型提示词**。按当前视频模型选择 H3 1.4.2、HappyWan、Seedance、可灵、LTX-2.5、万相或通用写法。[视频模型格式](docs/skills/INDEX.zh-CN.md#视频模型格式)
@@ -46,6 +47,7 @@
 | [优化 H3-Image 生图提示词](docs/skills/h3-image-prompt-writing.zh-CN.md) | 1.1.0 |
 | [优化 Qwen Image 2.1 生图提示词](docs/skills/qwen-image-2-1-prompt-writing.zh-CN.md) | 1.2.2 |
 | [优化 Seedream 5.5 生图提示词](docs/skills/seedream-5-5-prompt-writing.zh-CN.md) | 1.0.4 |
+| [真人卡通夸张表演](docs/skills/photoreal-slapstick-comedy.zh-CN.md) | 1.0.0 |
 | [转为 H3 视频提示词](docs/skills/h3-prompt-writing.zh-CN.md) | 1.4.2 |
 | [转为 HappyWan 视频提示词](docs/skills/happywan-prompt-writing.zh-CN.md) | 1.1.0 |
 | [转为 Seedance 视频提示词](docs/skills/seedance-prompt-writing.zh-CN.md) | 1.3.0 |
