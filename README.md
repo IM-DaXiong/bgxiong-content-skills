@@ -21,14 +21,14 @@
 2. 按新名称找到所需的 Skill，选择安装。已装旧版的用户可先在「技能管理」卸载旧包，再回到「技能更新」安装。
 3. 回到对应工作台，在 Skill 选择器里选用。也可在技能详情页下载 ZIP，保留完整压缩包并在工作站导入。
 
-原「文戏片段静帧设计」和「武戏片段静帧设计」已合并进「片段关键帧与生图提示词」，当前版本 1.8.0。[合并版说明](docs/skills/action-clip-keyframe-design.zh-CN.md) · [官方在线索引](https://r.bgxiong.com/client/ai-story/bgxiong-content-skills/latest.json)
+原「文戏片段静帧设计」和「武戏片段静帧设计」已合并进「片段关键帧与生图提示词」，当前版本 1.9.0。[合并版说明](docs/skills/action-clip-keyframe-design.zh-CN.md) · [官方在线索引](https://r.bgxiong.com/client/ai-story/bgxiong-content-skills/latest.json)
 
 ## 当前正式版本
 
 | Skill | 版本 |
 | --- | --- |
-| [短剧剧本润色与片段稿生成](docs/skills/reference-led-clip-writing.zh-CN.md) | 1.7.0 |
-| [片段关键帧与生图提示词](docs/skills/action-clip-keyframe-design.zh-CN.md) | 1.8.0 |
+| [短剧剧本润色与片段稿生成](docs/skills/reference-led-clip-writing.zh-CN.md) | 1.8.0 |
+| [片段关键帧与生图提示词](docs/skills/action-clip-keyframe-design.zh-CN.md) | 1.9.0 |
 | [优化武侠打斗片段稿](docs/skills/action-fight-prompt.zh-CN.md) | 2.1.1 |
 | [优化写实搏击片段稿](docs/skills/optimize-clip-fight.zh-CN.md) | 1.1.3 |
 | [整理 H3 多素材视频稿](docs/skills/h3-multi-reference-content.zh-CN.md) | 1.0.5 |
