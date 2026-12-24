@@ -2,7 +2,7 @@
 
 - Skill 标识：`photoreal-slapstick-comedy`
 - 工作流类型：`clips-v1`
-- 版本：`1.1.0`
+- 版本：`1.1.1`
 - 分类：`visual-style`
 - 适用宿主：`clip-frame-prompt`、`optimize-image-prompt`、`clip-video-draft`、`optimize-segment`
 
@@ -14,6 +14,6 @@
 
 词典是起点，鼓励模型结合剧情改写、组合或发明新的夸张演法。视频提示词按写实起手、触发蓄力、夸张峰值、惯性回弹收尾四拍编写。
 
-1.0.0 已用同一对角色参考图生成 9 张夸张喜剧样图并经作者验收；1.1.0 新增 L1–L3 夸张刻度、单人高爆发情绪词典、参考图防原地 P 脸与配饰气浪联动规则，待实测验收。
+1.0.0 已用同一对角色参考图生成 9 张夸张喜剧样图并经作者验收；1.1.0 新增 L1–L3 夸张刻度、单人高爆发情绪词典与配饰气浪联动规则；1.1.1 明确「用户范围约束绝对优先」：若用户指定保持场景/机位/光线不变、只改人物或表情，严格不动未指定环境，仅在未锁定时启用广角扑镜与环境气浪联动。
 
-[下载 1.1.0 安装包](https://r.bgxiong.com/client/ai-story/bgxiong-content-skills/photoreal-slapstick-comedy-1.1.0.zip)。
+[下载 1.1.1 安装包](https://r.bgxiong.com/client/ai-story/bgxiong-content-skills/photoreal-slapstick-comedy-1.1.1.zip)。

@@ -336,9 +336,24 @@
     },
     {
       "name": "photoreal-slapstick-comedy",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "path": "skills/photoreal-slapstick-comedy",
-      "packageDigest": "sha256:c7e262ec12c6030b66f42d929aec7a6d9c66a8f73b0d385b45dcd81c2ac05969",
+      "packageDigest": "sha256:b29bbf025c604d869befa21fc9b3547c235aef7efa5f754a78c47d9dcaf3fb50",
+      "hosts": [
+        "clip-frame-prompt",
+        "optimize-image-prompt",
+        "clip-video-draft",
+        "optimize-segment"
+      ],
+      "workflow": "clips-v1",
+      "distribution": "source-approved",
+      "rights": "project-license"
+    },
+    {
+      "name": "handdrawn-slapstick-comedy",
+      "version": "1.0.0",
+      "path": "skills/handdrawn-slapstick-comedy",
+      "packageDigest": "sha256:2b4e6f1cc633306e07b92284701fe4f3faeddafa8354f7593161fd92627454c4",
       "hosts": [
         "clip-frame-prompt",
         "optimize-image-prompt",

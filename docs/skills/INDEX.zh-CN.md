@@ -34,6 +34,7 @@
 - [优化 Qwen Image 2.1 生图提示词](qwen-image-2-1-prompt-writing.zh-CN.md)。为 Qwen Image 2.1 整理生图与编辑指令，明确改哪里、保留哪里。
 - [优化 Seedream 5.5 生图提示词](seedream-5-5-prompt-writing.zh-CN.md)。为 Seedream 5.5 整理文生图、图片编辑与多图合成要求。
 - [真人卡通夸张表演](photoreal-slapstick-comedy.zh-CN.md)。为写实夸张喜剧写单张分镜关键帧图提示词和对应视频动态提示词，用真实电影实拍质感配合浑然一体的卡通比例变形与《功夫》式无厘头动作。
+- [手绘卡通夸张表演](handdrawn-slapstick-comedy.zh-CN.md)。为 2D 手绘闹剧卡通（黄金时代《猫和老鼠》赛璐璐质感 + 周星驰式无厘头颜艺）写单张关键帧图提示词与动画动态提示词，支持眼球弹射、巨口咆哮与橡皮管拉伸，且严格服从用户局部修改约束。
 
 ### 电商视频
 

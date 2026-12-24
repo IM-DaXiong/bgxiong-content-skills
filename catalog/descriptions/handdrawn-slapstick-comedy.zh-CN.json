@@ -1,0 +1,43 @@
+{
+  "name": "handdrawn-slapstick-comedy",
+  "displayName": "手绘卡通夸张表演",
+  "packagePath": "skills/handdrawn-slapstick-comedy",
+  "version": "1.0.0",
+  "workflow": "clips-v1",
+  "hosts": [
+    "clip-frame-prompt",
+    "optimize-image-prompt",
+    "clip-video-draft",
+    "optimize-segment"
+  ],
+  "distribution": "source-approved",
+  "scenario": "为 2D 手绘夸张卡通喜剧（黄金时代《猫和老鼠》赛璐璐质感 + 周星驰式无厘头颜艺）编写单张分镜关键帧图提示词与对应动画动态提示词。固定粗细变化的黑色墨线、赛璐璐色块和角色视觉符号锚点，按眼球弹射咆哮、巨口爆笑、下巴砸地、橡皮管拉伸等卡通物理词典选招；默认单张成图、纯净无字，不输出九宫格。",
+  "audience": "正在使用比格熊创作工作台、并选择了上述用途的作者。",
+  "painPoints": [
+    "一、先定死的画风骨架，再放开的变形",
+    "二、固定画风骨架（四层结构）",
+    "三、单人高爆发卡通颜艺词典（默认 L2–L3）",
+    "四、全身卡通物理与动作爆发词典",
+    "五、六条实测硬规则（专门针对 2D 手绘卡通防翻车）",
+    "六、表演设计步骤",
+    "七、交付格式",
+    "八、避坑与自检"
+  ],
+  "intendedOutcome": [
+    "为已规划的画面帧写提示词。",
+    "在已有图片提示词上标出可改进处并给出修订稿，保留原稿。",
+    "为单个片段写可独立提交的视频完整稿。",
+    "检查片段连续性或表演问题，并给出仍可执行的修订建议。"
+  ],
+  "observedEvidence": {
+    "status": "recorded",
+    "statement": "已基于真人自拍参考图成功生成 16:9 黄金时代 2D 赛璐璐手绘卡通咆哮样图（眼球弹射出镜框、帽子震飞抖动线、巨口卷舌与小舌头、冲击波环、飞溅汗珠水珠、吹动白窗帘及黄橙/天蓝放射速度线），无文字无水印。"
+  },
+  "exampleStatus": "recorded",
+  "limits": [
+    "不新增宿主工具、权限或输出 schema。",
+    "缺少 clips-v1 或当前用途时，包可以阅读，当前执行不可用。",
+    "效果没有量化承诺。"
+  ],
+  "download": null
+}

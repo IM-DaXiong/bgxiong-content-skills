@@ -2,7 +2,7 @@
   "name": "photoreal-slapstick-comedy",
   "displayName": "真人卡通夸张表演",
   "packagePath": "skills/photoreal-slapstick-comedy",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "workflow": "clips-v1",
   "hosts": [
     "clip-frame-prompt",
