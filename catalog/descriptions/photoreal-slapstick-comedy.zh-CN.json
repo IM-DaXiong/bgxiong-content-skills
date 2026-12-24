@@ -2,7 +2,7 @@
   "name": "photoreal-slapstick-comedy",
   "displayName": "真人卡通夸张表演",
   "packagePath": "skills/photoreal-slapstick-comedy",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "workflow": "clips-v1",
   "hosts": [
     "clip-frame-prompt",
@@ -18,7 +18,7 @@
     "二、固定画风骨架",
     "三、面部浑然一体喜剧变形词典",
     "四、全身联动拉伸与实拍动作爆发词典",
-    "五、六条实测硬规则（必须写进提示词）",
+    "五、七条实测硬规则（必须写进提示词）",
     "六、表演设计步骤",
     "七、交付格式",
     "八、避坑与自检"
