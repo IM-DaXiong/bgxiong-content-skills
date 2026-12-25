@@ -336,9 +336,9 @@
     },
     {
       "name": "photoreal-slapstick-comedy",
-      "version": "1.1.1",
+      "version": "1.2.0",
       "path": "skills/photoreal-slapstick-comedy",
-      "packageDigest": "sha256:b29bbf025c604d869befa21fc9b3547c235aef7efa5f754a78c47d9dcaf3fb50",
+      "packageDigest": "sha256:1dabe0d94fcfbbf590954d95f3ce345c7600acbe5b768ba195ecad1a127f3839",
       "hosts": [
         "clip-frame-prompt",
         "optimize-image-prompt",

@@ -48,7 +48,7 @@
 | [优化 H3-Image 生图提示词](docs/skills/h3-image-prompt-writing.zh-CN.md) | 1.1.0 |
 | [优化 Qwen Image 2.1 生图提示词](docs/skills/qwen-image-2-1-prompt-writing.zh-CN.md) | 1.2.2 |
 | [优化 Seedream 5.5 生图提示词](docs/skills/seedream-5-5-prompt-writing.zh-CN.md) | 1.0.4 |
-| [真人卡通夸张表演](docs/skills/photoreal-slapstick-comedy.zh-CN.md) | 1.1.1 |
+| [真人卡通夸张表演](docs/skills/photoreal-slapstick-comedy.zh-CN.md) | 1.2.0 |
 | [手绘卡通夸张表演](docs/skills/handdrawn-slapstick-comedy.zh-CN.md) | 1.0.0 |
 | [转为 H3 视频提示词](docs/skills/h3-prompt-writing.zh-CN.md) | 1.4.2 |
 | [转为 HappyWan 视频提示词](docs/skills/happywan-prompt-writing.zh-CN.md) | 1.1.0 |
