@@ -14,4 +14,6 @@ class RoughcutReleaseTests(unittest.TestCase):
         packages = json.loads((ROOT / "catalog/packages.json").read_bytes())["packages"]
         changed = {row["name"]: host_range(row, baseline) for row in packages
                    if host_range(row, baseline) != baseline}
-        self.assertEqual(changed, {"story-trailer-roughcut": baseline + ", >=0.6.1222"})
+        roughcut = next(row for row in packages if row["name"] == "story-trailer-roughcut")
+        self.assertEqual(roughcut["hosts"], ["manduo-roughcut"])
+        self.assertEqual(changed, {"story-trailer-roughcut": baseline + ", >=0.6.1231"})

@@ -8,4 +8,4 @@ story-trailer-roughcut 0.1.1，适用入口为 manduo-roughcut。
 
 剪辑台会新建独立工程，使用当前可用的视频素材，默认目标约 30 秒。素材不足时工程会更短。原画布保留。请在工程中检查镜头、对白和配乐。
 
-[查看 0.1.1 源文件](../../skills/story-trailer-roughcut/SKILL.md)
+[下载 0.1.1 安装包](https://r.bgxiong.com/client/ai-story/bgxiong-content-skills/story-trailer-roughcut-0.1.1.zip) · [查看 0.1.1 源文件](../../skills/story-trailer-roughcut/SKILL.md)
