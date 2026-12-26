@@ -29,7 +29,7 @@
 
 | Skill | 版本 |
 | --- | --- |
-| [短剧剧本润色与片段稿生成](docs/skills/reference-led-clip-writing.zh-CN.md) | 1.9.0 |
+| [短剧剧本润色与片段稿生成](docs/skills/reference-led-clip-writing.zh-CN.md) | 1.10.0 |
 | [片段关键帧与生图提示词](docs/skills/action-clip-keyframe-design.zh-CN.md) | 1.10.0 |
 | [优化武侠打斗片段稿](docs/skills/action-fight-prompt.zh-CN.md) | 2.1.1 |
 | [优化写实搏击片段稿](docs/skills/optimize-clip-fight.zh-CN.md) | 1.1.3 |
