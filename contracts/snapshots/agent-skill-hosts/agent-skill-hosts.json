@@ -1,5 +1,9 @@
 {
   "schemaVersion": 1,
+  "rewriteHosts": {
+    "image": ["optimize-image-prompt", "image-photography-style", "multi-view", "clip-environment-prompt", "clip-frame-plan", "clip-frame-prompt"],
+    "video": ["optimize-segment", "video-prompt-projection", "video-photography-style", "clip-video-draft"]
+  },
   "currentAuthoringHosts": [
     "image-photography-style",
     "multi-view",
@@ -19,7 +23,7 @@
     "clip-frame-prompt",
     "batch-product-expand",
     "batch-product-storyboard",
-    "montaduo-roughcut"
+    "manduo-roughcut"
   ],
   "hosts": [
     "image-photography-style",
@@ -45,6 +49,6 @@
     "clip-frame-prompt",
     "batch-product-expand",
     "batch-product-storyboard",
-    "montaduo-roughcut"
+    "manduo-roughcut"
   ]
 }

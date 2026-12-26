@@ -103,8 +103,8 @@ def signed_prior_sources(path: Path, key_id: str, public_trust: str, sequence: i
 
 def host_range(row: dict, default: str) -> str:
     # Earlier desktop releases discard this host at import and cannot invoke it.
-    if "montaduo-roughcut" in row["hosts"]:
-        return default + ", >=0.6.1222"
+    if "manduo-roughcut" in row["hosts"]:
+        return default + ", >=0.6.1231"
     return default
 
 

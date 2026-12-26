@@ -140,11 +140,11 @@
     },
     {
       "name": "story-trailer-roughcut",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "path": "skills/story-trailer-roughcut",
-      "packageDigest": "sha256:72eb60229be2bde517741cf3ca3ecfa444940dcf821a73d68bf5f1f726ccbf5a",
+      "packageDigest": "sha256:cd6aaaadf90bf8af7854271dd74b828ded88a467adb6c3ded8e75dec481a817b",
       "hosts": [
-        "montaduo-roughcut"
+        "manduo-roughcut"
       ],
       "workflow": "clips-v1",
       "distribution": "source-approved",

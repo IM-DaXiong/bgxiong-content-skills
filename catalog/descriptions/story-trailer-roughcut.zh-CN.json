@@ -2,14 +2,14 @@
   "name": "story-trailer-roughcut",
   "displayName": "故事预告可视化粗剪",
   "packagePath": "skills/story-trailer-roughcut",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "workflow": "clips-v1",
   "hosts": [
-    "montaduo-roughcut"
+    "manduo-roughcut"
   ],
   "distribution": "source-approved",
-  "scenario": "为 MontaDuo 故事预告/片头做可视化粗剪：用只读候选 SQL 从稳定素材投影里挑选镜头，按目标时长与容差排序；叙事规则与模型指令写在正文，工程写入走 MontaDuo 编辑合同。离线可用上次有效包。",
-  "audience": "需要制作故事预告或片头的 MontaDuo 作者。",
+  "scenario": "为 Manduo 故事预告/片头做可视化粗剪：用只读候选 SQL 从稳定素材投影里挑选镜头，按目标时长与容差排序；叙事规则与模型指令写在正文，工程写入走 Manduo 编辑合同。离线可用上次有效包。",
+  "audience": "需要制作故事预告或片头的 Manduo 作者。",
   "painPoints": [
     "用途",
     "包参数（见 resources/defaults.json）",
@@ -17,7 +17,7 @@
     "执行要点"
   ],
   "intendedOutcome": [
-    "为 MontaDuo 故事预告或片头挑选镜头，按目标时长给出粗剪顺序。"
+    "为 Manduo 故事预告或片头挑选镜头，按目标时长给出粗剪顺序。"
   ],
   "observedEvidence": {
     "status": "not-run",

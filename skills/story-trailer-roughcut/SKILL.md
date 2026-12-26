@@ -1,12 +1,12 @@
 ---
 name: story-trailer-roughcut
-description: "为 MontaDuo 故事预告/片头做可视化粗剪：用只读候选 SQL 从稳定素材投影里挑选镜头，按目标时长与容差排序；叙事规则与模型指令写在正文，工程写入走 MontaDuo 编辑合同。离线可用上次有效包。"
+description: "为 Manduo 故事预告/片头做可视化粗剪：用只读候选 SQL 从稳定素材投影里挑选镜头，按目标时长与容差排序；叙事规则与模型指令写在正文，工程写入走 Manduo 编辑合同。离线可用上次有效包。"
 metadata:
   bgx-max-model-requests: "8"
   bgx-workflow: clips-v1
-  version: "0.1.0"
+  version: "0.1.1"
   bgx-categories: "postproduction"
-  bgx-hosts: montaduo-roughcut
+  bgx-hosts: manduo-roughcut
   bgx-display-name: "故事预告可视化粗剪"
   bgx-purpose: "story-trailer-roughcut"
   bgx-protocol-range: "roughcut/v1"

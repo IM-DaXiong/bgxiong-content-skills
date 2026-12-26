@@ -15,7 +15,7 @@
 - **优化生图提示词**。按当前图片模型选择 FLUX.2、H3-Image、Qwen Image 2.1 或 Seedream 5.5。[生图提示词](docs/skills/INDEX.zh-CN.md#生图提示词)
 - **将视频成稿转成模型提示词**。按当前视频模型选择 H3 1.4.2、HappyWan、Seedance、可灵、LTX-2.5、万相或通用写法。[视频模型格式](docs/skills/INDEX.zh-CN.md#视频模型格式)
 - **为商品策划短视频**。选「商品短视频策划与分镜」，用商品图和说明制作带货视频方案及逐镜头稿。[电商视频](docs/skills/INDEX.zh-CN.md#电商视频)
-- **为故事预告或片头做粗剪**。选「故事预告可视化粗剪」，供 MontaDuo 按目标时长从已有素材里挑选镜头并排出粗剪顺序。[剧本与片段稿](docs/skills/INDEX.zh-CN.md#剧本与片段稿)
+- **为故事预告或片头做粗剪**。选「故事预告可视化粗剪」，供 Manduo 按目标时长从已有素材里挑选镜头并排出粗剪顺序。[剧本与片段稿](docs/skills/INDEX.zh-CN.md#剧本与片段稿)
 
 ## 在线安装
 
@@ -39,7 +39,7 @@
 | [整理视频稿](docs/skills/video-multi-reference-content.zh-CN.md) | 1.0.0 |
 | [整理 HappyWan 多素材视频稿](docs/skills/happywan-multi-reference-content.zh-CN.md) | 1.0.0 |
 | [整理可灵多素材视频稿](docs/skills/kling-multi-reference-content.zh-CN.md) | 1.0.0 |
-| [故事预告可视化粗剪](docs/skills/story-trailer-roughcut.zh-CN.md) | 0.1.0 |
+| [故事预告可视化粗剪](docs/skills/story-trailer-roughcut.zh-CN.md) | 0.1.1 |
 | [角色多角度定妆图](docs/skills/character-multi-angle-reference.zh-CN.md) | 1.1.2 |
 | [角色服装正背与细节图](docs/skills/character-costume-reference.zh-CN.md) | 1.1.2 |
 | [角色九种表情参考图](docs/skills/character-expression-nine-grid.zh-CN.md) | 1.1.2 |
