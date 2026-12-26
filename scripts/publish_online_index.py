@@ -19,6 +19,7 @@ from skill_lib import ROOT, NAME_RE, SEMVER_RE, host_tokens, load_skill, package
 from validate_skill import check_package
 
 MAX_ZIP = 256 << 20
+DEFAULT_HOST_VERSION_RANGE = ">=0.6.1123, <0.8.0"
 
 
 def canonical(data: object) -> bytes:
@@ -186,7 +187,8 @@ def main() -> None:
     cli.add_argument("--prior-commit", action="append", default=[])
     cli.add_argument("--prior-index", type=Path, action="append", default=[],
                      help="Preserve upgrade sources from an earlier index verified against production trust")
-    cli.add_argument("--host-version-range", required=True)
+    cli.add_argument("--host-version-range", default=DEFAULT_HOST_VERSION_RANGE,
+                     help="Desktop compatibility range before per-Skill minimums (default: %(default)s)")
     cli.add_argument("--test", action="store_true")
     cli.add_argument("--key-id")
     cli.add_argument("--signing-host", help="SSH user@host holding the dedicated Skill key")
