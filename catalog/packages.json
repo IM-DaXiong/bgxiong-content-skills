@@ -63,9 +63,9 @@
     },
     {
       "name": "h3-prompt-writing",
-      "version": "1.4.3",
+      "version": "1.4.4",
       "path": "skills/h3-prompt-writing",
-      "packageDigest": "sha256:d6c161ac4c3b2036cb7693d14d8193ee29ee16efa6fc56b2b9cada68c7bb8e66",
+      "packageDigest": "sha256:229fb76c50c7c5d259d02b94b3f01f82773e9e97b55ed4516441e99c68a6a026",
       "hosts": [
         "video-prompt-projection"
       ],

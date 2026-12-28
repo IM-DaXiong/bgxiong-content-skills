@@ -71,3 +71,14 @@ def test_image_packages_keep_format_rules_inside_caps():
     qwen = body(ROOT / "qwen-image-2-1-prompt-writing" / "SKILL.md")
     assert len(qwen) <= 2000
     assert "<image1>" in qwen and "<image2>" in qwen
+
+def test_h3_final_language_applies_to_body_and_expression():
+    package = ROOT / "h3-prompt-writing"
+    refs = package / "references"
+    actual = body(refs / "video-body.md")
+    for rule in ("每一段描述必须用英文", "主体定义、摘要", "逐段检查 body", "只有标题是英文、正文仍是中文时不合格", "对白、旁白、歌词和画内文字逐字保留", "<d>[Chinese] 走！</d>"):
+        assert rule in actual
+    for resource in ("manual-base-en.md", "manual-ref-en.md", "lines-en.md", "base-en.txt"):
+        text = body(refs / resource)
+        assert "every section" in text and "unless the user asks" not in text
+        assert "未指定" not in text

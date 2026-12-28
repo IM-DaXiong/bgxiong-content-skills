@@ -20,4 +20,4 @@ I2VA: the first picture anchors the opening. FL2VA: the first and last pictures 
 
 ## Checks
 
-Every mother fact appears once in a compatible field. Add no time or reference. Keep dialogue, lyrics, on-screen text and negation verbatim. Section prose is English unless the user asks for another language.
+Every mother fact appears once in a compatible field. Add no time or reference. Keep dialogue, voiceover, lyrics and visible text verbatim. Preserve negation in English. Before returning, translate any remaining Chinese prose in every section into English.
