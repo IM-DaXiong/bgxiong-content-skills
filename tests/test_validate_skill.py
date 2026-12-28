@@ -8,7 +8,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from skill_lib import package_digest
-from validate_skill import check_package
+from validate_skill import check_package, check_submission_language
 
 ROOT = Path(__file__).resolve().parents[1]
 CONTRACT = ROOT.parent / "bgxiong-ai-story" / "packages" / "app-contracts" / "v1" / "agent-skills.json"
@@ -84,3 +84,17 @@ class ValidateTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class SubmissionLanguageTests(unittest.TestCase):
+    def test_policy_contract(self):
+        root = ROOT / "skills/h3-prompt-writing/references"
+        profile = json.loads((root / "prompt-format-rules.v1.json").read_bytes())
+        data = json.loads((root / "submission-language.v1.json").read_bytes())
+        check, other = data["checks"]
+        for checks in ([], [check, other]):
+            check_submission_language(json.dumps(dict(data, checks=checks)).encode(), profile)
+        for changes in (dict(minHan=True), dict(minHan=0), dict(minHan=2**32), dict(minHanPercent=101),
+                        dict(modes=[]), dict(sections=["bad"]), dict(extra=0), dict(modes=other["modes"])):
+            with self.assertRaises(ValueError):
+                check_submission_language(json.dumps(dict(data, checks=[dict(check, **changes), other])).encode(), profile)

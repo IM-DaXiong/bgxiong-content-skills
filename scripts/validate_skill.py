@@ -36,6 +36,38 @@ class Report:
         return any(level == "error" for level, _, _ in self.findings)
 
 
+def check_submission_language(raw: bytes, profile: dict) -> None:
+    def unique(pairs):
+        if len(dict(pairs)) != len(pairs):
+            raise ValueError("duplicate key")
+        return dict(pairs)
+
+    policy = json.loads(raw.decode("utf-8"), object_pairs_hook=unique)
+    if (not isinstance(policy, dict) or set(policy) != {"schemaVersion", "profileId", "checks"}
+            or type(policy["schemaVersion"]) is not int or policy["schemaVersion"] != 1
+            or policy["profileId"] != profile["profileId"] or not isinstance(policy["checks"], list)):
+        raise ValueError("invalid language profile")
+    modes = {key: row for row in profile["modes"] for key in row["modes"]}
+    seen = set()
+    for check in policy["checks"]:
+        if not isinstance(check, dict) or set(check) != {"modes", "sections", "minHan", "minHanPercent"}:
+            raise ValueError("invalid language check")
+        for key, limit in (("minHan", 2**32 - 1), ("minHanPercent", 100)):
+            if type(check[key]) is not int or not 1 <= check[key] <= limit:
+                raise ValueError("invalid language threshold")
+        for key in ("modes", "sections"):
+            items = check[key]
+            if (not isinstance(items, list) or not items or not all(isinstance(i, str) and i.strip() for i in items)
+                    or len(set(items)) != len(items)):
+                raise ValueError("invalid language " + key)
+        for mode in check["modes"]:
+            row = modes.get(mode)
+            if (mode in seen or not row or row["descriptionLanguages"] != "english"
+                    or not set(check["sections"]).issubset(row.get("sections", []))):
+                raise ValueError("incompatible language mode")
+            seen.add(mode)
+
+
 def check_prompt_format(raw: bytes, name: str) -> None:
     def text(value: object) -> bool:
         return isinstance(value, str) and bool(value.strip())
@@ -142,6 +174,12 @@ def check_package(package: Path, profile: str) -> Report:
                             f"{package}: {mode} must list identityAnchor first",
                         )
     prompt_format_rel = "references/prompt-format-rules.v1.json"
+    language = "references/submission-language.v1.json"
+    if language in files:
+        try:
+            check_submission_language(files[language], json.loads(files[prompt_format_rel]))
+        except (KeyError, ValueError, TypeError, AttributeError) as exc:
+            report.add("error", "FORMAT_PROMPT_RULES", f"{package}: {exc}")
     if prompt_format_rel in files:
         try:
             check_prompt_format(files[prompt_format_rel], name)
