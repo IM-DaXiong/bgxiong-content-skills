@@ -1,8 +1,8 @@
 # 转为 H3 视频提示词
 
-> 本版增加单正文方法及素材引用声明。支持该规则的客户端可在同一次优化中整理内容并匹配目标格式。
+> 本版新增可选的提交语言规则。支持该规则的客户端可在提交前，按视频模式检查指定段落的汉字数量和占比。
 
-状态：`source-approved`。版本：`1.4.2`。工作流：`clips-v1`。包目录：`skills/h3-prompt-writing`。
+状态：`source-approved`。版本：`1.4.3`。工作流：`clips-v1`。包目录：`skills/h3-prompt-writing`。
 
 ## 用途
 
@@ -50,4 +50,4 @@
 - 宿主只执行当前合同里存在的用途和 `clips-v1`。
 - 本页不保证跨模型质量、身份完全一致或固定帧数。
 - 生产 CDN 提供当前版本的安装包。
-- [下载 H3 格式匹配 1.4.2 安装包](https://r.bgxiong.com/client/ai-story/bgxiong-content-skills/h3-prompt-writing-1.4.2.zip)。
+- [下载 H3 格式匹配 1.4.3 安装包](https://r.bgxiong.com/client/ai-story/bgxiong-content-skills/h3-prompt-writing-1.4.3.zip)。
