@@ -2,19 +2,20 @@
   "name": "reference-led-clip-writing",
   "displayName": "短剧剧本润色与片段稿生成",
   "packagePath": "skills/reference-led-clip-writing",
-  "version": "1.10.0",
+  "version": "1.11.0",
   "workflow": "clips-v1",
   "hosts": [
     "story-chapters",
     "clip-video-draft"
   ],
   "distribution": "source-approved",
-  "scenario": "写短剧剧本、润色对白、生成片段稿或用短句改写视频提示词。按需交代主体、场景和摄影风格，保留原话、动作衔接与素材绑定。",
+  "scenario": "写短剧剧本、润色对白、生成片段稿或用短句改写视频提示词。保留原话与素材绑定，按动作安排镜头节奏，核对多人站位、场景光线和道具尺度。",
   "audience": "正在使用比格熊创作工作台、并选择了上述用途的作者。",
   "painPoints": [
     "只改指定段落，保留角色原话、因果与伏笔",
-    "按需列主体、道具、场景、摄影风格和声音，动作按拍写短句",
-    "核对视线、轴线、道具状态、画外音和台词归属"
+    "区分五官、造型和站位参考，写清前景人数、说话者与视线去向",
+    "按动作安排运镜和停点，连看切前切后的手、物件与反应",
+    "有试片反馈时，逐版找出最早出错的一拍并检查后续衔接"
   ],
   "intendedOutcome": [
     "按用户指定范围交付完整短剧正文，保留原有体裁、因果与素材引用。",
