@@ -1,0 +1,28 @@
+{
+  "name": "video-person-edit",
+  "displayName": "视频按人精修",
+  "packagePath": "skills/video-person-edit",
+  "version": "1.0.0",
+  "workflow": "clips-v1",
+  "hosts": ["creator-video-edit"],
+  "distribution": "source-approved",
+  "scenario": "用户要在已有片段或画布视频中按位置、衣着和动作指定一个人，跟踪精修远景小脸并审片时使用。核对人物换位、遮挡和接缝，只采用有证据通过的候选。",
+  "audience": "需要在多人镜头中精修指定人物的比格熊用户。",
+  "painPoints": [
+    "人物走位、交错或被遮挡后容易跟错。",
+    "需要检查目标脸部、旁人和背景，再切换视频版本。"
+  ],
+  "intendedOutcome": [
+    "识别指定人物并核对轨迹，完成精修后对照原片与候选，审片通过且原片仍为当前版本时采用。"
+  ],
+  "observedEvidence": {
+    "status": "not-run",
+    "statement": "用途依据技能正文。实际视频前后对照样例待制作。"
+  },
+  "exampleStatus": "pending",
+  "limits": [
+    "需要支持智能体视频编辑的宿主、可用的分段人脸精修操作、有图像理解能力的智能体及相应权限。",
+    "仅增强小脸清晰度，不支持瘦脸、换人或替换动作。"
+  ],
+  "download": null
+}

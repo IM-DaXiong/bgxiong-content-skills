@@ -9,7 +9,7 @@ from publish_online_index import DEFAULT_HOST_VERSION_RANGE, host_range
 
 
 class RoughcutReleaseTests(unittest.TestCase):
-    def test_only_roughcut_needs_the_new_desktop(self):
+    def test_new_hosts_only_raise_their_own_minimum_desktop(self):
         baseline = DEFAULT_HOST_VERSION_RANGE
         self.assertEqual(baseline, ">=0.6.1123, <0.8.0")
         packages = json.loads((ROOT / "catalog/packages.json").read_bytes())["packages"]
@@ -17,4 +17,7 @@ class RoughcutReleaseTests(unittest.TestCase):
                    if host_range(row, baseline) != baseline}
         roughcut = next(row for row in packages if row["name"] == "story-trailer-roughcut")
         self.assertEqual(roughcut["hosts"], ["manduo-roughcut"])
-        self.assertEqual(changed, {"story-trailer-roughcut": baseline + ", >=0.6.1231"})
+        self.assertEqual(changed, {
+            "story-trailer-roughcut": baseline + ", >=0.6.1231",
+            "video-person-edit": baseline + ", >=0.7.105",
+        })

@@ -363,6 +363,18 @@
       "workflow": "clips-v1",
       "distribution": "source-approved",
       "rights": "project-license"
+    },
+    {
+      "name": "video-person-edit",
+      "version": "1.0.0",
+      "path": "skills/video-person-edit",
+      "packageDigest": "sha256:966ccbd755a89b068dfb2fa6ca92f84506549b2b3cca5fa1f931d324c9df0ee5",
+      "hosts": [
+        "creator-video-edit"
+      ],
+      "workflow": "clips-v1",
+      "distribution": "source-approved",
+      "rights": "project-license"
     }
   ]
 }

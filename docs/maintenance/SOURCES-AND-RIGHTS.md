@@ -7,3 +7,5 @@
 `h3-prompt-writing` 1.2.4 已按项目自编兼容方法原样收录，与其余技能沿用根 LICENSE，可修改并通过目录或 ZIP 安装。依据为主仓 `docs/dev/reports/20261009-h3-prompt-redistribution.md`（2026-10-10 修订）、`video-prompt-packages.json` 的 `project_authored` 登记及包内自编来源说明。2026-11-07 用户要求取消旧名称特判；本次不引入上游官方 Skill 原文，也不改变模型或服务自身条款。
 
 尚未逐张核对真实人物照片或第三方素材的包，不能把样例状态写成已授权公开。当前讲解页的样例状态都是待制作。
+
+`video-person-edit` 1.0.0 是项目自编的 Creator 视频按人精修和审片操作说明，沿用仓库根 LICENSE。包内只有说明与示例参数，不含视频、照片、个人特征、模型或第三方代码。

@@ -103,6 +103,9 @@ def signed_prior_sources(path: Path, key_id: str, public_trust: str, sequence: i
 
 
 def host_range(row: dict, default: str) -> str:
+    # Builds with the same desktop version can differ. The Skill also checks the live tool schemas.
+    if "creator-video-edit" in row["hosts"]:
+        return default + ", >=0.7.105"
     # Earlier desktop releases discard this host at import and cannot invoke it.
     if "manduo-roughcut" in row["hosts"]:
         return default + ", >=0.6.1231"

@@ -12,6 +12,12 @@
 
 `batch-product-expand` 对单件商品规划创意，`batch-product-storyboard` 将同一件商品的方案拆成镜头。同一 clips-v1 包可以声明两个用途，按本次阶段工作。需要含这两项用途的宿主和已启用的包。生成任务由外挂调度。
 
+## 智能体视频编辑
+
+`creator-video-edit` 供智能体查看画面、按人编辑并复审视频。通过 Creator 接口用 `skills.library.list` 查找已启用的包、用 `skills.activate` 激活。能力和执行权限来自当前连接。先通过 `capabilities.get` 核对现场工具和参数，确认 `video.edit.capabilities.list` 提供所需的操作。
+
+[视频按人精修](skills/video-person-edit.zh-CN.md) 需要真实图片附件、`media-target-range-repair-v1`、原片凭据、轨迹分段读取、非当前候选、帧对比审片和带审查凭据的选版。旧版本或同版本不同构建可能缺少其中一项。版本号只作粗筛，缺少任一项就停止自动编辑。
+
 ## 使用已声明的图视频操作
 
 从运行中应用用 `capabilities.get` 的 `schemaToolIds` 读取所需工具的入参合同。连接方式和完整示例见应用随附的 Creator 客户端手册，也可通过 MCP `resources/read` 读取 `bgxiong-creator://docs/handbook/zh-CN`。

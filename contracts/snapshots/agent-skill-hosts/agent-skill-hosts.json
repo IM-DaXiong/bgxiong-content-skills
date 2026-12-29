@@ -23,6 +23,7 @@
     "clip-frame-prompt",
     "batch-product-expand",
     "batch-product-storyboard",
+    "creator-video-edit",
     "manduo-roughcut"
   ],
   "hosts": [
@@ -49,6 +50,7 @@
     "clip-frame-prompt",
     "batch-product-expand",
     "batch-product-storyboard",
+    "creator-video-edit",
     "manduo-roughcut"
   ]
 }
