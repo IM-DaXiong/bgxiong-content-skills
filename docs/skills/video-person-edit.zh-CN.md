@@ -6,4 +6,4 @@
 
 需要比格熊已开放「智能体视频编辑」用途、已安装支持分段追踪的精修操作，并允许当前连接读取画面、提交任务和切换版本。通过 Creator MCP 或 CLI 调用时，智能体必须实际收到图片。旧版缺少所需能力时会停在对应步骤。此技能增强远景小脸的清晰度，不改变脸型、身份或动作。实际视频对照样例待制作。
 
-[查看 1.0.0 源文件](../../skills/video-person-edit/SKILL.md)
+[下载 1.0.0 安装包](https://r.bgxiong.com/client/ai-story/bgxiong-content-skills/video-person-edit-1.0.0.zip) · [GitHub Release](https://github.com/IM-DaXiong/bgxiong-content-skills/releases/tag/video-person-edit-1.0.0) · [查看 1.0.0 源文件](../../skills/video-person-edit/SKILL.md)

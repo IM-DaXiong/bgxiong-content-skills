@@ -41,6 +41,7 @@
 | [整理 HappyWan 多素材视频稿](docs/skills/happywan-multi-reference-content.zh-CN.md) | 1.0.0 |
 | [整理可灵多素材视频稿](docs/skills/kling-multi-reference-content.zh-CN.md) | 1.0.0 |
 | [故事预告可视化粗剪](docs/skills/story-trailer-roughcut.zh-CN.md) | 0.1.1 |
+| [视频按人精修](docs/skills/video-person-edit.zh-CN.md) | 1.0.0 |
 | [角色多角度定妆图](docs/skills/character-multi-angle-reference.zh-CN.md) | 1.1.2 |
 | [角色服装正背与细节图](docs/skills/character-costume-reference.zh-CN.md) | 1.1.2 |
 | [角色九种表情参考图](docs/skills/character-expression-nine-grid.zh-CN.md) | 1.1.2 |
