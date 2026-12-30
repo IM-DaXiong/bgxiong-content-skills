@@ -1,7 +1,7 @@
 {
   "schema": "editing-skill/v1",
   "id": "interview-soundbite",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "displayName": "访谈口播金句",
   "categories": ["general", "interview", "podcast", "education"],
   "defaultAspect": "16:9",
@@ -16,6 +16,7 @@
   "camera": { "highFpsSlowMo": "off", "logPreviewLut": "auto_rec709", "smartReframe": "off" },
   "audio": { "preferBeatSync": false, "keepDialogueHooks": true, "speechWeight": 0.90, "duckingDb": -16, "targetLufs": -16 },
   "transitions": { "allowed": ["cut"], "maxDissolveRatio": 0.05, "defaultDissolveFrames": 6 },
+  "captions": {"role": "subtitle", "size": 46, "y": 85, "background": true},
   "musicMood": ["subtle", "ambient", "warm"],
   "overridesAllowedByUser": true
 }

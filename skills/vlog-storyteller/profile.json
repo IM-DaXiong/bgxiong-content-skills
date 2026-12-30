@@ -1,7 +1,7 @@
 {
   "schema": "editing-skill/v1",
   "id": "vlog-storyteller",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "displayName": "同期声故事 Vlog",
   "categories": ["general", "travel", "lifestyle"],
   "defaultAspect": "16:9",
@@ -16,6 +16,7 @@
   "camera": { "highFpsSlowMo": "off", "logPreviewLut": "auto_rec709", "smartReframe": "off" },
   "audio": { "preferBeatSync": false, "keepDialogueHooks": true, "speechWeight": 0.65, "duckingDb": -12, "targetLufs": -14 },
   "transitions": { "allowed": ["cut"], "maxDissolveRatio": 0.1, "defaultDissolveFrames": 8 },
+  "captions": {"role": "subtitle", "size": 40, "y": 82, "background": true},
   "musicMood": ["relaxed", "acoustic", "bright"],
   "overridesAllowedByUser": true
 }

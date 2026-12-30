@@ -3,7 +3,7 @@ name: highlight-cinematic
 description: "通用质感高光快剪：适用于婚礼预告、旅行集锦、活动回顾，强调起承转合、高帧率升格慢放与关键原声金句。"
 metadata:
   bgx-workflow: clips-v1
-  version: "1.0.0"
+  version: "1.0.1"
   bgx-categories: "postproduction"
   bgx-hosts: manduo-roughcut
   bgx-display-name: "质感高光快剪"
@@ -23,3 +23,6 @@ metadata:
 - 主动跳过工作人员闯镜、镜头遮挡、严重失焦、强眩光和剧烈甩镜。
 - 对 10-bit Log 灰片使用 `previewLut: "auto_rec709"` 预览核对肤色与曝光。
 - 若存在精彩对白/誓词/欢呼，保留 1–2 句短原声钩子并将配乐压低约 14 dB。
+
+## 字幕与配乐
+片名在留白处短暂出现。配乐从温暖铺陈过渡到情绪高潮，人物说话时压低配乐。

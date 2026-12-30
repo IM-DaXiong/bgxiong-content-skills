@@ -378,9 +378,9 @@
     },
     {
       "name": "event-recap-fast",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "path": "skills/event-recap-fast",
-      "packageDigest": "sha256:2d2578f859248aab889dbf2d957ea09cc6191cbb0204b74d71944f6906b2e206",
+      "packageDigest": "sha256:55f068540e60a2d92664d3d2e808e188a8a78c347cdd8dc7b1f33f28b4f82d0f",
       "hosts": [
         "manduo-roughcut"
       ],
@@ -390,9 +390,9 @@
     },
     {
       "name": "highlight-cinematic",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "path": "skills/highlight-cinematic",
-      "packageDigest": "sha256:bd8a38e888fd2c96b90bea92485a81c60e038c7100e78dfbf120d629c8ebe378",
+      "packageDigest": "sha256:68b8df7febb0c306e69dc01e3df3d593d414127d0824d39b9d845afe01945771",
       "hosts": [
         "manduo-roughcut"
       ],
@@ -402,9 +402,9 @@
     },
     {
       "name": "interview-soundbite",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "path": "skills/interview-soundbite",
-      "packageDigest": "sha256:871b84ce4b892e290427aac6551162253d6ae65677edc78bec2bbc0d7a91a32d",
+      "packageDigest": "sha256:5f18839ca6047763e07f5faeff942fc442561e77ecffbc0b9b415f14d601f1b5",
       "hosts": [
         "manduo-roughcut"
       ],
@@ -414,9 +414,9 @@
     },
     {
       "name": "minimal-product-reel",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "path": "skills/minimal-product-reel",
-      "packageDigest": "sha256:13ef3d35542ee905c211eee86e3cfcb15e4c3aa22a1813030501ab3c21e4331e",
+      "packageDigest": "sha256:f3867ec44997df5351019874dd71a914eb168de9b571e6dff9079880d19ad05b",
       "hosts": [
         "manduo-roughcut"
       ],
@@ -426,9 +426,9 @@
     },
     {
       "name": "vlog-storyteller",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "path": "skills/vlog-storyteller",
-      "packageDigest": "sha256:39391f2e0e502f5a3b491a0682da19615300defb7f69bddbbcf6635b30d3640a",
+      "packageDigest": "sha256:03ef526bef4d608302796196770dd40abc2c9574e010a6fa19e6ec6c1a222bc6",
       "hosts": [
         "manduo-roughcut"
       ],

@@ -1,7 +1,7 @@
 {
   "schema": "editing-skill/v1",
   "id": "highlight-cinematic",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "displayName": "质感高光快剪",
   "categories": ["general", "wedding", "travel", "event"],
   "defaultAspect": "16:9",
@@ -16,6 +16,7 @@
   "camera": { "highFpsSlowMo": "auto", "logPreviewLut": "auto_rec709", "smartReframe": "auto" },
   "audio": { "preferBeatSync": true, "keepDialogueHooks": true, "speechWeight": 0.35, "duckingDb": -14, "targetLufs": -14 },
   "transitions": { "allowed": ["cut", "dissolve"], "maxDissolveRatio": 0.35, "defaultDissolveFrames": 12 },
+  "captions": {"role": "title", "size": 56, "y": 78, "background": false},
   "musicMood": ["warm", "uplifting", "cinematic"],
   "overridesAllowedByUser": true
 }
