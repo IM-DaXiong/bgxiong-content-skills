@@ -1,6 +1,14 @@
 ---
 name: interview-soundbite
 description: "访谈口播金句：文字驱动剪辑，先转写定位金句与观点，再用 B-roll 遮切口，适用于访谈、播客切片与知识口播。"
+metadata:
+  bgx-workflow: clips-v1
+  version: "1.0.0"
+  bgx-categories: "postproduction"
+  bgx-hosts: manduo-roughcut
+  bgx-display-name: "访谈口播金句"
+  bgx-purpose: "interview-soundbite"
+  bgx-protocol-range: "editing-skill/v1"
 ---
 
 # 访谈口播金句

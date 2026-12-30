@@ -1,6 +1,14 @@
 ---
 name: minimal-product-reel
 description: "竖屏产品探店短片：9:16 竖屏友好，前 2 秒视觉钩子，聚焦质感特写与使用场景，适用于产品展示与门店推广。"
+metadata:
+  bgx-workflow: clips-v1
+  version: "1.0.0"
+  bgx-categories: "postproduction"
+  bgx-hosts: manduo-roughcut
+  bgx-display-name: "竖屏产品探店短片"
+  bgx-purpose: "minimal-product-reel"
+  bgx-protocol-range: "editing-skill/v1"
 ---
 
 # 竖屏产品探店短片

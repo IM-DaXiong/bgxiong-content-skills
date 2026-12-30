@@ -1,6 +1,14 @@
 ---
 name: highlight-cinematic
 description: "通用质感高光快剪：适用于婚礼预告、旅行集锦、活动回顾，强调起承转合、高帧率升格慢放与关键原声金句。"
+metadata:
+  bgx-workflow: clips-v1
+  version: "1.0.0"
+  bgx-categories: "postproduction"
+  bgx-hosts: manduo-roughcut
+  bgx-display-name: "质感高光快剪"
+  bgx-purpose: "highlight-cinematic"
+  bgx-protocol-range: "editing-skill/v1"
 ---
 
 # 质感高光快剪

@@ -1,6 +1,14 @@
 ---
 name: event-recap-fast
 description: "活动发布会快剪：强节奏 BPM 卡点、捕捉掌声欢呼峰值与舞台高潮，适用于发布会、展会、赛事与年会。"
+metadata:
+  bgx-workflow: clips-v1
+  version: "1.0.0"
+  bgx-categories: "postproduction"
+  bgx-hosts: manduo-roughcut
+  bgx-display-name: "活动发布会快剪"
+  bgx-purpose: "event-recap-fast"
+  bgx-protocol-range: "editing-skill/v1"
 ---
 
 # 活动发布会快剪

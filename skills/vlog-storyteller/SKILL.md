@@ -1,6 +1,14 @@
 ---
 name: vlog-storyteller
 description: "同期声故事 Vlog：保留强时序性、自然现场环境音与有趣对白，适用于旅行、探店与日常记录。"
+metadata:
+  bgx-workflow: clips-v1
+  version: "1.0.0"
+  bgx-categories: "postproduction"
+  bgx-hosts: manduo-roughcut
+  bgx-display-name: "同期声故事 Vlog"
+  bgx-purpose: "vlog-storyteller"
+  bgx-protocol-range: "editing-skill/v1"
 ---
 
 # 同期声故事 Vlog

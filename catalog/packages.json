@@ -375,6 +375,66 @@
       "workflow": "clips-v1",
       "distribution": "source-approved",
       "rights": "project-license"
+    },
+    {
+      "name": "event-recap-fast",
+      "version": "1.0.0",
+      "path": "skills/event-recap-fast",
+      "packageDigest": "sha256:2d2578f859248aab889dbf2d957ea09cc6191cbb0204b74d71944f6906b2e206",
+      "hosts": [
+        "manduo-roughcut"
+      ],
+      "workflow": "clips-v1",
+      "distribution": "source-approved",
+      "rights": "project-license"
+    },
+    {
+      "name": "highlight-cinematic",
+      "version": "1.0.0",
+      "path": "skills/highlight-cinematic",
+      "packageDigest": "sha256:bd8a38e888fd2c96b90bea92485a81c60e038c7100e78dfbf120d629c8ebe378",
+      "hosts": [
+        "manduo-roughcut"
+      ],
+      "workflow": "clips-v1",
+      "distribution": "source-approved",
+      "rights": "project-license"
+    },
+    {
+      "name": "interview-soundbite",
+      "version": "1.0.0",
+      "path": "skills/interview-soundbite",
+      "packageDigest": "sha256:871b84ce4b892e290427aac6551162253d6ae65677edc78bec2bbc0d7a91a32d",
+      "hosts": [
+        "manduo-roughcut"
+      ],
+      "workflow": "clips-v1",
+      "distribution": "source-approved",
+      "rights": "project-license"
+    },
+    {
+      "name": "minimal-product-reel",
+      "version": "1.0.0",
+      "path": "skills/minimal-product-reel",
+      "packageDigest": "sha256:13ef3d35542ee905c211eee86e3cfcb15e4c3aa22a1813030501ab3c21e4331e",
+      "hosts": [
+        "manduo-roughcut"
+      ],
+      "workflow": "clips-v1",
+      "distribution": "source-approved",
+      "rights": "project-license"
+    },
+    {
+      "name": "vlog-storyteller",
+      "version": "1.0.0",
+      "path": "skills/vlog-storyteller",
+      "packageDigest": "sha256:39391f2e0e502f5a3b491a0682da19615300defb7f69bddbbcf6635b30d3640a",
+      "hosts": [
+        "manduo-roughcut"
+      ],
+      "workflow": "clips-v1",
+      "distribution": "source-approved",
+      "rights": "project-license"
     }
   ]
 }
