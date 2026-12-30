@@ -3,7 +3,7 @@ name: minimal-product-reel
 description: "竖屏产品探店短片：9:16 竖屏友好，前 2 秒视觉钩子，聚焦质感特写与使用场景，适用于产品展示与门店推广。"
 metadata:
   bgx-workflow: clips-v1
-  version: "1.0.1"
+  version: "1.0.2"
   bgx-categories: "postproduction"
   bgx-hosts: manduo-roughcut
   bgx-display-name: "竖屏产品探店短片"
@@ -20,3 +20,11 @@ metadata:
 
 ## 字幕与配乐
 标题只点明已核实的卖点，避开产品与平台底部遮挡区。让干净的节拍配合产品动作。
+
+## 智能体执行步骤
+
+1. 调用 `manduo_get_skill`，传入 `skillId="minimal-product-reel"` 和目标秒数 `targetDurationSec`，按返回的 `durationPreset` 估算镜数与镜长。用户指定的取舍优先，素材不足时保留有效内容，避免重复凑时长。
+2. 在 `manduo_triage_folder` 和 `manduo_read_source_frames` 传同一 `skillId`。优先选择主体在竖屏安全区内的特写和使用动作。复查动作开头、中间与结尾，产品出框时换镜或调整构图。
+3. 调用 `manduo_plan_decisions` 时写入 `decisionsDoc.skillId` 和 `decisionsDoc.planTargetSeconds`，预览后再提交。未选择风格时省略风格字段，不套用本包规则。
+4. 有合适且获准使用的配乐时，按 `musicMood` 选曲，调用 `manduo_attach_music` 并传 `skillId`。有对白时用真实对白轨 ID 填写 `duckDialogueTrackId`，无配乐时保留原声。使用 `manduo_patch_captions` 时同样传入 `skillId`，无对白时不虚构台词。
+5. 修改后重新预览，用 `manduo_quality_check` 检查时间线和音画，再用 `manduo_verify_delivery` 复核实际导出文件。

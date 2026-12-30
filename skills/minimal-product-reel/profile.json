@@ -1,7 +1,7 @@
 {
   "schema": "editing-skill/v1",
   "id": "minimal-product-reel",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "displayName": "竖屏产品探店短片",
   "categories": ["general", "product", "food", "social"],
   "defaultAspect": "9:16",

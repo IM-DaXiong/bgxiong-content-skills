@@ -3,7 +3,7 @@ name: interview-soundbite
 description: "访谈口播金句：文字驱动剪辑，先转写定位金句与观点，再用 B-roll 遮切口，适用于访谈、播客切片与知识口播。"
 metadata:
   bgx-workflow: clips-v1
-  version: "1.0.1"
+  version: "1.0.2"
   bgx-categories: "postproduction"
   bgx-hosts: manduo-roughcut
   bgx-display-name: "访谈口播金句"
@@ -14,9 +14,17 @@ metadata:
 # 访谈口播金句
 
 ## 核心原则
-- **文字优先**：先用 `manduo_analyze_source_audio(topWindows)` 锁定说话段，再调用 Any2Text 局部转写提取完整金句。
+- **文字优先**：先用 `manduo_analyze_source_audio` 锁定说话段，再调用 Any2Text 局部转写提取完整金句。
 - 去掉过长静音与无意义停顿，但保持句意连贯，切口处可叠 B-roll 画面过渡。
 - 背景配乐压低 16 dB 以上，确保人声清晰可辨。
 
 ## 字幕与配乐
 按原话断句并校对人名，字幕避开人物下巴。用低密度伴奏，保留呼吸和句间停顿。
+
+## 智能体执行步骤
+
+1. 调用 `manduo_get_skill`，传入 `skillId="interview-soundbite"` 和目标秒数 `targetDurationSec`，按返回的 `durationPreset` 估算镜数与镜长。用户指定的取舍优先，素材不足时保留有效内容，避免重复凑时长。
+2. 在 `manduo_triage_folder` 和 `manduo_read_source_frames` 传同一 `skillId`。先听完整问答再挑能独立成立的句子，保留否定词和限定条件。用相关画面覆盖切点，合成后复听语义与口型。
+3. 调用 `manduo_plan_decisions` 时写入 `decisionsDoc.skillId` 和 `decisionsDoc.planTargetSeconds`，预览后再提交。未选择风格时省略风格字段，不套用本包规则。
+4. 有合适且获准使用的配乐时，按 `musicMood` 选曲，调用 `manduo_attach_music` 并传 `skillId`。有对白时用真实对白轨 ID 填写 `duckDialogueTrackId`，无配乐时保留原声。使用 `manduo_patch_captions` 时同样传入 `skillId`，无对白时不虚构台词。
+5. 修改后重新预览，用 `manduo_quality_check` 检查时间线和音画，再用 `manduo_verify_delivery` 复核实际导出文件。

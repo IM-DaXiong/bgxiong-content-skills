@@ -1,7 +1,7 @@
 {
   "schema": "editing-skill/v1",
   "id": "vlog-storyteller",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "displayName": "同期声故事 Vlog",
   "categories": ["general", "travel", "lifestyle"],
   "defaultAspect": "16:9",

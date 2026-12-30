@@ -3,7 +3,7 @@ name: highlight-cinematic
 description: "通用质感高光快剪：适用于婚礼预告、旅行集锦、活动回顾，强调起承转合、高帧率升格慢放与关键原声金句。"
 metadata:
   bgx-workflow: clips-v1
-  version: "1.0.1"
+  version: "1.0.2"
   bgx-categories: "postproduction"
   bgx-hosts: manduo-roughcut
   bgx-display-name: "质感高光快剪"
@@ -26,3 +26,11 @@ metadata:
 
 ## 字幕与配乐
 片名在留白处短暂出现。配乐从温暖铺陈过渡到情绪高潮，人物说话时压低配乐。
+
+## 智能体执行步骤
+
+1. 调用 `manduo_get_skill`，传入 `skillId="highlight-cinematic"` 和目标秒数 `targetDurationSec`，按返回的 `durationPreset` 估算镜数与镜长。用户指定的取舍优先，素材不足时保留有效内容，避免重复凑时长。
+2. 在 `manduo_triage_folder` 和 `manduo_read_source_frames` 传同一 `skillId`。从不同场景中选取清晰的运动段作为高潮，给关键表情留出停顿。先核对 Log 预览和源帧，再决定是否使用升格和叠化。
+3. 调用 `manduo_plan_decisions` 时写入 `decisionsDoc.skillId` 和 `decisionsDoc.planTargetSeconds`，预览后再提交。未选择风格时省略风格字段，不套用本包规则。
+4. 有合适且获准使用的配乐时，按 `musicMood` 选曲，调用 `manduo_attach_music` 并传 `skillId`。有对白时用真实对白轨 ID 填写 `duckDialogueTrackId`，无配乐时保留原声。使用 `manduo_patch_captions` 时同样传入 `skillId`，无对白时不虚构台词。
+5. 修改后重新预览，用 `manduo_quality_check` 检查时间线和音画，再用 `manduo_verify_delivery` 复核实际导出文件。
