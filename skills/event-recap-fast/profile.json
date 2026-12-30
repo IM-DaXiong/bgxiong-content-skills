@@ -1,0 +1,21 @@
+{
+  "schema": "editing-skill/v1",
+  "id": "event-recap-fast",
+  "version": "1.0.0",
+  "displayName": "活动发布会快剪",
+  "categories": ["general", "event", "corporate"],
+  "defaultAspect": "16:9",
+  "defaultFps": 30,
+  "durationPresets": {
+    "15":  { "shotCount": [8, 12],  "shotSec": [0.8, 1.8], "speechWeight": 0.15 },
+    "30":  { "shotCount": [14, 22], "shotSec": [0.8, 2.0], "speechWeight": 0.25 },
+    "60":  { "shotCount": [26, 40], "shotSec": [1.0, 2.5], "speechWeight": 0.30 },
+    "120": { "shotCount": [42, 65], "shotSec": [1.2, 3.0], "speechWeight": 0.35 }
+  },
+  "sampling": { "preferredStrategy": "audio_peak", "skipStaticLongClips": true, "avoidObstructedFrames": true },
+  "camera": { "highFpsSlowMo": "auto", "logPreviewLut": "auto_rec709", "smartReframe": "auto" },
+  "audio": { "preferBeatSync": true, "keepDialogueHooks": false, "speechWeight": 0.25, "duckingDb": -14, "targetLufs": -14 },
+  "transitions": { "allowed": ["cut", "dissolve"], "maxDissolveRatio": 0.15, "defaultDissolveFrames": 6 },
+  "musicMood": ["energetic", "electronic", "driving"],
+  "overridesAllowedByUser": true
+}

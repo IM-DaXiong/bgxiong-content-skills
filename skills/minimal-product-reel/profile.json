@@ -1,0 +1,21 @@
+{
+  "schema": "editing-skill/v1",
+  "id": "minimal-product-reel",
+  "version": "1.0.0",
+  "displayName": "竖屏产品探店短片",
+  "categories": ["general", "product", "food", "social"],
+  "defaultAspect": "9:16",
+  "defaultFps": 30,
+  "durationPresets": {
+    "15":  { "shotCount": [6, 10],  "shotSec": [1.0, 2.2], "speechWeight": 0.20 },
+    "30":  { "shotCount": [12, 18], "shotSec": [1.0, 2.5], "speechWeight": 0.25 },
+    "60":  { "shotCount": [20, 32], "shotSec": [1.2, 3.0], "speechWeight": 0.30 },
+    "120": { "shotCount": [34, 52], "shotSec": [1.5, 3.5], "speechWeight": 0.35 }
+  },
+  "sampling": { "preferredStrategy": "motion_sharpness", "skipStaticLongClips": true, "avoidObstructedFrames": true },
+  "camera": { "highFpsSlowMo": "auto", "logPreviewLut": "auto_rec709", "smartReframe": "center_saliency" },
+  "audio": { "preferBeatSync": true, "keepDialogueHooks": false, "speechWeight": 0.25, "duckingDb": -14, "targetLufs": -14 },
+  "transitions": { "allowed": ["cut", "dissolve"], "maxDissolveRatio": 0.2, "defaultDissolveFrames": 8 },
+  "musicMood": ["minimal", "trendy", "clean"],
+  "overridesAllowedByUser": true
+}
