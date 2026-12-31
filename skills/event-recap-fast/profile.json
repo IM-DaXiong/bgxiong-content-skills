@@ -1,7 +1,8 @@
 {
   "schema": "editing-skill/v1",
   "id": "event-recap-fast",
-  "version": "1.0.2",
+  "version": "1.0.3",
+  "minProgramVersion": 1,
   "displayName": "活动发布会快剪",
   "categories": ["general", "event", "corporate"],
   "defaultAspect": "16:9",

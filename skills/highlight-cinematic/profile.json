@@ -1,7 +1,8 @@
 {
   "schema": "editing-skill/v1",
   "id": "highlight-cinematic",
-  "version": "1.0.2",
+  "version": "1.0.3",
+  "minProgramVersion": 1,
   "displayName": "质感高光快剪",
   "categories": ["general", "wedding", "travel", "event"],
   "defaultAspect": "16:9",

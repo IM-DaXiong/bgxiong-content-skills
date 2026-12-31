@@ -12,6 +12,8 @@
 - `metadata.bgx-display-name`：可选的展示名。
 - 提示词改写或优化用途在 `metadata.bgx-max-model-requests` 中声明正整数字符串，如 `"3"`。数量含首轮，宿主最多执行 10 次。可用 `metadata.bgx-min-model-requests` 声明最少轮数，同样写成带引号的正整数，不能大于本包上限，省略时为 1。内容方法决定轮数，只选格式方法时由格式方法决定。正文提供自评目的、标准和继续条件，并要求每轮给出完整成稿。
 
+对依赖统一编程接口的官方方法，填写 `metadata.bgx-min-program-version`，当前值为带引号的 `"1"`。合同快照 `skillMetadataExtensions.program.requiredPackages` 列出必须声明的包。漫朵风格在 `profile.json` 同时声明数字 `minProgramVersion`，包名与版本保持一致。旧版允许查看和导出，执行前检查版本，缺失或不匹配时请用户手动更新，不自动下载。外部智能体先查询实际服务的合同和修订，方法中列出的业务操作名放入程序步骤。
+
 ## 优化窗口的快捷选项
 
 可选键 `metadata.bgx-quick-options` 是用 YAML 引号包住的 JSON 数组，例如 `bgx-quick-options: '[{"label":"光线","choices":["晨光","暮光"]}]'`。每行有一个非空且唯一的名称，以及一组非空、互异的字符串选项。用户可以每行选一项，也可以全部留空。宿主按声明顺序把选中的“名称：选值”追加到本次优化的补充要求。切换方法、关闭窗口或提交后清空选择。

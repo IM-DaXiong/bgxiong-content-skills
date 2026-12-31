@@ -239,11 +239,19 @@
       "bgx-max-model-requests",
       "bgx-min-model-requests",
       "bgx-workflow",
+      "bgx-min-program-version",
       "bgx-categories",
       "bgx-tags",
       "bgx-category-labels",
       "bgx-quick-options"
     ],
+    "program": {
+      "key": "bgx-min-program-version",
+      "currentValue": "1",
+      "requiredPackages": ["event-recap-fast", "highlight-cinematic", "interview-soundbite", "minimal-product-reel", "video-person-edit", "vlog-storyteller"],
+      "unavailableMessage": "此技能需要匹配当前编程接口的版本，请在创作技能中手动检查更新。",
+      "meaning": "最低可执行程序版本采用十进制正整数字符串。旧版仍可查看和导出。指定方法缺少声明或最低版本超出宿主能力时，禁止执行或恢复到新会话，不自动下载。"
+    },
     "workflow": {
       "key": "bgx-workflow",
       "encoding": "singleToken",

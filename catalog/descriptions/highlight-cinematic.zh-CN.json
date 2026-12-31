@@ -1,0 +1,28 @@
+{
+  "name": "highlight-cinematic",
+  "displayName": "质感高光快剪",
+  "packagePath": "skills/highlight-cinematic",
+  "version": "1.0.3",
+  "workflow": "clips-v1",
+  "hosts": [
+    "manduo-roughcut"
+  ],
+  "distribution": "source-approved",
+  "scenario": "通用质感高光快剪：适用于婚礼预告、旅行集锦、活动回顾，强调起承转合、高帧率升格慢放与关键原声金句。",
+  "audience": "突出动作、表情和场景转折，保留镜头之间的停顿。",
+  "painPoints": [
+    "突出动作、表情和场景转折，保留镜头之间的停顿。"
+  ],
+  "intendedOutcome": [
+    "先核对源帧和预览的色彩、运动情况，再选取能连成一段情绪变化的镜头。只对合适的画面使用升格和叠化。"
+  ],
+  "observedEvidence": {
+    "status": "not-run",
+    "statement": "用途依据技能正文，实际剪辑样例待制作。"
+  },
+  "exampleStatus": "pending",
+  "limits": [
+    "需要支持程序接口 v1 的漫朵剪辑台。用户指定的素材范围、时长与取舍优先，素材不足时保留有效片段。"
+  ],
+  "download": null
+}

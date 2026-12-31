@@ -53,7 +53,17 @@ class VideoPersonEditTests(unittest.TestCase):
                 self.assertEqual(z.read(z.namelist()[0]), self.files["SKILL.md"])
 
     def test_one_exact_resource_and_a_separate_receipt_for_each_comparison(self):
-        request, review = self.examples
+        program, review = self.examples
+        self.assertEqual(self.meta["bgx-min-program-version"], "1")
+        self.assertEqual(program["programVersion"], 1)
+        self.assertTrue(program["catalogRev"] and program["programId"])
+        step, = program["steps"]
+        self.assertEqual(step["op"], "resource.get")
+        self.assertEqual(program["return"], {"$ref": step["id"] + "#"})
+        self.assertNotIn("callContext", step["args"])
+        self.assertNotIn("capabilities.get", self.body)
+        self.assertNotIn("schemaToolIds", self.body)
+        request = {**step["args"], "callContext": program["callContext"]}
         source, = request["refs"]
         self.assertEqual(source["kind"], "mediaVersion")
         self.assertEqual(set(source["owner"]), {"kind", "workspaceId", "nodeId"})
@@ -72,13 +82,15 @@ class VideoPersonEditTests(unittest.TestCase):
         self.assertEqual(len(refs), len(set(refs)))
 
     def test_track_then_review_before_adoption_and_stop_on_missing_evidence(self):
-        stages = ["capabilities.get", "video.edit.capabilities.list", "resource.get",
+        stages = ["creator_describe", "video.edit.capabilities.list", "resource.get",
                   "writeBack.reviewSource={ref,sourceProof}", "video.edit.seed", "seedTaskId",
                   "video.edit.trajectory", "action.action=initial", "cursor:nextCursor", "anchor:null",
                   "video.edit.submit", "trajectoryFreeze=", "video.edit.task.get", "state=succeeded",
                   "resultVersionRef", "videoReview.crop", "request.checkpoint",
                   "reviewGuard={sourceProof,expectedActiveVersionId,taskId,reviewRef}", "change.apply"]
-        positions = [self.body.index(stage) for stage in stages]
+        positions = []
+        for stage in stages:
+            positions.append(self.body.index(stage, positions[-1] + 1 if positions else 0))
         self.assertEqual(positions, sorted(positions))
         for condition in ("禁止删字段重试", "换到右侧仍跟原人", "不再 apply", "否则 discard",
                           "三等分", "相同时间和相同", "未收到图", "incomplete", "旁人误改",

@@ -1,0 +1,28 @@
+{
+  "name": "minimal-product-reel",
+  "displayName": "竖屏产品探店短片",
+  "packagePath": "skills/minimal-product-reel",
+  "version": "1.0.3",
+  "workflow": "clips-v1",
+  "hosts": [
+    "manduo-roughcut"
+  ],
+  "distribution": "source-approved",
+  "scenario": "竖屏产品探店短片：9:16 竖屏友好，前 2 秒视觉钩子，聚焦质感特写与使用场景，适用于产品展示与门店推广。",
+  "audience": "为竖屏商品展示或探店短片选择清晰的细节与使用动作。",
+  "painPoints": [
+    "为竖屏商品展示或探店短片选择清晰的细节与使用动作。"
+  ],
+  "intendedOutcome": [
+    "检查主体在竖屏画面中的位置，优先选取产品完整、动作连贯的片段。需要调整构图时先征得用户同意，字幕避开商品和平台控件。"
+  ],
+  "observedEvidence": {
+    "status": "not-run",
+    "statement": "用途依据技能正文，实际剪辑样例待制作。"
+  },
+  "exampleStatus": "pending",
+  "limits": [
+    "需要支持程序接口 v1 的漫朵剪辑台。用户指定的素材范围、时长与取舍优先，素材不足时保留有效片段。"
+  ],
+  "download": null
+}

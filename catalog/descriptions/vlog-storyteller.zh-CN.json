@@ -1,0 +1,28 @@
+{
+  "name": "vlog-storyteller",
+  "displayName": "同期声故事 Vlog",
+  "packagePath": "skills/vlog-storyteller",
+  "version": "1.0.3",
+  "workflow": "clips-v1",
+  "hosts": [
+    "manduo-roughcut"
+  ],
+  "distribution": "source-approved",
+  "scenario": "同期声故事 Vlog：保留强时序性、自然现场环境音与有趣对白，适用于旅行、探店与日常记录。",
+  "audience": "用现场声音串起旅行或日常记录。",
+  "painPoints": [
+    "用现场声音串起旅行或日常记录。"
+  ],
+  "intendedOutcome": [
+    "从自然对白、笑声和环境声找出到达、经历和回望的线索。切换场景时回听交界处，保留声音的连续性。"
+  ],
+  "observedEvidence": {
+    "status": "not-run",
+    "statement": "用途依据技能正文，实际剪辑样例待制作。"
+  },
+  "exampleStatus": "pending",
+  "limits": [
+    "需要支持程序接口 v1 的漫朵剪辑台。用户指定的素材范围、时长与取舍优先，素材不足时保留有效片段。"
+  ],
+  "download": null
+}

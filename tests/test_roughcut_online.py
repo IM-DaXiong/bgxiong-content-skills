@@ -19,5 +19,10 @@ class RoughcutReleaseTests(unittest.TestCase):
         self.assertEqual(roughcut["hosts"], ["manduo-roughcut"])
         self.assertEqual(changed, {
             "story-trailer-roughcut": baseline + ", >=0.6.1231",
+            "event-recap-fast": baseline + ", >=0.6.1231",
+            "highlight-cinematic": baseline + ", >=0.6.1231",
+            "interview-soundbite": baseline + ", >=0.6.1231",
+            "minimal-product-reel": baseline + ", >=0.6.1231",
+            "vlog-storyteller": baseline + ", >=0.6.1231",
             "video-person-edit": baseline + ", >=0.7.105",
         })

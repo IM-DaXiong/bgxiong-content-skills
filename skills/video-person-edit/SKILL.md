@@ -3,7 +3,8 @@ name: video-person-edit
 description: "用户要在已有片段或画布视频中按位置、衣着和动作指定一个人，跟踪精修远景小脸并审片时使用。核对人物换位、遮挡和接缝，只采用有证据通过的候选。"
 metadata:
   bgx-workflow: clips-v1
-  version: "1.0.0"
+  version: "1.0.1"
+  bgx-min-program-version: "1"
   bgx-categories: "postproduction"
   bgx-hosts: creator-video-edit
   bgx-display-name: "视频按人精修"
@@ -15,12 +16,12 @@ metadata:
 
 ## 锁定一份原片
 
-1. 在当前连接用 `capabilities.get` 的 `schemaToolIds` 分批核对下述工具与入参，查看权限和 `video.edit.capabilities.list`。必须有支持 `media-target-range-repair-v1` 的精修操作、实际可见图片、精确版本读回、`reviewSource`、轨迹分页、审片检查点和选版的 `reviewGuard`。旧宿主、缺权限或能力不齐就指出缺项并停下，禁止删字段重试、静默改用其他操作或增加费用。只在实际使用时按需提示缺失组件和大小，用户确认后才下载，取消就停。
-2. 沿用本轮 `requestRef`，没有时调用 `request.open`。后续调用始终用同一主体和 `callContext.requestRef`。用 `clip.workflow.read` 的剧集目录和 `clipSelectors[].playPosition` 定位第几段，区别标题编号。自由画布用 `node.search`、`canvas.workbench.read` 定位项目和节点。只认已授权的确切视频版本，明确指定历史版时锁定历史版。同名、多个匹配、草稿冲突时先查上下文消歧，仍不唯一就停，不选第一项。
-3. `resource.get` 每次只取一版。下例替换为真实引用和时间，保留完整图片附件。自由画布将 owner 换成含 `kind:"canvasNode"`、`projectId`、`nodeId` 的对象。
+1. 需要比格熊程序合同 v1。在当前连接用 `creator_describe` 传 `{"view":"version"}` 取得 `catalogRev`，用 `creator_find` 查可见操作，再用 `creator_describe` 传 `{"view":"schema","ids":["resource.get"]}` 分批核对各操作与入参，查看权限和 `video.edit.capabilities.list`。必须有支持 `media-target-range-repair-v1` 的精修操作、实际可见图片、精确版本读回、`reviewSource`、轨迹分页、审片检查点和选版的 `reviewGuard`。旧宿主、缺权限或能力不齐就指出缺项并停下，禁止删字段重试、静默改用其他操作或增加费用。只在实际使用时按需提示缺失组件和大小，用户确认后才下载，取消就停。
+2. 下述操作名填在 `steps[].op`，参数填在 `args`。用 `creator_check` 预检，已确认的纯读用 `creator_read`，准备、提交、轮询可能写回的任务和采用操作用 `creator_run`。F1 使用宿主绑定的本轮请求和权限，禁止自填请求身份。外部调用沿用本轮 `requestRef`，缺失时单独运行 `request.open`，按真实回执给后续程序的顶层 `callContext.requestRef` 赋值。用 `clip.workflow.read` 的剧集目录和 `clipSelectors[].playPosition` 定位第几段，区别标题编号。自由画布用 `node.search`、`canvas.workbench.read` 定位项目和节点。只认已授权的确切视频版本，明确指定历史版时锁定历史版。同名、多个匹配、草稿冲突时先查上下文消歧，仍不唯一就停，不选第一项。
+3. `resource.get` 每次只取一版。下例为外部 `creator_read` 的入参，F1 省略 `requestRef`。替换为实际目录修订、读取标识、真实引用和时间，保留完整图片附件。自由画布将 owner 换成含 `kind:"canvasNode"`、`projectId`、`nodeId` 的对象。
 
 ```json
-{"refs":[{"kind":"mediaVersion","owner":{"kind":"clipNode","workspaceId":"w","nodeId":"n"},"versionId":"v"}],"videoReview":{"timestampsMs":[400,1200,2000]},"callContext":{"requestRef":"r","includeImageContent":true}}
+{"programVersion":1,"catalogRev":"当前目录修订","programId":"本次读取标识","callContext":{"requestRef":"r","includeImageContent":true},"steps":[{"id":"source","op":"resource.get","args":{"refs":[{"kind":"mediaVersion","owner":{"kind":"clipNode","workspaceId":"w","nodeId":"n"},"versionId":"v"}],"videoReview":{"timestampsMs":[400,1200,2000]}}}],"return":{"$ref":"source#"}}
 ```
 
 4. 从 `items[0].content` 核对 `activeVersionId`、`draftDigest`、`contentDigest`、`mediaRef`、`sourceProof` 和 `output`。无凭据、媒体无法解码或内容已变就停。按原片绝对毫秒分批取图，每页最多六点。检查 `output.frames` 的 `status=preview`、`imageIndex` 对应图片、`decoded.frame` 和 `offsetUs`。只有路径、数字或摘要均算未看。缺图可缩小单页重取。
@@ -48,4 +49,4 @@ metadata:
 
 ## 断线与取消
 
-各操作分别保存幂等键和小型回执，先记录再提交，不记录原始脸图、特征或密钥。断线用 `request.get`、`request.resume` 查原请求，按原 taskId 或 submission 查状态，采用结果未知查 `change.status`。已受理或受理未知都不重复提交。`waiting_confirmation` 仅查原单，有原受理证据才带最新 expectedRevision 调 `video.edit.reconcile`。收到取消就停止新操作，按现有权限取消原请求及可取消任务并核实终态。补看与局部纠错须有新依据，预算不足、失权或无进展就停。需要重修时从原片开始，重新审片。
+每个新意图使用唯一 `programId`，仅原样重试沿用原标识。分别保存程序与步骤标识和小型回执，先记录再提交，不记录原始脸图、特征或密钥。断线用 `request.get`、`request.resume` 查原请求，按原 taskId 或 submission 查状态，采用结果未知查 `change.status`。已受理或受理未知都不重复提交。`waiting_confirmation` 仅查原单，有原受理证据才带最新 expectedRevision 调 `video.edit.reconcile`。收到取消就停止新操作，按现有权限取消原请求及可取消任务并核实终态。补看与局部纠错须有新依据，预算不足、失权或无进展就停。需要重修时从原片开始，重新审片。

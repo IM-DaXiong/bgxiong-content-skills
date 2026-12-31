@@ -2,7 +2,7 @@
   "name": "video-person-edit",
   "displayName": "视频按人精修",
   "packagePath": "skills/video-person-edit",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "workflow": "clips-v1",
   "hosts": ["creator-video-edit"],
   "distribution": "source-approved",

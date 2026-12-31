@@ -51,7 +51,15 @@
 - [编写 LTX-2.5 视频提示词](ltx-2-5-prompt-writing.zh-CN.md)。支持直接写稿、改稿和格式适配，并分开交付正、负提示词。
 - [转为万相视频提示词](wan-prompt-writing.zh-CN.md)。依实际绑定的万相模型与输入模式整理成稿。
 
-### 视频后期
+## 程序接口 v1 离线候选
+
+下列源码版本尚未上线，需配套支持程序接口 v1 的宿主。
+
+- [活动发布会快剪](event-recap-fast.zh-CN.md)。把发布会、赛事或年会剪成节奏紧凑的回顾短片。
+- [质感高光快剪](highlight-cinematic.zh-CN.md)。突出动作、表情和场景转折，保留镜头之间的停顿。
+- [访谈口播金句](interview-soundbite.zh-CN.md)。从访谈或口播中挑出意思完整的原话。
+- [竖屏产品探店短片](minimal-product-reel.zh-CN.md)。为竖屏商品展示或探店短片选择清晰的细节与使用动作。
+- [同期声故事 Vlog](vlog-storyteller.zh-CN.md)。用现场声音串起旅行或日常记录。
 
 - [视频按人精修](video-person-edit.zh-CN.md)。跟踪指定人物，精修远景小脸，对照原片和候选后再采用。
 

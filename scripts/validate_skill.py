@@ -206,6 +206,22 @@ def check_package(package: Path, profile: str) -> Report:
             report.add("error", "FORMAT_QUICK_OPTIONS", f"{package}: {exc}")
     if profile == "format":
         return report
+    policy = json.loads((ROOT / "contracts/snapshots/agent-skills/agent-skills.json").read_bytes())[
+        "skillMetadataExtensions"]["program"]
+    required = meta.get("name") in policy["requiredPackages"]
+    marker = meta.get(policy["key"])
+    if required or marker is not None:
+        if marker != policy["currentValue"]:
+            report.add("error", "AUTHOR_PROGRAM_VERSION", f"{package}: {policy['key']} must match the host program contract")
+        if "manduo-roughcut" in host_tokens(meta):
+            try:
+                profile_data = json.loads((package / "profile.json").read_bytes())
+                minimum = profile_data["minProgramVersion"]
+                if (type(minimum) is not int or str(minimum) != marker
+                        or profile_data["id"] != meta["name"] or profile_data["version"] != meta["version"]):
+                    raise ValueError("mismatched editing profile identity or program version")
+            except (OSError, ValueError, KeyError, TypeError) as error:
+                report.add("error", "AUTHOR_PROGRAM_PROFILE", f"{package}: {error}")
     current, historical = load_hosts()
     tokens = host_tokens(meta)
     optimization_hosts = {

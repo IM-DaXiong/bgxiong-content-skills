@@ -366,75 +366,81 @@
     },
     {
       "name": "video-person-edit",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "path": "skills/video-person-edit",
-      "packageDigest": "sha256:966ccbd755a89b068dfb2fa6ca92f84506549b2b3cca5fa1f931d324c9df0ee5",
+      "packageDigest": "sha256:161dc7c5bab04f53d54a1e61201a36ee3bf10c203d3cc7ebab30eb856b3cfedc",
       "hosts": [
         "creator-video-edit"
       ],
       "workflow": "clips-v1",
       "distribution": "source-approved",
-      "rights": "project-license"
+      "rights": "project-license",
+      "minProgramVersion": 1
     },
     {
       "name": "event-recap-fast",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "path": "skills/event-recap-fast",
-      "packageDigest": "sha256:382c12e046e46b0fc0755ebb93c745b057b7b8cceb821f0c9ccaf24913eeb4e3",
+      "packageDigest": "sha256:0d9970b81ee78dc80c1b17538b1f3b54fdafdb7f235175befece20e1ad8dccee",
       "hosts": [
         "manduo-roughcut"
       ],
       "workflow": "clips-v1",
       "distribution": "source-approved",
-      "rights": "project-license"
+      "rights": "project-license",
+      "minProgramVersion": 1
     },
     {
       "name": "highlight-cinematic",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "path": "skills/highlight-cinematic",
-      "packageDigest": "sha256:d7fd8ddeabc40a224fd2ee38c4c88d6346926997af5d07270d89b8a419c370cd",
+      "packageDigest": "sha256:e75d61d2e494e50edfb6652dbde734cdd255d8625cc0d1b9aeedde4b7b3d66fc",
       "hosts": [
         "manduo-roughcut"
       ],
       "workflow": "clips-v1",
       "distribution": "source-approved",
-      "rights": "project-license"
+      "rights": "project-license",
+      "minProgramVersion": 1
     },
     {
       "name": "interview-soundbite",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "path": "skills/interview-soundbite",
-      "packageDigest": "sha256:7a5fc1727dde25b761cb67d308d2779a4984ebb4cd6ceceebf41e5aad88ff249",
+      "packageDigest": "sha256:cc025290a78eaff6df6a24cb46fbf29e847cc8bcdc88890a1528a2572ee8b487",
       "hosts": [
         "manduo-roughcut"
       ],
       "workflow": "clips-v1",
       "distribution": "source-approved",
-      "rights": "project-license"
+      "rights": "project-license",
+      "minProgramVersion": 1
     },
     {
       "name": "minimal-product-reel",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "path": "skills/minimal-product-reel",
-      "packageDigest": "sha256:d42a5312c45d2e5ad24c1c3d10f795006f798cd3f096b555239da57171e497ee",
+      "packageDigest": "sha256:c7e3ef85ce2497f8a9663e1326187df071e852978485f917bda97e9185e735bf",
       "hosts": [
         "manduo-roughcut"
       ],
       "workflow": "clips-v1",
       "distribution": "source-approved",
-      "rights": "project-license"
+      "rights": "project-license",
+      "minProgramVersion": 1
     },
     {
       "name": "vlog-storyteller",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "path": "skills/vlog-storyteller",
-      "packageDigest": "sha256:bb0384d64a7c656161a227319c7900a97b7a0ddd48a0d7cd60b6ad793aa4a710",
+      "packageDigest": "sha256:51440fad25d51af23a93c4dd7bec9b772641bf89750bce0c7eb3b01795d55450",
       "hosts": [
         "manduo-roughcut"
       ],
       "workflow": "clips-v1",
       "distribution": "source-approved",
-      "rights": "project-license"
+      "rights": "project-license",
+      "minProgramVersion": 1
     }
   ]
 }
