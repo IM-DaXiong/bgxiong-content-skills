@@ -103,6 +103,13 @@ def signed_prior_sources(path: Path, key_id: str, public_trust: str, sequence: i
 
 
 def host_range(row: dict, default: str) -> str:
+    # Program v1 first ships in 0.7.108. Earlier builds may recognize the
+    # host but cannot execute the program steps in these packages.
+    if "minProgramVersion" in row:
+        minimum = row["minProgramVersion"]
+        if type(minimum) is not int or minimum != 1:
+            raise ValueError(f"Unsupported program version for {row['name']}")
+        return default + ", >=0.7.108"
     # Builds with the same desktop version can differ. The Skill also checks the live tool schemas.
     if "creator-video-edit" in row["hosts"]:
         return default + ", >=0.7.105"
@@ -139,6 +146,7 @@ def build(args: argparse.Namespace) -> None:
             raise ValueError(f"Skill failed publication checks: {name}: {report.findings}")
         meta, _, files = load_skill(src)
         if (meta["version"] != row["version"] or host_tokens(meta) != row["hosts"]
+                or meta.get("bgx-min-program-version") != (str(row["minProgramVersion"]) if "minProgramVersion" in row else None)
                 or meta["bgx-workflow"] != row["workflow"] or package_digest(files) != row["packageDigest"]):
             raise ValueError(f"Skill bytes or host contract differ from catalog: {name}")
         older_sources(row, prior_catalogs)

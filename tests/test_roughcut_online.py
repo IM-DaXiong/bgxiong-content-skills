@@ -19,10 +19,17 @@ class RoughcutReleaseTests(unittest.TestCase):
         self.assertEqual(roughcut["hosts"], ["manduo-roughcut"])
         self.assertEqual(changed, {
             "story-trailer-roughcut": baseline + ", >=0.6.1231",
-            "event-recap-fast": baseline + ", >=0.6.1231",
-            "highlight-cinematic": baseline + ", >=0.6.1231",
-            "interview-soundbite": baseline + ", >=0.6.1231",
-            "minimal-product-reel": baseline + ", >=0.6.1231",
-            "vlog-storyteller": baseline + ", >=0.6.1231",
-            "video-person-edit": baseline + ", >=0.7.105",
+            "event-recap-fast": baseline + ", >=0.7.108",
+            "highlight-cinematic": baseline + ", >=0.7.108",
+            "interview-soundbite": baseline + ", >=0.7.108",
+            "minimal-product-reel": baseline + ", >=0.7.108",
+            "vlog-storyteller": baseline + ", >=0.7.108",
+            "video-person-edit": baseline + ", >=0.7.108",
         })
+
+    def test_program_eligibility_requires_matching_and_supported_metadata(self):
+        row = {"name": "example", "hosts": [], "minProgramVersion": 1}
+        self.assertEqual(host_range(row, "<0.9.0"), "<0.9.0, >=0.7.108")
+        for invalid in (True, "1", 2, None):
+            with self.assertRaises(ValueError):
+                host_range(dict(row, minProgramVersion=invalid), DEFAULT_HOST_VERSION_RANGE)
